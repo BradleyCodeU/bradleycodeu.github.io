@@ -175,12 +175,14 @@ function animeToInputs(anime) {
 function rateAnime(likedValue) {
     if (!currentAnime) return;
 
-    // 1. Convert currentAnime into 0-to-1 inputs using animeToInputs()
+    // Convert currentAnime into 0-to-1 inputs using animeToInputs()
     let inputs = animeToInputs(currentAnime);
 
-    // 2. TODO: Push a new training object into the trainingData array.
-    // It should look like: { input: inputs, output: { liked: likedValue } }
-    ???
+    // TODO: Make a newTrainingData object that should look like: { input: inputs, output: { liked: likedValue } }
+    let newTrainingData = { input: ???, output: { liked: ??? } };
+
+    // TODO: Push the new training data object into the trainingData array.
+    trainingData.???( ??? );
 
     // Save the name so we don't recommend it later
     ratedNames.push(currentAnime.name);
