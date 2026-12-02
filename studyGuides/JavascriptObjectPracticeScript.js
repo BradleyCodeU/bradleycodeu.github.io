@@ -5,6 +5,7 @@ const firstNames = ["Adam", "Brian", "Carl", "Daniel", "Elliot", "Frank", "Greg"
 const carMakes = ["Toyota", "Honda", "Ford", "Subaru", "Chevy", "Mazda", "Jeep", "Tesla", "Dodge", "Cadillac", "Nissan","Subaru","Mazda","Hyundai","Volkswagen","Mercedes","Audi","Porsche"];
 const carModels = ["Mustang", "Siverado","Explorer","Acadia","Yukon","Wrangler","Model 3", "Camry", "Corolla","Civic","Accord","Outback","Forester","Elantra","Sonata","Tucson","Forte","Sportage","Jetta","Corvette","Nova", "Rover", "Cedric", "Celica","Cheyenne","Dakota","Enzo","Sierra","Nevada","Silvia","Montana","Denali","Colorado","Malibu","Durango"]
 const dogNames = ["Luna", "Milo", "Bella", "Rover", "Cedric", "Celica","Cheyenne","Dakota","Enzo", "Daisy", "Coco", "Lucy","Ruby", "Willow", "Maggie", "Penny", "Nova", "Sadie", "Willow", "Maggie", "Penny",  "Oreo", "Cookie", "Honey", "Peanut", "Pepper", "Ginger",  "Bear", "Moose", "Duke", "King", "Prince", "Princess" ,"Buddy", "Charlie", "Rocky", "Lady", "Scout", "Rusty","Fido", "Spot", "Lassie", "Benji", "Lucky", "Buster", "Champ","Brandy", "Sandy", "Queenie", "Tippy", "Chester", "Winston", "Walter", "Bonnie", "Chewy", "Benny"]
+const varNames = ["prop","key","foo","myvar","fred","spam","ham","eggs","myVariable","abc","xyz","myString","str","myStr","var1","temp","tmp","val","data","item","result","thing","something","idk","whatever"];
 
 const sampleObjects = [
     {
@@ -513,6 +514,8 @@ function generatePractice() {
     const val2 = choice(template.strVals2);
     const numVal = choice(template.numVals);
 
+    const varName = choice(varNames);
+
     let question = "";
     let code = "";
 
@@ -638,14 +641,14 @@ function generatePractice() {
         } else if (Math.random() < 1/2) {
             // Bracket notation using a variable
             code = baseObj +
-                   `let prop = "${template.strKey2}";\n` +
-                   `console.log(${template.varName}[prop]);`;
+                   `let ${varName} = "${template.strKey2}";\n` +
+                   `console.log(${template.varName}[${varName}]);`;
             currentAnswer = val2;
         } else {
             // Dot notation trap with a variable name -> undefined
             code = baseObj +
-                   `let prop = "${template.strKey1}";\n` +
-                   `console.log(${template.varName}.prop);`;
+                   `let ${varName} = "${template.strKey1}";\n` +
+                   `console.log(${template.varName}.${varName});`;
             currentAnswer = "undefined";
         }
 
@@ -656,7 +659,15 @@ function generatePractice() {
                         `  ${template.strKey2}: "${val2}",\n` +
                         `  ${template.numKey}: ${numVal}\n` +
                         `};\n`;
-        if (Math.random() < 1/7) {
+        if (Math.random() < 1/8) {
+            // Add a brand new property dynamically get key length
+            const formattedExtra = typeof template.extraVal === "string" ? `"${template.extraVal}"` : template.extraVal;
+            code = baseObj +
+                   `${template.varName}.${template.extraKey} = ${formattedExtra};\n`;
+            code += `console.log(Object.keys(${template.varName}).length);`;
+            currentAnswer = 4;
+        }
+        else if (Math.random() < 1/7) {
             // Push a new element into an array inside an object
             const arrKey = choice(["nums", "points", "values", "stats"]);
             const arrLen = getRandomNumber(5, 3); // 3 or 4 numbers
@@ -731,7 +742,7 @@ function generatePractice() {
                 : `${template.varName}["${arrKey}"].push(${idx})`;
 
             code = objWithArray + `console.log(${accessExpr});`;
-            currentAnswer = numArr.length;
+            currentAnswer = numArr.length + 1;
         } else if (Math.random() < 1/4) {
             // Update existing string property via dot notation
             const newVal = template.strVals2.find(v => v !== val2) || "green";
