@@ -531,10 +531,22 @@ function generatePractice() {
                    `console.log(${template.varName}["${template.strKey2}"]);`;
             currentAnswer = val2;
         } else if (Math.random() < 1/3) {
-            // Write an object literal
-            question = `Write a JavaScript statement using an object literal to create an object named 'const ${template.varName}' with '${template.strKey1}' set to "${val1}" and '${template.numKey}' set to ${numVal}.`;
-            code = `// Create ${template.varName} using { } object literal syntax`;
-            currentAnswer = `const ${template.varName} = { ${template.strKey1}: "${val1}", ${template.numKey}: ${numVal} };`;
+            // Fill in 1 of 3 lines of an object literal
+            const lines = [
+                `const ${template.varName} = {`,
+                `  ${template.strKey1}: "${val1}",`,
+                `  ${template.numKey}: ${numVal}`,
+                `};`
+            ];
+            const missingIdx = getRandomNumber(3);
+
+            question = `Fill in the missing line of code (Line ${missingIdx + 1}) so that '${template.varName}' is created using an object literal with '${template.strKey1}' set to "${val1}" and '${template.numKey}' set to ${numVal}.`;
+
+            const displayLines = [...lines];
+            displayLines[missingIdx] = `${missingIdx === 1 ? "  " : ""}// Line ${missingIdx + 1}: Write the missing statement here`;
+
+            code = displayLines.join("\n");
+            currentAnswer = lines[missingIdx].trim();    
         } else if (Math.random() < 1/2) {
             // Trace output of an object literal property
             question = promptPrefix;
@@ -602,6 +614,7 @@ function generatePractice() {
 
     } else if (topic === "access") {
         question = promptPrefix;
+        const randoNum = getRandomNumber(10, 1);
         const baseObj = `const ${template.varName} = {\n` +
                         `  ${template.strKey1}: "${val1}",\n` +
                         `  ${template.strKey2}: "${val2}",\n` +
@@ -614,7 +627,7 @@ function generatePractice() {
             const arrLen = getRandomNumber(5, 3); // 3 or 4 numbers
             const numArr = [];
             for (let i = 0; i < arrLen; i++) {
-                numArr.push(getRandomNumber(50, 10));
+                numArr.push(getRandomNumber(20, 10));
             }
             const idx = getRandomNumber(arrLen);
 
@@ -632,12 +645,12 @@ function generatePractice() {
             currentAnswer = numArr[idx];
         } else if (Math.random() < 1/4) {
             // Dot notation
-            code = baseObj + `console.log(${template.varName}.${template.numKey});`;
-            currentAnswer = numVal;
+            code = baseObj + `console.log(${template.varName}.${template.numKey} + ${randoNum});`;
+            currentAnswer = numVal + randoNum;
         } else if (Math.random() < 1/3) {
             // Bracket notation with string literal
-            code = baseObj + `console.log(${template.varName}["${template.strKey1}"]);`;
-            currentAnswer = val1;
+            code = baseObj + `console.log(${template.varName}["${template.strKey1}"] + ${randoNum});`;
+            currentAnswer = val1 + randoNum;
         } else if (Math.random() < 1/2) {
             // Bracket notation using a variable
             code = baseObj +
@@ -659,7 +672,56 @@ function generatePractice() {
                         `  ${template.strKey2}: "${val2}",\n` +
                         `  ${template.numKey}: ${numVal}\n` +
                         `};\n`;
-        if (Math.random() < 1/8) {
+        if (Math.random() < 1/9) {
+            // Pop element out of an array inside an object
+            const arrKey = choice(["nums", "points", "values", "stats"]);
+            const arrLen = getRandomNumber(5, 3); // 3 or 4 numbers
+            const numArr = [];
+            for (let i = 0; i < arrLen; i++) {
+                numArr.push(getRandomNumber(10, 1));
+            }
+            
+
+            const objWithArray = `const ${template.varName} = {\n` +
+                                 `  ${template.strKey1}: "${val1}",\n` +
+                                 `  ${template.numKey}: ${numVal},\n` +
+                                 `  ${arrKey}: ${JSON.stringify(numArr)}\n` +
+                                 `};\n`;
+
+            const pushStmt = Math.random() < 0.5
+                ? `let ${varName} = ${template.varName}.${arrKey}.pop();\n`
+                : `let ${varName} = ${template.varName}["${arrKey}"].pop();\n`;
+
+            if (Math.random() < 1/5) {
+                // pop twice
+                code = objWithArray + pushStmt + `console.log(${template.varName}.${arrKey}.pop());`;
+                currentAnswer = numArr[numArr.length - 1];
+            }
+            else if (Math.random() < 1/4) {
+                // get out of bounds item from array
+                code = objWithArray + pushStmt + `console.log(${template.varName}.${arrKey}[${arrLen-1}]);`;
+                currentAnswer = "undefined";
+            }
+            else if (Math.random() < 1/3) {
+                // log the popped value
+                code = objWithArray + pushStmt + `console.log(${varName});`;
+                currentAnswer = numArr[numArr.length - 1];
+            }
+            else if (Math.random() < 1/2) {
+                // log the updated length of the array property
+                const logStmt = Math.random() < 0.5
+                    ? `console.log(${template.varName}.${arrKey}.length);`
+                    : `console.log(${template.varName}["${arrKey}"].length);`;
+                code = objWithArray + pushStmt + logStmt;
+                currentAnswer = arrLen - 1;
+            } 
+            else {
+                // log the object's key count (unchanged at 3)
+                code = objWithArray + pushStmt + `console.log(Object.keys(${template.varName}).length);`;
+                currentAnswer = 3;
+            }
+        }
+        else if (Math.random() < 1/8) {
             // Add a brand new property dynamically get key length
             const formattedExtra = typeof template.extraVal === "string" ? `"${template.extraVal}"` : template.extraVal;
             code = baseObj +
@@ -687,14 +749,23 @@ function generatePractice() {
                 ? `${template.varName}.${arrKey}.push(${newVal});\n`
                 : `${template.varName}["${arrKey}"].push(${newVal});\n`;
 
-            if (Math.random() < 0.5) {
+            if (Math.random() < 1/3) {
+                // push twice
+                const logStmt = Math.random() < 0.5
+                    ? `console.log(${template.varName}.${arrKey}.push(${newVal + getRandomNumber(10, 1)});`
+                    : `console.log(${template.varName}["${arrKey}"].push(${newVal + getRandomNumber(10, 1)}));`;
+                code = objWithArray + pushStmt + logStmt;
+                currentAnswer = arrLen + 2;
+            } 
+            else if (Math.random() < 1/2) {
                 // 50% of the time: log the updated length of the array property
                 const logStmt = Math.random() < 0.5
                     ? `console.log(${template.varName}.${arrKey}.length);`
                     : `console.log(${template.varName}["${arrKey}"].length);`;
                 code = objWithArray + pushStmt + logStmt;
                 currentAnswer = arrLen + 1;
-            } else {
+            } 
+            else {
                 // 50% of the time: log the object's key count (unchanged at 3)
                 code = objWithArray + pushStmt + `console.log(Object.keys(${template.varName}).length);`;
                 currentAnswer = 3;
