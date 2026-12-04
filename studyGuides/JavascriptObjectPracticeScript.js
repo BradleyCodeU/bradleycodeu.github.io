@@ -55,6 +55,86 @@ const sampleObjects = [
         strKey2: "species", strVals2: ["dog", "cat", "rabbit", "hamster"],
         numKey: "age", numVals: [2, 4, 6, 8],
         extraKey: "adopted", extraVal: true
+    },
+    {
+        varName: "myMovie",
+        className: "Movie",
+        strKey1: "title", strVals1: ["Inception", "Avatar", "Up", "Jaws"],
+        strKey2: "director", strVals2: ["Nolan", "Cameron", "Docter", "Spielberg"],
+        numKey: "runtime", numVals: [148, 162, 96, 124],
+        extraKey: "sequel", extraVal: false
+    },
+    {
+        varName: "favSong",
+        className: "Song",
+        strKey1: "track", strVals1: ["Blinding Lights", "Levitating", "Yellow", "Royals"],
+        strKey2: "artist", strVals2: ["The Weeknd", "Dua Lipa", "Coldplay", "Lorde"],
+        numKey: "bpm", numVals: [171, 103, 87, 85],
+        extraKey: "explicit", extraVal: false
+    },
+    {
+        varName: "dreamTrip",
+        className: "Trip",
+        strKey1: "city", strVals1: ["Tokyo", "Paris", "Rome", "Seoul"],
+        strKey2: "season", strVals2: ["spring", "summer", "fall", "winter"],
+        numKey: "days", numVals: [5, 7, 10, 14],
+        extraKey: "budget", extraVal: 2400
+    },
+    {
+        varName: "workLaptop",
+        className: "Laptop",
+        strKey1: "brand", strVals1: ["Apple", "Dell", "Lenovo", "Asus"],
+        strKey2: "os", strVals2: ["macOS", "Windows", "Linux", "ChromeOS"],
+        numKey: "ram", numVals: [8, 16, 32, 64],
+        extraKey: "touchscreen", extraVal: true
+    },
+    {
+        varName: "lunchOrder",
+        className: "Meal",
+        strKey1: "entree", strVals1: ["Tacos", "Ramen", "Burger", "Salad"],
+        strKey2: "drink", strVals2: ["water", "soda", "tea", "lemonade"],
+        numKey: "calories", numVals: [550, 680, 740, 420],
+        extraKey: "delivered", extraVal: true
+    },
+    {
+        varName: "myPlant",
+        className: "Plant",
+        strKey1: "species", strVals1: ["Monstera", "Fern", "Cactus", "Orchid"],
+        strKey2: "light", strVals2: ["bright", "indirect", "shade", "direct"],
+        numKey: "height", numVals: [12, 18, 24, 36],
+        extraKey: "watered", extraVal: true
+    },
+    {
+        varName: "proAthlete",
+        className: "Athlete",
+        strKey1: "sport", strVals1: ["Soccer", "Tennis", "Basketball", "Swimming"],
+        strKey2: "team", strVals2: ["Falcons", "Titans", "Sharks", "Wolves"],
+        numKey: "jersey", numVals: [7, 10, 23, 42],
+        extraKey: "captain", extraVal: true
+    },
+    {
+        varName: "spaceMission",
+        className: "Mission",
+        strKey1: "target", strVals1: ["Mars", "Moon", "Europa", "Titan"],
+        strKey2: "agency", strVals2: ["NASA", "ESA", "JAXA", "SpaceX"],
+        numKey: "crew", numVals: [3, 4, 6, 7],
+        extraKey: "launched", extraVal: false
+    },
+    {
+        varName: "newCourse",
+        className: "Course",
+        strKey1: "subject", strVals1: ["Biology", "History", "Algebra", "Art"],
+        strKey2: "room", strVals2: ["B204", "A110", "C305", "D102"],
+        numKey: "credits", numVals: [1, 2, 3, 4],
+        extraKey: "honors", extraVal: true
+    },
+    {
+        varName: "smartPhone",
+        className: "Phone",
+        strKey1: "model", strVals1: ["Pixel", "iPhone", "Galaxy", "OnePlus"],
+        strKey2: "carrier", strVals2: ["Verizon", "AT&T", "T-Mobile", "Mint"],
+        numKey: "storage", numVals: [128, 256, 512, 1024],
+        extraKey: "battery", extraVal: 88
     }
 ];
 
@@ -620,8 +700,120 @@ function generatePractice() {
                         `  ${template.strKey2}: "${val2}",\n` +
                         `  ${template.numKey}: ${numVal}\n` +
                         `};\n`;
-        
-        if (Math.random() < 1/5) {
+        if (Math.random() < 1/9) {
+            if (Math.random() < 1/3) {
+                // Original: Accidental == on an existing property does not overwrite val2
+                code = baseObj +
+                       `${template.varName}["${template.strKey2}"] == "${varName}";\n` +
+                       `console.log(${template.varName}["${template.strKey2}"]);`;
+                currentAnswer = val2;
+            } else if (Math.random() < 1/2) {
+                // Variation 1: Accidental == when trying to add a brand-new property -> undefined
+                const formattedExtra = typeof template.extraVal === "string" ? `"${template.extraVal}"` : template.extraVal;
+                code = baseObj +
+                       `${template.varName}.${template.extraKey} == ${formattedExtra};\n` +
+                       `console.log(${template.varName}.${template.extraKey});`;
+                currentAnswer = "undefined";
+            } else {
+                // Variation 2: Accidental == on a numeric property via dot notation -> original numVal remains
+                const newNum = numVal + getRandomNumber(10, 1);
+                code = baseObj +
+                       `${template.varName}.${template.numKey} == ${newNum};\n` +
+                       `console.log(${template.varName}.${template.numKey});`;
+                currentAnswer = numVal;
+            }
+        }
+        else if (Math.random() < 1/8) {
+            // Two similar-looking key names: one holds a string, one holds a number
+            const similarPairs = [
+                { strK: "brand", numK: "band" },
+                { strK: "code", numK: "count" },
+                { strK: "color", numK: "column" },
+                { strK: "comet", numK: "count" },
+                { strK: "grade", numK: "glade" },
+                { strK: "label", numK: "level" },
+                { strK: "make", numK: "mark" },
+                { strK: "model", numK: "medal" },
+                { strK: "name", numK: "num" },
+                { strK: "place", numK: "plate" },
+                { strK: "price", numK: "prize" },
+                { strK: "role", numK: "rate" },
+                { strK: "score", numK: "scare" },
+                { strK: "side", numK: "size" },
+                { strK: "state", numK: "stage" },
+                { strK: "store", numK: "stone" },
+                { strK: "tier", numK: "time" },
+                { strK: "tile", numK: "time" },
+                { strK: "title", numK: "total" },
+                { strK: "username", numK: "usernum" },
+            ];
+            const pair = choice(similarPairs);
+            const offset = getRandomNumber(10, 2);
+ 
+            const similarObj = `const ${varName} = {\n` +
+                               `  ${pair.strK}: "${val1}",\n` +
+                               `  ${pair.numK}: ${numVal},\n` +
+                               `  ${template.strKey2}: "${val2}"\n` +
+                               `};\n`;
+
+            if (Math.random() < 1/3) {
+                // Access string key + number -> string concatenation (e.g., "1984" + 6 -> "19846")
+                const expr = Math.random() < 0.5
+                    ? `${varName}["${pair.strK}"] + ${offset}`
+                    : `${varName}.${pair.strK} + ${offset}`;
+                code = similarObj + `console.log(${expr});`;
+                currentAnswer = val1 + offset;
+            } else if (Math.random() < 1/2) {
+                // Access numeric key + number -> numeric addition (e.g., 250 + 6 -> 256)
+                const expr = Math.random() < 0.5
+                    ? `${varName}["${pair.numK}"] + ${offset}`
+                    : `${varName}.${pair.numK} + ${offset}`;
+                code = similarObj + `console.log(${expr});`;
+                currentAnswer = numVal + offset;
+            } else {
+                // Combine both similar keys in one expression (e.g., bookA.num + bookA.name -> "2501984")
+                const expr = Math.random() < 0.5
+                    ? `${varName}["${pair.numK}"] + ${varName}["${pair.strK}"]`
+                    : `${varName}.${pair.numK} + ${varName}.${pair.strK}`;
+                code = similarObj + `console.log(${expr});`;
+                currentAnswer = numVal + val1;
+            }
+        }
+        else if (Math.random() < 1/7) {
+            // Key and variable with the same name
+            if (Math.random() < 1/3) {
+                // Original: Variable shares name with strKey2, but quotes force literal key lookup -> val2
+                code = baseObj +
+                       `let ${template.strKey2} = "${varName}";\n` +
+                       `console.log(${template.varName}["${template.strKey2}"]);`;
+                currentAnswer = val2;
+            } else if (Math.random() < 1/2) {
+                // Variation 1: Variable holds strKey1, named after strKey2, used WITHOUT quotes -> val1
+                code = baseObj +
+                       `let ${template.strKey2} = "${template.strKey1}";\n` +
+                       `console.log(${template.varName}[${template.strKey2}]);`;
+                currentAnswer = val1;
+            } else {
+                // Variation 2: Dot notation with variable sharing strKey2's name -> ignores variable value, returns val2
+                code = baseObj +
+                       `let ${template.strKey2} = "${template.strKey1}";\n` +
+                       `console.log(${template.varName}.${template.strKey2});`;
+                currentAnswer = val2;
+            }
+        }
+        else if (Math.random() < 1/6) {
+            // Attempt to access a key that doesn't exist
+            if (Math.random() < 1/2) {
+                // Dot notation
+                code = baseObj + `console.log(${template.varName}.${varName});`;
+                currentAnswer = "undefined";
+            } else {
+                // Bracket notation
+                code = baseObj + `console.log(${template.varName}["${varName}"]);`;
+                currentAnswer = "undefined";
+            }
+        }
+        else if (Math.random() < 1/5) {
             // Access a number from an array inside an object
             const arrKey = choice(["nums", "points", "values", "stats"]);
             const arrLen = getRandomNumber(5, 3); // 3 or 4 numbers
