@@ -27,7 +27,7 @@ const sampleObjects = [
     {
         varName: "studentOne",
         className: "Student",
-        strKey1: "name", strVals1: ["Maya", "Liam", "Sofia", "Noah"],
+        strKey1: "name", strVals1: ["Maya", "Liam", "Sofia", "Noah", "Alma", "Alice", "Beth", "Carol", "Doris", "Eliza"],
         strKey2: "club", strVals2: ["Robotics", "Drama", "Chess", "Debate"],
         numKey: "grade", numVals: [9, 10, 11, 12],
         extraKey: "gpa", extraVal: 3.8
@@ -43,7 +43,7 @@ const sampleObjects = [
     {
         varName: "playerOne",
         className: "Player",
-        strKey1: "username", strVals1: ["PixelAce", "Nova99", "ShadowFox", "SkyWalker"],
+        strKey1: "username", strVals1: ["PixelAce", "Nova99", "ShadowFox", "SkyWalker", "StarPilot", "SeaCaptain", "VolcanoFighter", "IceSmasher", "FireEater", "RiverWarrior"],
         strKey2: "rank", strVals2: ["Bronze", "Silver", "Gold", "Platinum"],
         numKey: "score", numVals: [100, 250, 400, 550],
         extraKey: "lives", extraVal: 3
@@ -51,7 +51,7 @@ const sampleObjects = [
     {
         varName: "myPet",
         className: "Pet",
-        strKey1: "name", strVals1: ["Buddy", "Luna", "Milo", "Bella"],
+        strKey1: "name", strVals1: ["Buddy", "Luna", "Milo", "Bella", "Doggo", "Pupper", "Chewy", "Benny", "Choppers"],
         strKey2: "species", strVals2: ["dog", "cat", "rabbit", "hamster"],
         numKey: "age", numVals: [2, 4, 6, 8],
         extraKey: "adopted", extraVal: true
@@ -152,6 +152,17 @@ const bugScenarios = [
     },
     {
         lines: [
+            "const studentA = {",
+            "  name: \"#FIRSTNAME1#\",",
+            "  grade = 10,",
+            "  gpa: 3.7",
+            "};",
+            "console.log(studentA.name);"
+        ],
+        answer: "Line 3: Uses '=' instead of ':' to assign a property inside an object literal (should be grade: 10)."
+    },
+    {
+        lines: [
             "const studentB = {",
             "  'name': \"#FIRSTNAME1#\",",
             "  'grade': 11",
@@ -175,6 +186,28 @@ const bugScenarios = [
     {
         lines: [
             "const studentB = {",
+            "  'name': \"#FIRSTNAME1#\"",
+            "  'grade': 11,",
+            "  'gpa': 3.8",
+            "};",
+            "console.log(studentB.name);"
+        ],
+        answer: "Line 2: Missing comma after 'name': \"#FIRSTNAME1#\""
+    },
+    {
+        lines: [
+            "const studentA = {",
+            "  name: \"#FIRSTNAME1#\",",
+            "  grade: 10,",
+            "  gpa: 3.8",
+            ");",
+            "console.log(studentA.name);"
+        ],
+        answer: "Line 5: Missing closing curly bracket (should be };)."
+    },
+    {
+        lines: [
+            "const studentB = {",
             "  'name': \"#FIRSTNAME1#\";",
             "  'grade': 12,",
             "  'gpa': 3.9",
@@ -182,6 +215,17 @@ const bugScenarios = [
             "console.log(studentB.name);"
         ],
         answer: "Line 2: Line ends with semicolon, but should end with comma"
+    },
+    {
+        lines: [
+            "const studentB = {",
+            "  'name': \"#FIRSTNAME1#\",",
+            "  'grade': 12;",
+            "  'gpa': 3.9",
+            "};",
+            "console.log(studentB.name);"
+        ],
+        answer: "Line 3: Line ends with semicolon, but should end with comma"
     },
     {
         lines: [
@@ -199,6 +243,20 @@ const bugScenarios = [
     },
     {
         lines: [
+            "const car = {",
+            "  make: \"#CARMAKE#\",",
+            "  model: \"#CARMODEL#\",",
+            "  owner: \"#FIRSTNAME1#\"",
+            "  age_in_years: 5",
+            "};",
+            "car.owner = \"#FIRSTNAME2#\";",
+            "car.age_in_years++;",
+            "console.log(car.model);"
+        ],
+        answer: "Line 4: Missing a comma after \"#FIRSTNAME1#\" to separate the object properties."
+    },
+    {
+        lines: [
             "const car2 = {",
             "  make: \"#CARMAKE#\",",
             "  model: \"#CARMODEL#\",",
@@ -210,6 +268,20 @@ const bugScenarios = [
             "console.log(car.model);"
         ],
         answer: "Line 4: Keys cannot contain spaces without quotation marks. Should use either \"age in years\" or ageInYears or age_in_years as the key."
+    },
+    {
+        lines: [
+            "const car2 = {",
+            "  car make: \"#CARMAKE#\",",
+            "  model: \"#CARMODEL#\",",
+            "  owner: \"#FIRSTNAME1#\",",
+            "  age_in_years: 6",
+            "};",
+            "car2.owner = \"#FIRSTNAME2#\";",
+            "car2.age_in_years++;",
+            "console.log(car2.model);"
+        ],
+        answer: "Line 2: Keys cannot contain spaces without quotation marks. Should use either \"car make\" or carMake or car_make as the key."
     },
         {
         lines: [
@@ -225,6 +297,20 @@ const bugScenarios = [
         ],
         answer: "Line 4: Keys cannot contain minus without quotation marks. Should use either \"age-in-years\" or ageInYears or age_in_years as the key."
     },
+    {
+        lines: [
+            "const car3 = {",
+            "  car-make: \"#CARMAKE#\",",
+            "  model: \"#CARMODEL#\",",
+            "  owner: \"#FIRSTNAME1#\",",
+            "  age_in_years: 6",
+            "};",
+            "car3.owner = \"#FIRSTNAME2#\";",
+            "car3.age_in_years++;",
+            "console.log(car3.model);"
+        ],
+        answer: "Line 2: Keys cannot contain minus without quotation marks. Should use either \"car-make\" or carMake or car_make as the key."
+    },
             {
         lines: [
             "const car4 = {",
@@ -238,6 +324,20 @@ const bugScenarios = [
             "console.log(car.model);"
         ],
         answer: "Line 7: car.owner is a String. Using ++ will set the value to be NaN (not a number)"
+    },
+    {
+        lines: [
+            "const car4 = {",
+            "  make: \"#CARMAKE#\",",
+            "  model: \"#CARMODEL#\",",
+            "  owner: \"#FIRSTNAME1#\",",
+            "  age_in_years: 5",
+            "};",
+            "car4.owner = \"#FIRSTNAME2#\";",
+            "car4.model++;",
+            "console.log(car4.model);"
+        ],
+        answer: "Line 8: car4.model is a String. Using ++ will set the value to be NaN (not a number)"
     },
                 {
         lines: [
@@ -265,6 +365,18 @@ const bugScenarios = [
         ],
         answer: "Line 7: Dot notation looks for a literal property named 'key' (returning undefined). To use the variable, write book[key]."
     },
+    {
+        lines: [
+            "const book = {",
+            "  title: \"#CARMODEL# Adventures\",",
+            "  author: \"#FIRSTNAME1# Herbert\",",
+            "  pages: 412",
+            "};",
+            "book[pages] = 413;",
+            "console.log(book[\"pages\"]);"
+        ],
+        answer: "Line 6: When using bracket notation, there must be quotes around the property name. Should be book[\"pages\"] = 413;"
+    },
         {
         lines: [
             "const book = {",
@@ -276,6 +388,18 @@ const bugScenarios = [
             "console.log(book[key]);"
         ],
         answer: "Line 6: The key 'page' does not exist. Should be 'pages'"
+    },
+    {
+        lines: [
+            "const book = {",
+            "  title: \"#CARMODEL# of Dune\",",
+            "  author: \"#FIRSTNAME1# Herbert\",",
+            "  pages: 412",
+            "};",
+            "book.pages += 1;",
+            "console.log(pages);"
+        ],
+        answer: "Line 7: ReferenceError: pages is not defined. Must access the property through the object: console.log(book.pages); or console.log(book[\"pages\"]);"
     },
             {
         lines: [
@@ -312,6 +436,17 @@ const bugScenarios = [
         ],
         answer: "Line 6: Bracket notation requires quotes around the property name (game[\"players\"]), otherwise JavaScript looks for an undefined variable named players."
     },
+    {
+        lines: [
+            "const game = {",
+            "  title: \"Checkers\",",
+            "  players: 2,",
+            "  rating: 4.9",
+            "};",
+            "console.log(game[title]);"
+        ],
+        answer: "Line 6: Bracket notation requires quotes around the property name (game[\"title\"]), otherwise JavaScript looks for an undefined variable named title."
+    },
         {
         lines: [
             "const game: {",
@@ -326,7 +461,7 @@ const bugScenarios = [
     {
         lines: [
             "const game = [",
-            "  title: \"Chess\",",
+            "  title: \"Checkers\",",
             "  players: 2,",
             "  rating: 4.9",
             "];",
@@ -408,6 +543,18 @@ const bugScenarios = [
     {
         lines: [
             "const player = {",
+            "  username: \"#FIRSTNAME1#Coder99\",",
+            "  score: 50",
+            "};",
+            "player.score = 100;",
+            "player = { username: \"#FIRSTNAME1#Coder99\", score: 150 };",
+            "console.log(player.score);"
+        ],
+        answer: "Line 6: Attempts to reassign a 'const' object variable (TypeError). Modify the property directly instead: player.score = 150;"
+    },
+    {
+        lines: [
+            "const player = {",
             "  username, \"#FIRSTNAME1#Coder99\",",
             "  score, 50",
             "};",
@@ -426,6 +573,18 @@ const bugScenarios = [
             "console.log(movie.releaseyear);"
         ],
         answer: "Line 6: Property names are case-sensitive; 'releaseyear' should be 'releaseYear' (returns undefined)."
+    },
+    {
+        lines: [
+            "const movie = {",
+            "  title: \"Inception\",",
+            "  releaseYear: 2010,",
+            "  director: \"#FIRSTNAME1# Nolan\"",
+            "};",
+            "movie.releaseyear = 2012;",
+            "console.log(movie.releaseYear);"
+        ],
+        answer: "Line 6: Property names are case-sensitive; 'releaseyear' creates a brand-new property instead of updating 'releaseYear' (line 7 still outputs 2010)."
     },
     {
         lines: [
@@ -545,7 +704,7 @@ const bugScenarios = [
             "  firstName: \"#FIRSTNAME2#\",",
             "  lastName: \"#LASTNAME2#\"",
             "};",
-            "console.log(personTwo[lastName]);",
+            "console.log(personTwo[\"lastName\"]);",
             "// Expected output: \"#LASTNAME2#\""
         ],
         answer: "Line 3: ReferenceError: personTwo is not defined. The variable personTwo doesn't exist before line 6."
@@ -559,12 +718,12 @@ const bugScenarios = [
             "// Expected output: \"#FIRSTNAME1#\"",
             "const person2 = {",
             "  firstName; \"#FIRSTNAME2#\",",
-            "  lastName; \"#LASTNAME2#\"",
+            "  lastName: \"#LASTNAME2#\"",
             "};",
-            "console.log(person2[lastName]);",
+            "console.log(person2[\"lastName\"]);",
             "// Expected output: \"#LASTNAME2#\""
         ],
-        answer: "Line 7 and Line 8: Key/value pairs are seperated by semicolons, but should be colons"
+        answer: "Line 7: Key/value pair is separated by a semicolon, but should a colon"
     },
     {
         lines: [
@@ -574,6 +733,218 @@ const bugScenarios = [
             "console.log(profile);"
         ],
         answer: "Line 3: Invalid syntax combining dot and bracket notation; use profile.level = 5; or profile[\"level\"] = 5;"
+    },
+    {
+        lines: [
+            "const profile = new Object();",
+            "profile.[username] = \"elite#FIRSTNAME1#\";",
+            "profile.level = 5;",
+            "console.log(profile);"
+        ],
+        answer: "Line 2: Invalid syntax combining dot and bracket notation; use profile.username = \"elite#FIRSTNAME1#\"; or profile[\"username\"] = \"elite#FIRSTNAME1#\";"
+    },
+    {
+        lines: [
+            "const myBuddy = new Object();",
+            "myBuddy.name = '#DOGNAME#';",
+            "const myActionFigure = Object();",
+            "const myClassmate = {",
+            "  name: '#FIRSTNAME1#',",
+            "  age: 15",
+            "};",
+            "console.log(myBuddy.name);"
+        ],
+        answer: "Line 3: Missing the 'new' keyword when calling the constructor function. Should be const myActionFigure = new Object();"
+    },
+    {
+        lines: [
+            "const myBuddy = new Object();",
+            "myBuddy.name = '#DOGNAME#';",
+            "myBuddy.age: 3;",
+            "const myClassmate = {",
+            "  name: '#FIRSTNAME1#',",
+            "  age: 15",
+            "};",
+            "console.log(myBuddy.name);"
+        ],
+        answer: "Line 3: When adding an additional property and value to an object that was already constructed, use the assignment operator =. Should be myBuddy.age = 3;"
+    },
+    {
+        lines: [
+            "const user2 = ();",
+            "user2[\"firstName\"] = \"#FIRSTNAME2#\";",
+            "user2[\"lastName\"] = \"#LASTNAME2#\";",
+            "console.log(user2[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const user1 = {};",
+            "user1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "user1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(user1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 1: Curly braces '{}' must be used to create an empty object literal (const user2 = {};), not parentheses '()'."
+    },
+    {
+        lines: [
+            "const member2 = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(member2[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const member1 = {};",
+            "member1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "member1[\"lastName\"] : \"#LASTNAME1#\";",
+            "console.log(member1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 9: The assignment operator '=' must be used instead of ':' when assigning a value to a property outside of an object literal."
+    },
+    {
+        lines: [
+            "const customer2 = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(customer2[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const customer1 = {};",
+            "customer1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "customer1[lastName] = \"#LASTNAME1#\";",
+            "console.log(customer1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 9: Bracket notation requires quotes around the property name (customer1[\"lastName\"]), otherwise JavaScript treats lastName as an undeclared variable."
+    },
+    {
+        lines: [
+            "const account2 = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName; \"#LASTNAME2#\"",
+            "};",
+            "console.log(account2[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const account1 = {};",
+            "account1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "account1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(account1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 3: Key/value pair is separated by a semicolon, but should be a colon"
+    },
+    {
+        lines: [
+            "const student = {",
+            "  firstName: \"#FIRSTNAME2#\"",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(student[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const student1 = {};",
+            "student1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "student1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(student1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 2: Missing a comma after \"#FIRSTNAME2#\" to separate the object properties."
+    },
+    {
+        lines: [
+            "const employee = {",
+            "  firstName = \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(employee[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const employee1 = {};",
+            "employee1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "employee1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(employee1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 2: Uses '=' instead of ':' to assign a property inside an object literal (should be firstName: \"#FIRSTNAME2#\")."
+    },
+    {
+        lines: [
+            "const player = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(player[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const player1 = new Object();",
+            "player1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "player1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(player1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\"",
+            "player1 = {};"
+        ],
+        answer: "Line 12: Attempts to reassign a 'const' object variable (TypeError)."
+    },
+    {
+        lines: [
+            "const contact = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(contact[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const contact1 = Object();",
+            "contact1.firstName = \"#FIRSTNAME1#\";",
+            "contact1.lastName = \"#LASTNAME1#\";",
+            "console.log(contact1[\"firstName\"]);",
+            "// Expected output: \"#FIRSTNAME1#\"",
+            "console.log(contact2.firstName);"
+        ],
+        answer: "Line 7: Missing the new keyword. Should be const contact1 = new Object();"
+    },
+    {
+        lines: [
+            "const player = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(player[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const player1 = {};",
+            "player1[\"firstName\"] == \"#FIRSTNAME1#\";",
+            "player1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(player1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 8: Uses comparison operator '==' instead of assignment operator '=' (so player1.firstName remains undefined instead of \"#FIRSTNAME1#\")."
+    },
+    {
+        lines: [
+            "const guest = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(guest[\"LastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const guest1 = {};",
+            "guest1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "guest1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(guest1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 5: Property names are case-sensitive; 'LastName' should be 'lastName' (otherwise it outputs undefined instead of \"#LASTNAME2#\")."
+    },
+    {
+        lines: [
+            "const profile = {",
+            "  firstName: \"#FIRSTNAME2#\",",
+            "  lastName: \"#LASTNAME2#\"",
+            "};",
+            "console.log(profile[\"lastName\"]);",
+            "// Expected output: \"#LASTNAME2#\"",
+            "const profile1 = [];",
+            "profile1[\"firstName\"] = \"#FIRSTNAME1#\";",
+            "profile1[\"lastName\"] = \"#LASTNAME1#\";",
+            "console.log(profile1.firstName);",
+            "// Expected output: \"#FIRSTNAME1#\""
+        ],
+        answer: "Line 7: Uses square brackets '[]' (which creates an Array) instead of curly braces '{}' to create an empty object literal."
     }
 ];
 
