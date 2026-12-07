@@ -319,11 +319,11 @@ const bugScenarios = [
             "  owner: \"#FIRSTNAME1#\",",
             "  age_in_years: 5",
             "};",
-            "car.owner++;",
-            "car.age_in_years++;",
-            "console.log(car.model);"
+            "car4.owner++;",
+            "car4.age_in_years++;",
+            "console.log(car4.model);"
         ],
-        answer: "Line 7: car.owner is a String. Using ++ will set the value to be NaN (not a number)"
+        answer: "Line 7: car4.owner is a String. Using ++ will set the value to be NaN (not a number)"
     },
     {
         lines: [
