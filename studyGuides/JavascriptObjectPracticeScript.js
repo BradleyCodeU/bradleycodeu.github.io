@@ -181,7 +181,7 @@ const bugScenarios = [
             ";",
             "console.log(studentA.name);"
         ],
-        answer: "Line 4: Missing closing curly bracket"
+        answer: "Line 5: Missing closing curly bracket"
     },
     {
         lines: [
