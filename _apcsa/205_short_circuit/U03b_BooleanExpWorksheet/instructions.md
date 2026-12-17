@@ -2,6 +2,8 @@
 layout: project
 category: 205_short_circuit
 title: Boolean Expressions Worksheet
+tags:
+  - apcsa
 ---
 
 Complete the following:

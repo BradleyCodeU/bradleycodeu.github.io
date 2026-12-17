@@ -2,6 +2,8 @@
 layout: project
 category: unity2
 title: Unity 2 Simple Maze
+tags:
+  - gdad
 ---
 
 In this project you will create a simple maze or obstacle course that the player's avatar must navigate. Keep it simple. It should take 10 to 20 seconds to complete the maze.

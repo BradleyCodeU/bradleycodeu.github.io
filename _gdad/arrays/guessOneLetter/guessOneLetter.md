@@ -2,6 +2,8 @@
 layout: project
 category: arrays
 title: Guess One
+tags:
+  - gdad
 ---
 In HTML...
 - Create an H1 and give it the ID guessedLettersDisplay

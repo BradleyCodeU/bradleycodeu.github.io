@@ -2,6 +2,9 @@
 layout: project
 category: 101_primitive_types
 title: U01a Paint Calc Int Only
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 
 You are painting a room and need to calculate the amount of paint that must be purchased. All inputs and outputs will be stored as integers. Even the final cost will be an integer.

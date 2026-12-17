@@ -2,6 +2,8 @@
 layout: project
 category: ch57shortcircuitevaluation
 title: Boolean Review
+tags:
+  - apcsa
 ---
 
 Complete the following:

@@ -1,7 +1,9 @@
 ---
-  layout: default
-  title: A.I. and Cloud Computing Curriculum Overview
-  permalink: /aicc/
+layout: default
+title: A.I. and Cloud Computing Curriculum Overview
+permalink: /aicc/
+tags:
+  - aicc
 ---
 {% for unit in site.data.aicc_units[page.collection] %}
   {% if unit.title == 'menu1' %}{{ unit.content | markdownify }}{% endif %}

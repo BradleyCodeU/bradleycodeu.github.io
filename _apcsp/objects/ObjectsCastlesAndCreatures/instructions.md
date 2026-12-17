@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Castles And Creatures
+---
 # Castles and Creatures
 
 Create a function called printGameTitle that prints a fancy title. Returns nothing. Visit http://patorjk.com/software/taag/ to get a fancy ASCII art title

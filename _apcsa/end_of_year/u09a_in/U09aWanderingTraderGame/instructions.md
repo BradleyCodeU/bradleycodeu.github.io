@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: The Wandering Trader Game
+---
 # The Wandering Trader Game 
 
 Watch this [demo video](https://drive.google.com/file/d/1-qjtGv0k5DKRillzNJwYKPFgNv4__ELC/view?usp=sharing)

@@ -2,6 +2,9 @@
 layout: project
 category: ch4fundamentaldatatypes
 title: Ch4 Review Sheet
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 
 Download and fill in the following practice worksheet

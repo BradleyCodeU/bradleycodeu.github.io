@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Calling Functions
+tags:
+  - apcsp
 ---
 
 [Read this Python Functions tutorial first](/apcsp\py\pythonfunctions)

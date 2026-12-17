@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Walking And Jumping
+tags:
+  - apcsp
 ---
 Here are some [Scratch Tutorial videos](https://drive.google.com/drive/folders/128oYSzZetK25nTV-0YInwofJ_TrGKf3W?usp=sharing), I recommend watching the one about Jumping
 

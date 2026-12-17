@@ -2,6 +2,8 @@
 layout: project
 category: arrays
 title: Guess One Letter
+tags:
+  - gdad
 ---
 
 ## In HTML...

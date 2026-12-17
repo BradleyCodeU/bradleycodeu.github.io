@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: Ch2 Exercises 1, 5, 14
+tags:
+  - apcsa
 ---
 Rectangles and Points
 

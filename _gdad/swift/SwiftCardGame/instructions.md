@@ -2,6 +2,8 @@
 layout: project
 category: swift
 title: Swift Card Game
+tags:
+  - gdad
 ---
 
 Copy/paste your code from the P5Whiteboard project.

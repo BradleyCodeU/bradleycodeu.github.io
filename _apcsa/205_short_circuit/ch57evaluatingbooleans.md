@@ -2,6 +2,8 @@
 layout: project
 category: ch57shortcircuitevaluation
 title: Evaluating Boolean Expressions
+tags:
+  - apcsa
 ---
 
 Complete the following:

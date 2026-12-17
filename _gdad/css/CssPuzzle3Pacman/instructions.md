@@ -2,6 +2,8 @@
 layout: project
 category: css
 title: Css Puzzle 3 Pacman
+tags:
+  - gdad
 ---
 
 Using [PuzzleScript](https://www.puzzlescript.net/editor.html), create a puzzle game that is similar to [Pac-man](https://en.wikipedia.org/wiki/Pac-Man)... a "Pacman-like." The goal is to collect all of the Dots without touching any Ghosts.

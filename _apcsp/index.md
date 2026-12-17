@@ -1,7 +1,9 @@
 ---
-  layout: default
-  title: AP Computer Science Principles Curriculum Overview
-  permalink: /apcsp/
+layout: default
+title: AP Computer Science Principles Curriculum Overview
+permalink: /apcsp/
+tags:
+  - apcsp
 ---
 {% for unit in site.data.apcsp_units[page.collection] %}
   {% if unit.title == 'menu1' %}{{ unit.content | markdownify }}{% endif %}

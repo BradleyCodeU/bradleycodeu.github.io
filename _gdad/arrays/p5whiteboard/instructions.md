@@ -2,6 +2,8 @@
 layout: project
 category: arrays
 title: P5 Whiteboard
+tags:
+  - gdad
 ---
 
 Create a P5js application that allows you to draw pictures.

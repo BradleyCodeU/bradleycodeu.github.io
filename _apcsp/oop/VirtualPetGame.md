@@ -2,6 +2,8 @@
 layout: project
 category: oop
 title: Virtual Pet Game
+tags:
+  - apcsp
 ---
 
 We will create a game based on taking care of pets. In order to make this game interesting, you can't tell if a pet is hungry or thirsty or wants to play... you can only see if they are happy or not happy. The player will need to guess what the pet needs to make them happy.

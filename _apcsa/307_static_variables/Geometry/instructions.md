@@ -2,6 +2,8 @@
 layout: project
 category: 307_static_variables
 title: Geometry
+tags:
+  - apcsa
 ---
 
 Create a static class named Geometry that only contains static methods:

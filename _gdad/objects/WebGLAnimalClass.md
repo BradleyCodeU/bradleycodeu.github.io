@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: WebGL Animal Class
+tags:
+  - gdad
 ---
 
 Turn your single animal statue into a class. Don't name it "AnimalClass". Name the class Pig or Rabbit or Mouse or whatever it is. In the head section of index.html, add a link to the new js file.

@@ -2,6 +2,8 @@
 layout: project
 category: agile
 title: Unity Space Shooter V1
+tags:
+  - gdad
 ---
 
 Create a new 3D Unity project named Space Shooter.

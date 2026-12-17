@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Create Practice 1
+tags:
+  - apcsp
 ---
 
 NOTE: You MAY complete this project with a partner.

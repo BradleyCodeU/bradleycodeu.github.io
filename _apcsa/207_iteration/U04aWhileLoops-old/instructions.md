@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: While Loops
+---
 # While Loops
 ---
 Write while loops that will print

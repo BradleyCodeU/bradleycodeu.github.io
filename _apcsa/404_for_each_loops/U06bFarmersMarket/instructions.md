@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each_loops
 title: U06b Farmers Market Game
+tags:
+  - apcsa
 ---
 
 

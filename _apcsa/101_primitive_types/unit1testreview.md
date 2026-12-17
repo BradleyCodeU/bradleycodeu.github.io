@@ -2,6 +2,9 @@
 layout: default
 category: 101_primitive_types
 title: Unit 1 Test Review
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 AP CS A
 Unit 1 Test Topic List

@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: Forms School Club V2
+tags:
+  - gdad
 ---
 This project is Part 2 of the School Club project. Copy/paste your code from that project into this one.
 

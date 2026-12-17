@@ -2,6 +2,9 @@
 layout: project
 category: 101_primitive_types
 title: Kings Island
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 
 

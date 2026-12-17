@@ -2,6 +2,8 @@
 layout: project
 category: p5js
 title: P5 Click Draw
+tags:
+  - gdad
 ---
 
 Combine your code from your drawing and Khan Academy's Constellation Maker

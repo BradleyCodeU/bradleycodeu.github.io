@@ -2,6 +2,8 @@
 layout: project
 category: css
 title: Css Puzzle 2 Zelda
+tags:
+  - gdad
 ---
 
 Using [Puzzlescript](https://www.puzzlescript.net/editor.html), create a dungeon-crawler game that is similar to the original [Legend of Zelda](https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)) game... a "Zelda-like." The goal is to collect one-time-use swords (one-time-use in order to make the game more interesting), kill trolls, unlock doors with keys (by pushing the key into the locked door), and reach the exit of the dungeon (the goal).

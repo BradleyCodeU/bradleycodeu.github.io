@@ -1,4 +1,9 @@
-# FRQ #2 Parabola
+---
+tags:
+  - apcsa
+title: FRQ 2 Parabola
+---
+# FRQ 2 Parabola
 A parabola is a graph defined by the equation 𝑦 = 𝑎𝑥<sup>2</sup> + 𝑏𝑥 + 𝑐, where 𝑎, 𝑏, and 𝑐 are all integers and 𝑎 is non-zero. The 𝑥-value
 of the axis of symmetry of a parabola is defined by the double -𝑏 / 2𝑎. A point is a pair of integer values, 𝑥 and 𝑦. A point is defined to be on a parabola if it satisfies the equation of the parabola. Consider the examples in the table below:
 

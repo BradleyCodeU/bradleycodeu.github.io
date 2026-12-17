@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Multi-page Website 1
+tags:
+  - gdad
 ---
 
 Read this tutorial about the [HTML5 \<nav\> tag](https://www.w3schools.com/tags/tag_nav.asp){:target="_blank"}

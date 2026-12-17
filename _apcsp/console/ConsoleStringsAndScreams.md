@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Strings and Screams
+tags:
+  - apcsp
 ---
 Concepts: concatenation, len(), string indexing, string slice
 

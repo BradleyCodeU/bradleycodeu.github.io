@@ -2,6 +2,8 @@
 layout: project
 category: u09a_in
 title: U09a Dog With A Job
+tags:
+  - apcsa
 ---
 
 Use the super class Dog to create a new subclass and test all subclass methods in the DogTester class.

@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Tk Try Load File
+tags:
+  - apcsp
 ---
 
 I recommend switching to IDLE for this project (it's already installed on your PC), because Mu will save your text file in a _weird_ place. When you run this code for the first time...

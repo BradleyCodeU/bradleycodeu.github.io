@@ -2,6 +2,8 @@
 layout: project
 category: u03arrayMethods
 title: Baby Name Data
+tags:
+  - aicc
 ---
 
 Baby Name Data

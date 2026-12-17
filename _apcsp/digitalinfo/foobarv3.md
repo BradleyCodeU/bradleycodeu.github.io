@@ -2,6 +2,8 @@
 layout: project
 category: digitalinfo
 title: Text Games Foobar v3
+tags:
+  - apcsp
 ---
 In this version we are adding NPCs (non-player characters) that you can talk to and with whom you can trade items.
 

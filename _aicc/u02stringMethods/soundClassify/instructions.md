@@ -2,6 +2,8 @@
 layout: project
 category: u02stringMethods
 title: Sound Classify
+tags:
+  - aicc
 ---
 
 Using Teachable Machine, teach a model to classify audio by recording short sound samples.

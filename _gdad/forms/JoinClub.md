@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: Join Club
+tags:
+  - gdad
 ---
 Create a webpage for a club, so that new members can sign-up and join the club.
 

@@ -2,6 +2,8 @@
 layout: project
 category: u02_classification
 title: localStorage Shopping List v2
+tags:
+  - aicc
 ---
 
 Continue working on your previous project.

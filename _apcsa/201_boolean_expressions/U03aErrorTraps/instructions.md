@@ -2,6 +2,8 @@
 layout: project
 category: 201_boolean_expressions
 title: U03a Error Traps
+tags:
+  - apcsa
 ---
 Conditional statements are often used to catch input values that are inaccurate.
 

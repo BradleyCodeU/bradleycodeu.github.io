@@ -3,6 +3,8 @@ layout: project
 category: ch762darrays
 title: MC Pet Random Names
 permalink: /apcsa/ch762darrays/ch7mcpetrandomnames/
+tags:
+  - apcsa
 ---
 
 # PetWolf Random Names

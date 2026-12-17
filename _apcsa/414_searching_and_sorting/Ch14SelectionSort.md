@@ -2,6 +2,8 @@
 layout: project
 category: ch14sortingandsearching
 title: SelectionSort
+tags:
+  - apcsa
 ---
 
 For the AP Exam, you're required to know how 3 popular sort routines work. Watch the following video about the Selection sort routine.

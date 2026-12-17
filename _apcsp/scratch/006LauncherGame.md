@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Launcher Game
+tags:
+  - apcsp
 ---
 
 Watch the tutorial video here:

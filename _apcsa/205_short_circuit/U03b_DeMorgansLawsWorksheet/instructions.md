@@ -2,6 +2,8 @@
 layout: project
 category: 205_short_circuit
 title: De Morgans Laws Worksheet
+tags:
+  - apcsa
 ---
 
 Complete the following:

@@ -2,6 +2,8 @@
 layout: project
 category: ch14sortingandsearching
 title: Insertion Sort
+tags:
+  - apcsa
 ---
 
 Watch the following video about the Insertion sort routine

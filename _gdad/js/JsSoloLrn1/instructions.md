@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Js SoloLrn 1
+tags:
+  - gdad
 ---
 
 Go to sololearn and click "Courses" and then "Introduction to JavaScript"

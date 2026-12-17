@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: SoloLrn Python Basics
+tags:
+  - apcsp
 ---
 
 Go to [https://www.sololearn.com/en/learn/courses/python-introduction](https://www.sololearn.com/en/learn/courses/python-introduction) and complete Module 1 "Getting Started with Python" 

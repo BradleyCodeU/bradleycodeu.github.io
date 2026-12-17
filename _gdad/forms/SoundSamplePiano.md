@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: Sound Sample Piano
+tags:
+  - gdad
 ---
 ![Screenshot of Sample Sequencer](/gdad\forms\samplesequencer.jpg)
 

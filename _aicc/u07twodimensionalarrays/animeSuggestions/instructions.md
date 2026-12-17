@@ -2,6 +2,8 @@
 layout: project
 category: u07twodimensionalarrays
 title: Anime Suggestions
+tags:
+  - aicc
 ---
 
 Anime Suggestions

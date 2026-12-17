@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Dictionaries 3 Looping Through A Dictionary
+tags:
+  - apcsp
 ---
 
 Use the keys() method to get all **key names** in the dictionary, one by one:

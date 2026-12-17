@@ -2,6 +2,8 @@
 layout: project
 category: ch9inheritance
 title: Clock Class
+tags:
+  - apcsa
 ---
 
 Implement a class Clock with getHours and getMinutes methods that return the current time using java.time.LocalTime ([demo here](https://repl.it/@JustinRiley1/clock)) Also provide a getTime method that returns a string with the hours and minutes by calling the getHours and getMinutes methods.

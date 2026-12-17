@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Sell Phones
+tags:
+  - apcsp
 ---
 In this project you will work with an argument, convert to int, and return a value
 

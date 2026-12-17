@@ -2,6 +2,8 @@
 layout: project
 category: u01numbersAndStrings
 title: U01 Random Music
+tags:
+  - aicc
 ---
 
 Generative Music is a process of algorithmically creating sound or melodies often using randomness.

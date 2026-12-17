@@ -2,6 +2,8 @@
 layout: project
 category: unity2
 title: Unity 2 Pacman Horror
+tags:
+  - gdad
 ---
 
 Create a dark, 3D Pacman horror game.

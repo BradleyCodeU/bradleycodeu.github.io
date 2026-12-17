@@ -1,5 +1,9 @@
-
-
+---
+tags:
+  - aicc
+title: Baseball Tracker part 1
+---
+Baseball Tracker part 1
 
 The Design Thinking process involves multiple steps... empathize, define, ideate, prototype, build, and test
 

@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: Ch2 Substring
+---
 # Ch2 Substring
 
 

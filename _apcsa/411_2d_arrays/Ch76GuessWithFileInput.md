@@ -2,6 +2,8 @@
 layout: project
 category: ch762darrays
 title: Guess With File Input
+tags:
+  - apcsa
 ---
 Load a "word bank" from an external text file, sort the words into a 2D array.
 

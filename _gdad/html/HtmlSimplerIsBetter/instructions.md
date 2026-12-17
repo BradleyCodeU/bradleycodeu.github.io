@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Html Simpler is Better
+tags:
+  - gdad
 ---
 
 

@@ -2,6 +2,8 @@
 layout: project
 category: ch10interfaces
 title: Comparable
+tags:
+  - apcsa
 ---
 The Comparable interface compares objects of the same type. The required method compareTo returns an integer with a value of -1 if the base object comes before the compared object, a 0 if the objects are equal, or a 1 if the base object comes after the compared object. The nice thing about the Comparable interface is you get to pick the instance variable that you want to use for comparison. The only restriction is that the item of comparison must be an Object. ie - It doesn’t work with ints and doubles. We will use the Person’s name in this case.
 

@@ -2,6 +2,8 @@
 layout: default
 category: ch57shortcircuitevaluation
 title: And Or Not Examples
+tags:
+  - apcsa
 ---
 
 

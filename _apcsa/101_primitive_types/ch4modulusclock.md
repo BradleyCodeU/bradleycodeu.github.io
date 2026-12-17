@@ -2,6 +2,9 @@
 layout: project
 category: ch4fundamentaldatatypes
 title: Ch4 Modulus Clock
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 Create a program that uses integer division and modulus division to calculate the [MILITARY TIME](https://en.wikipedia.org/wiki/24-hour_clock) after a specified number of hours and minutes.
 

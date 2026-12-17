@@ -2,6 +2,8 @@
 layout: project
 category: binary
 title: Octal Worksheet
+tags:
+  - apcsp
 ---
 
 Take a screenshot and complete in Notability OR copy/paste the output into a text editor like Google Docs, Microsoft Word, or the iOS Notes app. Set the font to COURIER NEW and complete the worksheet.

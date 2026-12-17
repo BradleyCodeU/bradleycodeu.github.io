@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: Ch2 Club Meeting
+tags:
+  - apcsa
 ---
 
 Here is the Random API: [https://docs.oracle.com/javase/8/docs/api/java/util/Random.html](https://docs.oracle.com/javase/8/docs/api/java/util/Random.html)

@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Tip Calculator
+tags:
+  - apcsp
 ---
 
 You ```MUST validate the input using Try/Except``` or the program will crash.

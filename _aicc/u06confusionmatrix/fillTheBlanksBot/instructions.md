@@ -2,6 +2,8 @@
 layout: project
 category: u06confusionmatrix
 title: Fill The Blanks Bot
+tags:
+  - aicc
 ---
 
 Create a chatbot app that uses a Markov chain to try to fill in the blanks.

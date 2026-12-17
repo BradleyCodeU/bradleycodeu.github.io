@@ -2,6 +2,8 @@
 layout: project
 category: swift
 title: Swift Card Game
+tags:
+  - gdad
 ---
 
 Create a card game app with a single button that simulates a random 2-player game.

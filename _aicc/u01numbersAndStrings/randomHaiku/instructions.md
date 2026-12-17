@@ -2,6 +2,8 @@
 layout: project
 category: u01generativeart
 title: U01 Random Haiku
+tags:
+  - aicc
 ---
 
 Generative Text is a process of algorithmically creating words, poems, or stories often using randomness.

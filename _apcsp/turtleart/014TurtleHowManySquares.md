@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle How Many Squares
+tags:
+  - apcsp
 ---
 [Read this tutorial about using Python's input() function](https://www.w3schools.com/python/ref_func_input.asp){:target="_blank"}
 

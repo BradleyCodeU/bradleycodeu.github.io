@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: Seating Chart
+tags:
+  - apcsa
 ---
 When people are in unfamiliar seating arrangement, they generally prefer to maximize their distance from already occupied seats, by occupying the middle of the longest region of empty seats.
 

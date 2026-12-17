@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Printf Loops
+tags:
+  - apcsp
 ---
 
 Concepts: printf-style formatting, While loops, input, multiplication

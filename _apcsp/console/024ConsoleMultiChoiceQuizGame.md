@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Multiple Choice Quiz Game
+tags:
+  - apcsp
 ---
 In this project you will use while loop, not, input, print, and a few other things.
 

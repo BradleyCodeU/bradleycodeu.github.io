@@ -2,6 +2,8 @@
 layout: project
 category: 201_boolean_expressions
 title: U03a Basketball App
+tags:
+  - apcsa
 ---
 
 1. Create a public static method named haveSameJerseyNumber that takes two BasketballPlayer objects as arguments. Return true if the jerseyNumbers are equal otherwise return false.

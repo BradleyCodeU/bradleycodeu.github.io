@@ -2,6 +2,8 @@
 layout: project
 category: ch8designingclasses
 title: Geometry Class
+tags:
+  - apcsa
 ---
 Create a class called Geometry that only contains static methods:
 

@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each_loops
 title: CB Array 2
+tags:
+  - apcsa
 ---
 
 Go to [https://codingbat.com/java/Array-2](https://codingbat.com/java/Array-2){:target="_blank"} and make sure that you are LOGGED IN to Coding Bat.

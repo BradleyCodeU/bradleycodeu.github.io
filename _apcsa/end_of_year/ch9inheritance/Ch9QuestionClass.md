@@ -2,6 +2,8 @@
 layout: project
 category: ch9inheritance
 title: Question Class
+tags:
+  - apcsa
 ---
 Ever wonder how electronic quizzes and tests are created? Your job is to make several different types of questions using the Question class.
 

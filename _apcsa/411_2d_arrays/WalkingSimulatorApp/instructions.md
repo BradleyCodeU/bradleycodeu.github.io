@@ -2,6 +2,8 @@
 title: Walking Simulator App
 layout: project
 category: 411_2d_arrays
+tags:
+  - apcsa
 ---
 
 Create a program where a player navigates a 2D grid. The goal is to visit every single "tile" on the map. The game tracks which tiles have been visited and ends only when the entire map has been explored.

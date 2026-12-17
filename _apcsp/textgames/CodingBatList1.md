@@ -2,6 +2,8 @@
 layout: project
 category: textgames
 title: Coding Bat List 1
+tags:
+  - apcsp
 ---
 
 Go to [https://codingbat.com/python/List-1](https://codingbat.com/python/List-1)

@@ -2,6 +2,8 @@
 layout: project
 category: u06confusionmatrix
 title: Should Bot
+tags:
+  - aicc
 ---
 
 Create a chatbot app that randomly answers this or that questions

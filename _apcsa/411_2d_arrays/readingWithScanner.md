@@ -2,6 +2,8 @@
 layout: project
 category: ch762darrays
 title: Reading With Scanner
+tags:
+  - apcsa
 ---
 
 Reading with Scanner class: A simple text scanner which can parse primitive types and strings using regular expressions.

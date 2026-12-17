@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Js Change Text
+tags:
+  - gdad
 ---
 
 Read this page first: [https://www.w3schools.com/js/js_events.asp](https://www.w3schools.com/js/js_events.asp){:target="_blank"}

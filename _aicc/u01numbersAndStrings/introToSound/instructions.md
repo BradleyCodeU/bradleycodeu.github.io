@@ -2,6 +2,8 @@
 layout: project
 category: u01numbersAndStrings
 title: U01 Intro To Sound
+tags:
+  - aicc
 ---
 
 Create a simple audio player app.

@@ -2,6 +2,8 @@
 layout: project
 category: ch762darrays
 title: Writing External File
+tags:
+  - apcsa
 ---
 Read this tutorial about [writing with FileWriter](/apcsa\ch762darrays\writingWithFileWriter/)
 

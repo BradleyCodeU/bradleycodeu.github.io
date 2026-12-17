@@ -2,6 +2,8 @@
 layout: project
 category: u03arrayMethods
 title: Flatworld Flowers
+tags:
+  - aicc
 ---
 
 In p5js create simulated flowers.

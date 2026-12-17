@@ -2,6 +2,8 @@
 layout: project
 category: swift
 title: Swift Ch7 to 12
+tags:
+  - gdad
 ---
 
 

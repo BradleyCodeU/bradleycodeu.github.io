@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: JS Form Game 2
+tags:
+  - gdad
 ---
 Continue your form game by creating the next 3 trivia questions (Q3, Q4, and Q5).
 

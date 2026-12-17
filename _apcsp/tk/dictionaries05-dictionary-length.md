@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Dictionaries 5 Dictionary Length
+tags:
+  - apcsp
 ---
 
 To determine how many items (key-value pairs) a dictionary has, use the **len()** method.

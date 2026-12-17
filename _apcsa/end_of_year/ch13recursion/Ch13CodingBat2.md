@@ -2,6 +2,8 @@
 layout: project
 category: ch13recursion
 title: CodingBat 2 countX and countHi
+tags:
+  - apcsa
 ---
 
 Go to [https://codingbat.com/java/Recursion-1](https://codingbat.com/java/Recursion-1)

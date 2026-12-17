@@ -2,6 +2,8 @@
 layout: project
 category: ch5decisions
 title: Find Distance
+tags:
+  - apcsa
 ---
 You have two errands to run today. Your friend wants you to be able to go out tonight, so he agrees to run one of your errands for you.  
 Imagine that you have a map of the area on a coordinate plane. Prompt for the x and y coordinates of your house. Next, prompt for the x and y coordinates of each errand location.  

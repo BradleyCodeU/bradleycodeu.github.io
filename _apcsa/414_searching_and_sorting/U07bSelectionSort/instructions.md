@@ -2,6 +2,8 @@
 title: Selection Sort
 layout: project
 category: 414_searching_and_sorting
+tags:
+  - apcsa
 ---
 
 # SelectionSort

@@ -2,6 +2,8 @@
 layout: project
 category: ch3implementingclasses
 title: Food Review
+tags:
+  - apcsa
 ---
 
 1. Go to this repository: https://github.com/BradleyCodeU/munchhilliard/tree/main/java-classes (Links to an external site.)

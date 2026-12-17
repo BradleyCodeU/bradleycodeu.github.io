@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: Minecraft Random Names
+tags:
+  - apcsa
 ---
 
 In the `src` folder, you will write your code in the `MCRandomNames.java` file.

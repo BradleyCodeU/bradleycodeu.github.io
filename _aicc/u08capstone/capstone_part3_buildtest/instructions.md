@@ -2,6 +2,8 @@
 layout: project
 category: u06_capstone
 title: Capstone Part 3 Build and Test
+tags:
+  - aicc
 ---
 
 Objective: Develop and analyze the performance of 2 predictive artificial intelligence models, focusing on data sourcing, ethical considerations, training, and testing for accuracy.

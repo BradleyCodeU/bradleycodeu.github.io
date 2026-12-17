@@ -2,6 +2,8 @@
 layout: project
 category: practice2
 title: Practice2CreateCode
+tags:
+  - apcsp
 ---
 
 _Note: You will use your Foobar v2 code for the Practice Create Task. This is just practice so your code doesn't need to be \*perfect.\* It just needs to run without giving you errors._

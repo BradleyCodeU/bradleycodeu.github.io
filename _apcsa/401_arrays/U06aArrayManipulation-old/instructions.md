@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: U06a Array Manipulation
+tags:
+  - apcsa
 ---
 Manipulate data stored in an array.
 

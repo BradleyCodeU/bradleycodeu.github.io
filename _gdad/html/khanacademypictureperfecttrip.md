@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: KhanAcademy Picture Perfect Trip
+tags:
+  - gdad
 ---
 
 Watch this [KhanAcademy HTML images tutorial](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/p/html-images)

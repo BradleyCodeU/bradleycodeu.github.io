@@ -2,6 +2,8 @@
 layout: project
 category: ch9inheritance
 title: Virtual Pet Game
+tags:
+  - apcsa
 ---
 
 Here is a [demo video](https://drive.google.com/file/d/12lmCfq5ru7Vth4apWrTKk2eomeqEvJ-J/view?usp=sharing) of the Virtual Pet Game

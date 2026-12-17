@@ -2,6 +2,8 @@
 layout: project
 category: u03arrayMethods
 title: Mask Photobooth
+tags:
+  - aicc
 ---
 
 Create a photobooth app that allows the user to select from several masks, switch backgrounds, and capture the canvas as an image.

@@ -2,6 +2,8 @@
 layout: project
 category: ch9inheritance
 title: UML Diagram
+tags:
+  - apcsa
 ---
 
 Read through the memberships and products that will be available at the

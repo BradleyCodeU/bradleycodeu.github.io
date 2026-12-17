@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: SoloLrn JS Objects
+tags:
+  - gdad
 ---
 Go to [https://www.sololearn.com/learning/1024](https://www.sololearn.com/learning/1024)
 

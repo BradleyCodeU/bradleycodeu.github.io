@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Empty A Tk Text Entry Box
+tags:
+  - apcsp
 ---
 
 <p>How do you empty a Text Entry Box in Tkinter?</p>

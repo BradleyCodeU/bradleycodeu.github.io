@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Find Distance
+tags:
+  - apcsp
 ---
 
 Create a function named findDistance that requires FOUR arguments: x1, y1, x2, y2

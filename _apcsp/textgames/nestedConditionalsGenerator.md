@@ -2,6 +2,8 @@
 layout: project
 category: textgames
 title: Nested Conditionals Generator
+tags:
+  - apcsp
 ---
 
 Repl.it version [here](https://repl.it/@JustinRiley1/PythonNestedConditionalsPracticeGenerator?v=1)

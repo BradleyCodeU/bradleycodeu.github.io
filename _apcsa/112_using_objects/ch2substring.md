@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: Ch2 Substring
+tags:
+  - apcsa
 ---
 
 In this project you will demonstrate the use of several String methods including substring, indexOf, toUpperCase, toLowerCase, and length

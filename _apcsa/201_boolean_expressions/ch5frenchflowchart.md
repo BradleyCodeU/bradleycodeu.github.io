@@ -2,6 +2,8 @@
 layout: project
 category: ch5decisions
 title: French Flowchart
+tags:
+  - apcsa
 ---
 For this project, you will review the rules for French country names and then fix/redesign the flowchart below.
 

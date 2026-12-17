@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Console Fill in the Blank Quiz Game
+---
 #  Console Fill in the Blank Quiz Game
 ---
 In this project you will use a while loop, not, input, print, lists/arrays, append, and a few other things.

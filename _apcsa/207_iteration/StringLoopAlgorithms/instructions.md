@@ -2,6 +2,8 @@
 layout: project
 category: 207_iteration
 title: StringLoopAlgorithms
+tags:
+  - apcsa
 ---
 Concepts: for loops, String methods, Integer.parseInt(String s)
 

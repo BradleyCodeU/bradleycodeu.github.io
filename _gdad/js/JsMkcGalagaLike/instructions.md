@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Js Makecode Galaga Like
+tags:
+  - gdad
 ---
 
 On [https://arcade.makecode.com/](https://arcade.makecode.com/) create a Galaga-like, Space Invaders-style, shoot 'em up game. Invaders keep showing up from the screen edges and you must shoot them. [https://en.wikipedia.org/wiki/Shoot_%27em_up](https://en.wikipedia.org/wiki/Shoot_%27em_up)

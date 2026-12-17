@@ -2,6 +2,8 @@
 layout: project
 category: 301_writing_classes
 title: Coin Flipper
+tags:
+  - apcsa
 ---
 
 In Coin.java, fill in the missing code.

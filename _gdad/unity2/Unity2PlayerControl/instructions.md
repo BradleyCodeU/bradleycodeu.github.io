@@ -2,6 +2,8 @@
 layout: project
 category: unity2
 title: Unity 2 Player Control
+tags:
+  - gdad
 ---
 
 Create a new scene and name it PlayerControl. Import the starter files below.

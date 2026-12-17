@@ -2,6 +2,8 @@
 layout: project
 category: 408_arraylists
 title: Pizza Toppings
+tags:
+  - apcsa
 ---
 
 Concepts covered in this project: ArrayList, the limits of FOR EACH loops. In certain use cases, a FOR EACH loop will generate errors.

@@ -3,6 +3,8 @@ layout: project
 category: objects
 title: Chatbots
 permalink: /apcsp/objects/chatbots/
+tags:
+  - apcsp
 ---
 # Chatbots
 

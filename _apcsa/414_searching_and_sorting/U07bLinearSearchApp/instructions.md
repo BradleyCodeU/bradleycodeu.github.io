@@ -2,6 +2,8 @@
 title: Linear Sear App
 layout: project
 category: 414_searching_and_sorting
+tags:
+  - apcsa
 ---
 # Linear Search
 

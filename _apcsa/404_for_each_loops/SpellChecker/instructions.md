@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each
 title: SpellChecker
+tags:
+  - apcsa
 ---
 
 In this project, you will use an array of English words from a text file to see if a given word is spelled correctly.

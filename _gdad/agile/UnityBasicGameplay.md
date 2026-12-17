@@ -2,6 +2,8 @@
 layout: project
 category: agile
 title: Unity Basic Gameplay
+tags:
+  - gdad
 ---
 
 Complete Create with Code > Unit 2 - Basic Gameplay > Lessons 2.1 through 2.4

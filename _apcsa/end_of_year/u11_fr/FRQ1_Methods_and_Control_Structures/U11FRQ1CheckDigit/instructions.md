@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: FRQ 1 CheckDigit
+---
 # FRQ 1 CheckDigit 
 
 This question involves the use of check digits, which can be used to help detect if an error has occurred when a number

@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: Forms KhanAcademy Variables
+tags:
+  - gdad
 ---
 First, make sure you are LOGGED IN to Khan Academy so that your work is saved.
 

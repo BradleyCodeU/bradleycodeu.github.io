@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Js SoloLrn 2
+tags:
+  - gdad
 ---
 
 Go to [https://www.sololearn.com/learn/courses/javascript-introduction](https://www.sololearn.com/learn/courses/javascript-introduction)

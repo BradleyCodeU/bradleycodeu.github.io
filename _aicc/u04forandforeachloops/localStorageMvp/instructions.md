@@ -2,6 +2,8 @@
 layout: project
 category: u04forandforeachloops
 title: localStorage MVP
+tags:
+  - aicc
 ---
 
 

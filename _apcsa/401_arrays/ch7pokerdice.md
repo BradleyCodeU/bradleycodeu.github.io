@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: Poker Dice
+tags:
+  - apcsa
 ---
 You will be writing a Java program that plays the game Poker Dice. In
 this game five dice are rolled and scored as if they were a hand of

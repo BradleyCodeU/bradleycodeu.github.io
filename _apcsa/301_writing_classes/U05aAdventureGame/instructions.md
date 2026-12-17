@@ -2,6 +2,8 @@
 layout: project
 category: 301_writing_classes
 title: Adventure Game
+tags:
+  - apcsa
 ---
 
 We will divide up the work of coding these classes and we will "call dibs" on different parts of the code.

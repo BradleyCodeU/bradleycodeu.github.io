@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: WebGL game v2
+tags:
+  - gdad
 ---
 
 Create a simple P5js game in which you are collecting pickups and earning points. Maybe you are trying to collect the pickups before they hit the floor? Maybe you are racing against a timer?

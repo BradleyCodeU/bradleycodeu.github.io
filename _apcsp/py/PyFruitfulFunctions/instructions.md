@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Fruitful Functions
+---
 [Read this tutorial first](https://bradleycodeu.github.io/apcsp/py/pythonfunctions)
 
 Mr. Riley has created 4 weird functions and he needs you to test them to make sure that they work correctly. Write 2 tests for each function (8 total tests).

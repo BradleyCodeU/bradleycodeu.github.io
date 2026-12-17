@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Buy Phones
+tags:
+  - apcsp
 ---
 
 Read this [Python Functions tutorial](/apcsp/py/pythonfunctions/) and this page about the [Python float function](https://www.w3schools.com/python/ref_func_float.asp){:target="_blank"}

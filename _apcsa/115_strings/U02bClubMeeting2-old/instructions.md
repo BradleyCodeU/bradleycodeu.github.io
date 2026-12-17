@@ -2,6 +2,8 @@
 layout: project
 category: 115_strings
 title: U02b Club Meeting
+tags:
+  - apcsa
 ---
 Ch2 Club Meeting
 

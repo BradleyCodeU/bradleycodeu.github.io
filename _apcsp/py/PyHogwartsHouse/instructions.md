@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Hogwarts House
+tags:
+  - apcsp
 ---
 
 Read these tutorials:

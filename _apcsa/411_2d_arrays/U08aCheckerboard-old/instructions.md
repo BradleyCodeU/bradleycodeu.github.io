@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: Checkerboard
+---
 # Checkerboard
 
 

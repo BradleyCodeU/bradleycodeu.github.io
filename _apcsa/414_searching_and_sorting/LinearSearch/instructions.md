@@ -2,6 +2,8 @@
 title: Linear Search App
 layout: project
 category: 414_searching_and_sorting
+tags:
+  - apcsa
 ---
 
 

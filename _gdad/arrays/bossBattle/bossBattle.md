@@ -2,6 +2,8 @@
 layout: project
 category: arrays
 title: Boss Battle
+tags:
+  - gdad
 ---
 In your HTML file...
 - create a div and give it the id "bossHealthBox"

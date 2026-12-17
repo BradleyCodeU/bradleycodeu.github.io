@@ -2,6 +2,8 @@
 layout: project
 category: ch762darrays
 title: Reading External File
+tags:
+  - apcsa
 ---
 
 Read this tutorial about [reading files with Scanner](/apcsa\ch762darrays\readingWithScanner/)

@@ -2,6 +2,8 @@
 layout: project
 category: u05whileandnestedloops
 title: Simple Chatbot
+tags:
+  - aicc
 ---
 
 Create a chatbot that uses a JavaScript object to store keywords and replies.

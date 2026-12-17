@@ -2,6 +2,8 @@
 title: Checkboard
 layout: project
 category: 411_2d_arrays
+tags:
+  - apcsa
 ---
 # Checkerboard
 

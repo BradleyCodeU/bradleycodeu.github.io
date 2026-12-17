@@ -2,6 +2,8 @@
 layout: project
 category: u05whileandnestedloops
 title: RPS Trigrams
+tags:
+  - aicc
 ---
 
 Add pattern recognition to your Rock Paper Scissors bot. In this version, your bot will be able to learn. When finished, you will use the browser console to show that the botMemory is growing and that new trigrams are being added.

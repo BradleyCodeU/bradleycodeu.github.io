@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Racing Game
+tags:
+  - apcsp
 ---
 
 Download this starter project: [Starter for Racing Game](https://drive.google.com/uc?export=download&id=1Wmks4TXO19Z0Qe_1jkIFJQ_mFmmQw0FJ)

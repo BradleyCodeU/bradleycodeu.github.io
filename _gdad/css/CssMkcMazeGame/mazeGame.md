@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: MC Maze Game
+tags:
+  - gdad
 ---
 NOTE: You may use built-in backgrounds/tiles, but you must DRAW YOUR OWN SPRITES.
 

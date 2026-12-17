@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each
 title: Trivia Game
+tags:
+  - apcsa
 ---
 
 Create a trivia game with FIVE question.

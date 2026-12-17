@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Console Strings and Screams
+---
 # Console Strings and Screams
 ---
 Concepts: concatenation, len(), string indexing, string slice

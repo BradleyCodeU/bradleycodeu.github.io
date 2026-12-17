@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: Objects Foobar Game
+tags:
+  - gdad
 ---
 
 

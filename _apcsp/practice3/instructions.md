@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Create Practice 3
+---
 # Create Practice 3  
 
 With your partner, create an app that stores a collection of things. Each thing has 3 or more details (key/value pairs).

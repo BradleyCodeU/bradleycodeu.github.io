@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Club Page v1
+tags:
+  - gdad
 ---
 Create a simple website for a REAL Bradley club using id and class.
 

@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: If Not Equal To
+tags:
+  - apcsp
 ---
 Python if not equal to
 

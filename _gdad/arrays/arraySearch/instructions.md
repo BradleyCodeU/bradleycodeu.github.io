@@ -2,6 +2,8 @@
 layout: project
 category: arrays
 title: Array Search
+tags:
+  - gdad
 ---
 
 In your HTML file, create...

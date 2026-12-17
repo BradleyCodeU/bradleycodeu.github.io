@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Cheese Chase
+tags:
+  - apcsp
 ---
 
 Download this starter file: [Starter for Scratch v3](https://drive.google.com/uc?export=download&id=1w85rgclsDclxrUD7ghlALJR4paiWWOsn)

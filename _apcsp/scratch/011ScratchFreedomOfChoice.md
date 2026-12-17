@@ -1,7 +1,9 @@
 ---
-  layout: project
-  category: scratch
-  title: Freedom Of Choice
+layout: project
+category: scratch
+title: Freedom Of Choice
+tags:
+  - apcsp
 ---
 
 Either start with one of these game ideas: [https://drive.google.com/open?id=1r-veNY78dhw9W_dRKlGgIOXSwCNrUr-2]

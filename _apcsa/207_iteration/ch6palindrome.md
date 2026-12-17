@@ -2,6 +2,8 @@
 layout: project
 category: 207_iteration
 title: Palindrome Checker
+tags:
+  - apcsa
 ---
 A palindrome is a string that reads the same forwards as well as backwards. There can be numerical palindromes like "1331" or words that are palindromes like "racecar".
 

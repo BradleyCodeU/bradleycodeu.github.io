@@ -2,6 +2,8 @@
 layout: project
 category: p5js
 title: Bubble Game v2
+tags:
+  - gdad
 ---
 
 In this project you will extend your simple Javascript / P5.JS clicker game.

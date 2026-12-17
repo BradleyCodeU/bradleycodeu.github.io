@@ -2,6 +2,8 @@
 layout: project
 category: practice3
 title: Practice3CreateVideo
+tags:
+  - apcsp
 ---
 Submit a demo video less than 1 minute in length that shows input, shows output, and demonstrates 1 or more features. Use the iPad floating keyboard because it looks better.
 

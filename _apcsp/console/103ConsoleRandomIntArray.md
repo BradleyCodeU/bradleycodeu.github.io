@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Random Int Array
+tags:
+  - apcsp
 ---
 
 Concepts: arrays, random numbers, append, for loop, for each loop, modulus, concatenate

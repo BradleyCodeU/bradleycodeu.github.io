@@ -2,6 +2,8 @@
 layout: project
 category: textgames
 title: Array Practice Generator
+tags:
+  - apcsp
 ---
 
 Repl.it version [here](https://repl.it/@JustinRiley1/PythonArrayPracticeGenerator?v=1)

@@ -2,6 +2,8 @@
 layout: project
 category: ch3implementingclasses
 title: Ch3 Shoes
+tags:
+  - apcsa
 ---
 Create a Shoes class and add a 2nd test to its tester file, ShoesTester.
 

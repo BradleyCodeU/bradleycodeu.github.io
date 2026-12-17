@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: sequence
+---
 
 *3 wks*, Vocab: array, iteration, iterate through an array, input, for each loops, input validation, try/except, conditionals, functions, preconditional loop, postconditional loop, pseudocode,
 

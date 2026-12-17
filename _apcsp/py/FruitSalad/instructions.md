@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Fruit Salad
+tags:
+  - apcsp
 ---
 
 I kind of hate online recipes. They start off with a long rambling story... "It's the perfect side dish for a summer BBQ, or enjoy it as a healthy dessert." Then they talk about all the different alternative substitutions you could make... "It's also delightful served over vanilla ice cream for dessert, topped with a dollop of whipped cream." Where is the recipe?! Just give me the recipe!

@@ -2,6 +2,8 @@
 layout: project
 category: oop
 title: Chili Cook-off Game
+tags:
+  - apcsp
 ---
 
 

@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Hourly and Yearly Wages
+tags:
+  - apcsp
 ---
 You ```MUST validate the input using Try/Except``` or the program will crash.
 

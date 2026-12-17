@@ -2,6 +2,8 @@
 layout: project
 category: u4b_nl
 title: U04b For Loops
+tags:
+  - apcsa
 ---
 
 Write For loops that will compute

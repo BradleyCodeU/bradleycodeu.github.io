@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.inFolder("_aicc")
+    - file.ext == "md"
+views:
+  - type: table
+    name: View
+    order:
+      - file.name
+      - tags
+      - title

@@ -2,6 +2,8 @@
 layout: project
 category: practice3
 title: Practice3Create3B
+tags:
+  - apcsp
 ---
 
 NOTE: Remember that question 3b-v is a trap. Do NOT answer question 3b-v by saying "my code could not be written without this list"

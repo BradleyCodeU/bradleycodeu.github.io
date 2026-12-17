@@ -2,6 +2,8 @@
 layout: project
 category: ch57shortcircuitevaluation
 title: Short-Circuit Worksheet
+tags:
+  - apcsa
 ---
 
 Complete the following:

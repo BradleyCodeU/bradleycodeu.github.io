@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: JS Form Game 1
+tags:
+  - gdad
 ---
 Create two trivia questions.
 

@@ -2,6 +2,8 @@
 layout: project
 category: turtlegames
 title: Tina and Tommy's Colors
+tags:
+  - apcsp
 ---
 Not only can we rename Turtles, we can have more than one! Let's give Tina a friend named Tommy:
 ```python

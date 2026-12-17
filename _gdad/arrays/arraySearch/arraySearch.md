@@ -1,3 +1,8 @@
+---
+tags:
+  - gdad
+title: Array Search
+---
 # Array Search
 ---
 

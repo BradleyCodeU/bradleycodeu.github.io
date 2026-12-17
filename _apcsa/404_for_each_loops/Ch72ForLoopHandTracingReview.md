@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each_loops
 title: Hand Tracing Review
+tags:
+  - apcsa
 ---
 Submit on Canvas
 

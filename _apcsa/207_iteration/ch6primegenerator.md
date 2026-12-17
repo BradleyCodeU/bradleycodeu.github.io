@@ -2,6 +2,8 @@
 layout: project
 category: 207_iteration
 title: Prime Generator
+tags:
+  - apcsa
 ---
 
 Using the [PrimePrinter starter code below](#primeprinter), write a program that prompts the user for an integer and then prints out all prime numbers up to that integer.

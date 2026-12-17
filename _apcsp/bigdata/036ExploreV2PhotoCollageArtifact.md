@@ -2,6 +2,8 @@
 layout: project
 category: bigdata
 title: Explore V2 Photo Collage Artifact
+tags:
+  - apcsp
 ---
 Building on the Innovation Report that you wrote, create a photo-collage digital artifact. To make the photo-collage, you might want to use PowerPoint, Google Slides, Word,
 Google Docs, Photoshop, Google Drawings, Canva app, PicCollage app, Pic Stitch app, or Adobe Spark Post app. Save your photo-collage as an image. **There are SIX parts

@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each_loops
 title: Array List Review Wordlists
+tags:
+  - apcsa
 ---
 These exercises will allow you to have some practice with the idea of ArrayLists, and more practice with programs structured using functions and procedures.
 

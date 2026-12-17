@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Trivia High Low
+tags:
+  - apcsp
 ---
 Create a variable called score and set it to some large number (for example, 10 or 100).
 

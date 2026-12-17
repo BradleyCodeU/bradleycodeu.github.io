@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: U02a Dollar
+tags:
+  - apcsa
 ---
 
 New coders will often use the double datatype to store an amount of money. This could lead to strange amounts of money or floating-point rounding errors.

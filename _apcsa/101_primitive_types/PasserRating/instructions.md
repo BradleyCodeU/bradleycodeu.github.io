@@ -2,6 +2,9 @@
 layout: project
 category: 101_primitive_types
 title: Passer Rating
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 
 

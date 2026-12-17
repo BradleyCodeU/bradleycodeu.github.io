@@ -1,7 +1,9 @@
 ---
-  layout: default
-  title: APCSA Curriculum Overview
-  permalink: /apcsa/
+layout: default
+title: APCSA Curriculum Overview
+permalink: /apcsa/
+tags:
+  - apcsa
 ---
 
 {% for unit in site.data.apcsa_units[page.collection] %}

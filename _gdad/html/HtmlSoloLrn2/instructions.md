@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Html SoloLrn 2
+tags:
+  - gdad
 ---
 First, go to https://www.sololearn.com
 

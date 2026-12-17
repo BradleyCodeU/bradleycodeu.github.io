@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: Ch2 String Exercises
+tags:
+  - apcsa
 ---
 Create *ONE* Java program that does *ALL* of the following:
 

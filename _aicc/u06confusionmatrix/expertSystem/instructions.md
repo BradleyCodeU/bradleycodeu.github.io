@@ -2,6 +2,8 @@
 layout: project
 category: u06confusionmatrix
 title: Expert System
+tags:
+  - aicc
 ---
 
 Create a chatbot app that can guess what animal you are thinking.

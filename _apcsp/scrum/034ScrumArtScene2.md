@@ -2,6 +2,8 @@
 layout: project
 category: scrum
 title: Scrum Art Scene 2
+tags:
+  - apcsp
 ---
 This project is to be completed with your assigned group of 3 or more.
 

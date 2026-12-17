@@ -2,6 +2,9 @@
 layout: project
 category: ch4fundamentaldatatypes
 title: Ch4 Weird Calc
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 Write a program that prompts the user for two integers and then prints
 

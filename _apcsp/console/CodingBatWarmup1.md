@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Coding Bat Warmup 1
+tags:
+  - apcsp
 ---
 
 Go to https://codingbat.com/python and create an account using you HCSD email information.

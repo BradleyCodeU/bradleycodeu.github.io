@@ -2,6 +2,9 @@
 layout: project
 category: 101_primitive_types
 title: U01a ASCII Art
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 
 First, read this tutorial about Java escape characters (a.k.a. escape sequences): [https://www.javatpoint.com/java-escape-characters](https://www.javatpoint.com/java-escape-characters)

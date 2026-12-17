@@ -2,6 +2,8 @@
 layout: project
 category: textgames
 title: Array Search
+tags:
+  - apcsp
 ---
 Create a very long array of strings that people using your app will be able to search. You can copy/paste one of these:
 

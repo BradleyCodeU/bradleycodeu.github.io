@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Dollar Convert
+tags:
+  - apcsp
 ---
 Copy/paste this starter code: [https://repl.it/@JustinRiley1/dollar-convert-starter-code](https://repl.it/@JustinRiley1/dollar-convert-starter-code)
 

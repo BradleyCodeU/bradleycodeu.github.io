@@ -2,6 +2,8 @@
 layout: project
 category: ch8designingclasses
 title: Robot Class
+tags:
+  - apcsa
 ---
 
 Implement a class Robot that simulates a robot wandering on an infinite plane. The robot is located at a point with integer coordinates and faces north, east, south, or west. Supply methods:

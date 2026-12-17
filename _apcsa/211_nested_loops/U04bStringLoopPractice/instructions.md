@@ -2,6 +2,8 @@
 layout: project
 category: u04b-nested-loops
 title: String Loop Practice
+tags:
+  - apcsa
 ---
 
 1

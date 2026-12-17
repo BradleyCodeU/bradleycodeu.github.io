@@ -2,6 +2,8 @@
 layout: project
 category: 307_static_variables
 title: Robot
+tags:
+  - apcsa
 ---
 
 Concepts: static variables, static methods, a quick introduction to ArrayList

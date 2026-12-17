@@ -2,6 +2,8 @@
 layout: project
 category: 101_primitive_types
 title: Ch1 Computer Parts
+tags:
+  - apcsa
 ---
 
 Complete the following review exercises. Write your answers in the Canvas assignment text box.

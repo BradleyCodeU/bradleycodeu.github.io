@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Pseudocode 3P Pong
+tags:
+  - apcsp
 ---
 Write pseudocode that explains how to code a 3-player Pong game.
 

@@ -2,6 +2,8 @@
 layout: project
 category: p5js
 title: Midterm
+tags:
+  - gdad
 ---
 ![Example screenshot](/gdad\p5js\midtermscreenshot.PNG)
 

@@ -2,6 +2,8 @@
 layout: project
 category: 115_strings
 title: U02b Minecraft Pet Wolf
+tags:
+  - apcsa
 ---
 Minecraft Pet Wolf
 

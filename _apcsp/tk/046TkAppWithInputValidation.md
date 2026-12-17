@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Tk App With Input Validation
+tags:
+  - apcsp
 ---
 Follow the directions in the Tk lesson 4 [Grid, Entry, and Messagebox video](https://drive.google.com/file/d/18mbOExKqetH_uKfzx0EoMf6QpucpWVGk/view?usp=sharing) and your finished Tkinter app should look [something like this ](https://drive.google.com/open?id=1E0xU9b5N5_I6BCC73QEDc8hZNQA_W_WT)
 

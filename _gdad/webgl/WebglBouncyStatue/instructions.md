@@ -2,6 +2,8 @@
 layout: project
 category: webgl
 title: WebGL Bouncy Statue
+tags:
+  - gdad
 ---
 
 Remix this p5js starter project by clicking File > Duplicate: https://editor.p5js.org/rileyju/sketches/jXvXxb9va

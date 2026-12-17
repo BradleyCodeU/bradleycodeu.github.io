@@ -2,6 +2,8 @@
 layout: project
 category: swift
 title: Swift All About Me
+tags:
+  - gdad
 ---
 
 Create a simple iOS app with at least 5 pages (view controllers).

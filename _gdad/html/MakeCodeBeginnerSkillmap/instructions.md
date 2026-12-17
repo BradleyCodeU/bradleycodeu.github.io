@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Html Makecode Beginner Skillmap
+tags:
+  - gdad
 ---
 
 REMEMBER: You may use built-in backgrounds/tiles, but you must DRAW YOUR OWN SPRITES.

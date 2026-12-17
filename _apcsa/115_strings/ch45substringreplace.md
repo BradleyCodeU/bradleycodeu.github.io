@@ -2,6 +2,8 @@
 layout: project
 category: ch45strings
 title: Replace
+tags:
+  - apcsa
 ---
 Starter template: [https://repl.it/@JustinRiley1/227SubstringReplace-Template#README.md](https://repl.it/@JustinRiley1/227SubstringReplace-Template#README.md)
 

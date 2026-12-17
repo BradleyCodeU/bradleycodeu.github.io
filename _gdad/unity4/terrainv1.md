@@ -2,6 +2,8 @@
 layout: project
 category: unity3d
 title: Terrain v1
+tags:
+  - gdad
 ---
 First... download these terrain assets and add them to your Terrain project.
 

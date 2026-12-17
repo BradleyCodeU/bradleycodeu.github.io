@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Change Text With JS
+tags:
+  - gdad
 ---
 Read this page first: [https://www.w3schools.com/js/js_intro.asp](https://www.w3schools.com/js/js_intro.asp){:target="_blank"}
 

@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: Pizza Toppings
+tags:
+  - apcsa
 ---
 Read this [w3schools ArrayList tutorial](https://www.w3schools.com/java/java_arraylist.asp){:target="_blank"}
 

@@ -2,6 +2,8 @@
 layout: project
 category: u03arrayMethods
 title: Fuzzy Search
+tags:
+  - aicc
 ---
 
 

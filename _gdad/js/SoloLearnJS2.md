@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: SoloLrn JS Basics
+tags:
+  - gdad
 ---
 
 [https://www.sololearn.com/learning/1024](https://www.sololearn.com/learning/1024)

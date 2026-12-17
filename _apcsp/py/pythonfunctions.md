@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Python Functions
+tags:
+  - apcsp
 ---
 A function is a behavior. It completes a task. The names of functions should be verbs. For example, makeStudentEmail, sayBonjour, or sendTweet. Functions help us break large tasks down into smaller individual actions that are easy to test and can be reused. Using functions becomes more important as we start to write longer and more complex programs.
 

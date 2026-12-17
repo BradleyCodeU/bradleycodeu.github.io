@@ -2,6 +2,8 @@
 layout: project
 category: u01numbersAndStrings
 title: U01 CodeCademy JS 2
+tags:
+  - aicc
 ---
 
 Go to [https://www.codecademy.com/courses/introduction-to-javascript/](https://www.codecademy.com/courses/introduction-to-javascript/)

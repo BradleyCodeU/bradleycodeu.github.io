@@ -1,4 +1,9 @@
-# FRQ Arrays/ArrayLists
+---
+tags:
+  - apcsa
+title: FRQ Arrays and ArrayLists
+---
+# FRQ Arrays and ArrayLists
 
 In a certain school, students are permitted to enroll in one elective class from a list of electives offered. Because there are a limited number of spaces in each class for students, and because some electives are more popular than others, a lottery system was devised by the school to assign students to electives. 
 

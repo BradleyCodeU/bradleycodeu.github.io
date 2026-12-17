@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle Drawings At Random Locations
+tags:
+  - apcsp
 ---
 Pick two simple drawings from the list below (ghost and pumpkin, for example). You MAY re-use your code from the TrtSimpleDrawing project for one of them.
 

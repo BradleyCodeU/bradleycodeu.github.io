@@ -2,6 +2,8 @@
 layout: project
 category: u01numbersAndStrings
 title: U01 Intro To Art
+tags:
+  - aicc
 ---
 
 Generative Art is a process of algorithmically generating graphics/patterns/shapes often using randomness.

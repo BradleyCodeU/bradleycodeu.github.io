@@ -2,6 +2,8 @@
 layout: project
 category: unity1
 title: SoloLrn Csharp Basics
+tags:
+  - gdad
 ---
 
 Go to [https://www.sololearn.com/learning/1080](https://www.sololearn.com/learning/1080) 

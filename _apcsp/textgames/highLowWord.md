@@ -2,6 +2,8 @@
 layout: project
 category: textgames
 title: High Low Word
+tags:
+  - apcsp
 ---
 Read this article about the [random choice method](https://www.w3schools.com/python/ref_random_choice.asp){:target="_blank"}
 

@@ -8,6 +8,8 @@ collections:
   gdad:
     output: true
     permalink: /gdad/:path/
+  gdad_units:
+    output: false
   apcsp:
     output: true
     permalink: /apcsp/:path/

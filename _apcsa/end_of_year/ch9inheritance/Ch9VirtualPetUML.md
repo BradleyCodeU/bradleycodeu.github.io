@@ -2,6 +2,8 @@
 layout: project
 category: ch9inheritance
 title: Virtual Pet UML
+tags:
+  - apcsa
 ---
 
 Plan an inheritance hierarchy for a virtual pet game. At the top of the hierarchy will be an [abstract](https://www.w3schools.com/java/java_abstract.asp){:target="_blank"} Pet class that contains all of the shared attributes and shared methods. Starter code for the Pet class is [here](/apcsa\ch9inheritance\Pet.java){:target="_blank"}. Each child class only needs to add new attributes, new methods, and override basic methods with more specific implementation.

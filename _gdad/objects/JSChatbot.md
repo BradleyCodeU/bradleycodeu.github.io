@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: JS Chatbot
+tags:
+  - gdad
 ---
 
 Read this tutorial about [Javascript objects](https://www.w3schools.com/js/js_objects.asp){:target="_blank"}

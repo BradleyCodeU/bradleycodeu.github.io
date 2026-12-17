@@ -2,6 +2,8 @@
 layout: project
 category: 207_iteration
 title: CodingBatWarmup1
+tags:
+  - apcsa
 ---
 
 Go to https://codingbat.com/ and create an account using you HCSD email information.

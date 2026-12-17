@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Buy Sell Phones
+tags:
+  - apcsp
 ---
 Copy/paste this starter code: [https://repl.it/@JustinRiley1/BuySellPhones-starter](https://repl.it/@JustinRiley1/BuySellPhones-starter)
 

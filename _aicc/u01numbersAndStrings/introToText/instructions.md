@@ -2,6 +2,8 @@
 layout: project
 category: u01numbersAndStrings
 title: U01 Intro To Text
+tags:
+  - aicc
 ---
 
 Make a random text generator

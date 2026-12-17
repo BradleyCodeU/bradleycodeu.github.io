@@ -2,6 +2,8 @@
 layout: project
 category: u02stringMethods
 title: Image Classify
+tags:
+  - aicc
 ---
 
 Using Teachable Machine, train an Image Model to recognize either:

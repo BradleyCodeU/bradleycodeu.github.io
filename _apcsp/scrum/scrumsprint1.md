@@ -2,6 +2,8 @@
 layout: project
 category: scrum
 title: Scrum Sprint 1
+tags:
+  - apcsp
 ---
 
 * TOC

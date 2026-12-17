@@ -2,6 +2,8 @@
 layout: project
 category: u4b-nested-loops
 title: U04b 2D Squares
+tags:
+  - apcsa
 ---
 
 Try to complete this code in the most efficient way, by using one static method.

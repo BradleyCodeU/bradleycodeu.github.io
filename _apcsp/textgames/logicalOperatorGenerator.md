@@ -2,6 +2,8 @@
 layout: project
 category: textgames
 title: Logical Operator Generator
+tags:
+  - apcsp
 ---
 
 Repl.it version [here](https://repl.it/@JustinRiley1/PythonLogicalOperatorsGenerator?v=1)

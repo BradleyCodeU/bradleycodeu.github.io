@@ -2,6 +2,8 @@
 layout: project
 category: ch45strings
 title: Phone Number
+tags:
+  - apcsa
 ---
 Prompt user for a telephone number and store it as a string variable.
 If the length of the string is NOT 10, then print an error like "not a 10-digit number" UNLESS the phone number was "911"

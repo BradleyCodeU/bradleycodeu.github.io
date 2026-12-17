@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle Random Shapes
+tags:
+  - apcsp
 ---
 This exercise is all about using random numbers in Python. [https://www.pythonforbeginners.com/random/how-to-use-the-random-module-in-python](https://www.pythonforbeginners.com/random/how-to-use-the-random-module-in-python)
 

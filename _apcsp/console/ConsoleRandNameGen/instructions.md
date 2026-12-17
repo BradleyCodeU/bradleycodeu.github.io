@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Random Name Generator
+---
 # Random Name Generator Project Details:
 
 Decide what type of a generator you are going to make. Ideas include: Video Game Titles, New Sports Teams, Bad Guy Names and Powers, Heavy Metal Band Names, NPC Speech Text, Horse/My Little Pony/Unicorn Names, Harry Potter Characters, Celebrity Gossip News, Book Titles and Authors, Clickbait Article Titles, Random Poetry.

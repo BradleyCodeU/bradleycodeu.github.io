@@ -1,8 +1,9 @@
 ---
-
 layout: project
 category: scratch
 title: Shapes And Initials
+tags:
+  - apcsp
 ---
 
 For the following assignment, you will NOT use xy coordinates. Instead, you will use "Move ?? Steps" and "Turn ?? Degrees." You must also use "Repeat ??" loops whenever possible.

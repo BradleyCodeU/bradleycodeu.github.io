@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Global Variables
+tags:
+  - apcsp
 ---
 
 This code will cause an error...

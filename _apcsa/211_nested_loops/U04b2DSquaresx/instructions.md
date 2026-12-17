@@ -2,6 +2,8 @@
 layout: project
 category: u4b_nl
 title: U04b 2D Squares
+tags:
+  - apcsa
 ---
 
 https://bradleycodeu.github.io/apcsa/207_iteration/ch6squares/

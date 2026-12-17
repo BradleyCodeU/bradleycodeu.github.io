@@ -2,6 +2,8 @@
 layout: project
 category: ch3implementingclasses
 title: Employee
+tags:
+  - apcsa
 ---
 Implement a class Employee. An employee has a first name (a string), last name (a string), and a salary (a double).
 

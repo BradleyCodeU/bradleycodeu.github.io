@@ -2,6 +2,8 @@
 layout: project
 category: swift
 title: Swift Stack View App
+tags:
+  - gdad
 ---
 
 What are your favorite foods?

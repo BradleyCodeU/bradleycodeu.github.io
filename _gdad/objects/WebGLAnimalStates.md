@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: WebGL Animal States
+tags:
+  - gdad
 ---
 
 Go to your animal class.

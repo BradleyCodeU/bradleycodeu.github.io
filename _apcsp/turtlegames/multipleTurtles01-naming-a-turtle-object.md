@@ -2,6 +2,8 @@
 layout: project
 category: turtlegames
 title: Naming a Turtle Object
+tags:
+  - apcsp
 ---
 Tina is a Turtle that you control with code.
 But what's a turtle? It's what's called an object. This means that a programmer has written some code that we can use to do cool things. In Tina's case, she knows how to go ```

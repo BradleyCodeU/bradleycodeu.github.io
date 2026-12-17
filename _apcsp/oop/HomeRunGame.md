@@ -2,6 +2,8 @@
 layout: project
 category: oop
 title: Home Run Game
+tags:
+  - apcsp
 ---
 
 In this project you will create a Home Run derby simulator with a BaseballPlayer class to generate multiple pitchers and multiple batters.

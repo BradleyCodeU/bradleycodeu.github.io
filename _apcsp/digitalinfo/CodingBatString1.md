@@ -2,6 +2,8 @@
 layout: project
 category: digitalinfo
 title: Coding Bat String 1
+tags:
+  - apcsp
 ---
 
 Go to [https://codingbat.com/python/String-1](https://codingbat.com/python/String-1)

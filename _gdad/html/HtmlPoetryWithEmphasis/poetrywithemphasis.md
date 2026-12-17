@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Poetry with Emphasis
+tags:
+  - gdad
 ---
 
 Watch this [KhanAcademy tutorial about text emphasis](https://www.khanacademy.org/computing/hour-of-code/hour-of-html/pt/html-text-emphasis)

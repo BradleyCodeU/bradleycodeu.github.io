@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Js Makecode Jungle Platformer
+tags:
+  - gdad
 ---
 
 

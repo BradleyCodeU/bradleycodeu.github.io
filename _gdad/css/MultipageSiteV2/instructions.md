@@ -2,6 +2,8 @@
 layout: project
 category: css
 title: Multipage Site V2
+tags:
+  - gdad
 ---
 
 For this project you will continue working on your multi-page website with the same group of 2-4 people.

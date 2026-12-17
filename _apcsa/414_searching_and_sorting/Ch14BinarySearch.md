@@ -2,6 +2,8 @@
 layout: project
 category: ch14sortingandsearching
 title: Binary Search
+tags:
+  - apcsa
 ---
 Watch the videos about search routines. You have been utilizing a linear search each time you use a loop to look at each item in an array until you match the element for which you are looking. A linear search or sequential search is a method for finding an element within a list. It sequentially checks each element of the list until a match is found or the whole list has been searched.
 

@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Simpler is Better
+tags:
+  - gdad
 ---
 
 Watch this video about how [Simpler is Better](https://drive.google.com/file/d/1HiiWKlO2ekEdB7l4oBIpXzYNez4pog1H/view?usp=sharing){:target="_blank"} in web design.

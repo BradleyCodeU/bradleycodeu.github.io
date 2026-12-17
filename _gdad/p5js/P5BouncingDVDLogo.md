@@ -2,6 +2,8 @@
 layout: project
 category: p5js
 title: P5 Bouncing DVD Logo
+tags:
+  - gdad
 ---
 
 Concepts covered in this project:

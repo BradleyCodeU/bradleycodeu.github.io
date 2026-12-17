@@ -2,6 +2,8 @@
 layout: project
 category: scrum
 title: Scrum Sprint 2
+tags:
+  - apcsp
 ---
 This project is to be completed with your assigned group of 3 or more. Your team will focus on ONE of the scenes during this sprint... either cityScene, countryScene, or underwaterScene. Only that ONE scene needs to look nice and organized.
 

@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Py Weight On Planets
+tags:
+  - apcsp
 ---
 
 On Earth, gravity has a value of **9.81** N/Kg (Newtons per kilogram). Because the Moon has about one-sixth of the gravity that Earth does, you would weigh less standing on it. On the Moon, gravity has a value of 1.622 N/Kg.

@@ -2,6 +2,8 @@
 layout: project
 category: u06_capstone
 title: Capstone Part 4 Present and Interview
+tags:
+  - aicc
 ---
 
 PART 4: PRESENTATION & INTERVIEW

@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Boss Battle
+---
 # Boss Battle
 ---
 This project uses [nested conditionals](https://geek-university.com/python/nested-if-statements/) and [logical operators](https://www.tutorialspoint.com/python/logical_operators_example.htm).

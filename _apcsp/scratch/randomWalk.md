@@ -1,7 +1,9 @@
 ---
-  layout: project
-  category: scratch
-  title: Random Walk
+layout: project
+category: scratch
+title: Random Walk
+tags:
+  - apcsp
 ---
 Switch the sprite to any animal other than the cat.
 

@@ -2,6 +2,8 @@
 layout: project
 category: 207_iteration
 title: For Loops
+tags:
+  - apcsa
 ---
 Write For loops that will compute
 

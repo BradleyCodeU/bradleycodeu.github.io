@@ -2,6 +2,8 @@
 title: Ticket Prices
 category: 411_2d_arrays
 layout: project
+tags:
+  - apcsa
 ---
 # Ticket Prices
 

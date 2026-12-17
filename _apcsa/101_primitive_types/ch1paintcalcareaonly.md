@@ -2,6 +2,8 @@
 layout: project
 category: 101_primitive_types
 title: Ch1 Paint Calc Area Only
+tags:
+  - apcsa
 ---
 
 

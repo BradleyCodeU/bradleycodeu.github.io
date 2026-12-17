@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle How Many Squares
+tags:
+  - apcsp
 ---
 Turtle How Many Squares
 

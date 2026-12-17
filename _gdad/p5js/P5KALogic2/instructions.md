@@ -2,6 +2,8 @@
 layout: project
 category: p5js
 title: P5 KA Logic 2
+tags:
+  - gdad
 ---
 
 NOTE: YOU MUST BE LOGGED INTO KHANACADEMY.ORG IN ORDER FOR YOUR WORK TO BE SAVED

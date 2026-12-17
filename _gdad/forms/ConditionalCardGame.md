@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: Conditional Card Game
+tags:
+  - gdad
 ---
 
 [https://docs.google.com/document/d/1t5QQcKskuHJvd-QyWTH_t_eoZIa3CBoRdz5Y_WtkH9w/edit?usp=sharing](https://docs.google.com/document/d/1t5QQcKskuHJvd-QyWTH_t_eoZIa3CBoRdz5Y_WtkH9w/edit?usp=sharing)

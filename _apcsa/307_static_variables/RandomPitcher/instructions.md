@@ -2,6 +2,8 @@
 layout: project
 category: 307_static_variables
 title: Random Pitcher
+tags:
+  - apcsa
 ---
 
 

@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle Stars 1
+tags:
+  - apcsp
 ---
 Write code that will draw a star with 5 points, 7 points, 8 points, 9, 10, 11, 13, 14, 15, 16, 17, 19, and 20 points. In other words... I should be able to ask the program to draw something crazy like a 15-pointed star or 16-pointed star.
 

@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Tk What Is Tkinter
+tags:
+  - apcsp
 ---
 
 What is Tkinter?

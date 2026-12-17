@@ -2,6 +2,9 @@
 layout: project
 category: ch4fundamentaldatatypes
 title: Ch4 Coin Converter
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 Given an amount of dollars and cents (entered as a decimal number such as 2.44), convert that amount of money into denominations of dollars, quarters, dimes, nickels, and pennies.
 

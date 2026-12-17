@@ -2,6 +2,8 @@
 layout: project
 category: u05whileandnestedloops
 title: RPS Random
+tags:
+  - aicc
 ---
 
 Create a chatbot app that plays Rock Paper Scissors with a bot that selects its moves randomly.

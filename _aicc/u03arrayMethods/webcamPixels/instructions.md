@@ -2,6 +2,8 @@
 layout: project
 category: u03arrayMethods
 title: Webcam Pixels
+tags:
+  - aicc
 ---
 
 <p><iframe title="YouTube video player" src="https://www.youtube.com/embed/hHZcIMppkFc?si=-I0ugTWWB_s3XXlw" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" frameborder="0"></iframe></p>

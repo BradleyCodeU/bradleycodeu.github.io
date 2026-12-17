@@ -2,6 +2,8 @@
 layout: project
 category: ch762darrays
 title: Writing With FileWriter
+tags:
+  - apcsa
 ---
 You will use the FileWriter class to write to a text file. This class has several constructors to create required objects.
 

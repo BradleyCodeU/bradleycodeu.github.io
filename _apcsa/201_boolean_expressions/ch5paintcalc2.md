@@ -2,6 +2,8 @@
 layout: project
 category: ch5decisions
 title: Paint Calc 2
+tags:
+  - apcsa
 ---
 
 ## Directions:

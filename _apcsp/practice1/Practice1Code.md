@@ -2,6 +2,8 @@
 layout: project
 category: practice1
 title: Create Practice 1 Code
+tags:
+  - apcsp
 ---
 NOTE: You MAY complete the coding part of this project with a partner. If you work with a partner, write 7 or more quiz questions.
 

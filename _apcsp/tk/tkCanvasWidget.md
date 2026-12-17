@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Tk Canvas Widget
+tags:
+  - apcsp
 ---
 
 The Tkinter Canvas Widget

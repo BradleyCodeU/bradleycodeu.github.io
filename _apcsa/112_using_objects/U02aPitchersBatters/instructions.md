@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: U02a Pitchers Batters
+tags:
+  - apcsa
 ---
 
 Mr. Riley has provided a Pitcher class and a Batter class. Documentation for the classes can be found here: [click me](https://bradleycodeu.github.io/apcsa/112_using_objects/U02aPitchersBatters/doc/package-summary.html)

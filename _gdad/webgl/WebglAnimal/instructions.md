@@ -1,3 +1,8 @@
+---
+tags:
+  - gdad
+title: WebGLAnimal
+---
 # WebGLAnimal
 
 *Copy/paste your Tree class from your last project into this project. When finished you will have an animal and multiple trees.*

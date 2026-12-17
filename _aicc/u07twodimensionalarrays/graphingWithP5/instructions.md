@@ -2,6 +2,8 @@
 layout: project
 category: u07twodimensionalarrays
 title: Graphing with P5
+tags:
+  - aicc
 ---
 
 Using P5js, create a simple scatterplot

@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Hello World
+tags:
+  - gdad
 ---
 
 NOTE: The purpose of this assignment is to demonstrate that you *CAN* create a webpage using Notepad (the most basic text editor). In the future, we will be using better programs/websites that have features that will help us code.

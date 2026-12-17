@@ -2,6 +2,8 @@
 layout: project
 category: u07twodimensionalarrays
 title: Making Tensors
+tags:
+  - aicc
 ---
 
 A tensor is type of structure used in math and physics. [https://en.wikipedia.org/wiki/Tensor](https://en.wikipedia.org/wiki/Tensor)

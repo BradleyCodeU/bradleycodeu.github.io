@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Tk Shapes and Buttons
+tags:
+  - apcsp
 ---
 Watch these [Tkinter tutorial videos](https://drive.google.com/open?id=1gb9k1pepJA0bC8QmTcXv03PY7UyIBypb)
 

@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Valid Number
+tags:
+  - apcsp
 ---
 
 [Read this tutorial on how to define a function](https://bradleycodeu.github.io/apcsp/py/pythonfunctions/).

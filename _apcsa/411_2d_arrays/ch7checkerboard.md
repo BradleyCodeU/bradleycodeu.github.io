@@ -3,6 +3,8 @@ layout: project
 category: ch762darrays
 title: Checkerboard
 permalink: /apcsa/ch762darrays/Ch76Checkerboard/
+tags:
+  - apcsa
 ---
 
 

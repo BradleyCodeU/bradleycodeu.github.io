@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Tk Entry Widget
+tags:
+  - apcsp
 ---
 
 The Tkinter Entry Widget

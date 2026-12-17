@@ -2,6 +2,8 @@
 layout: project
 category: u07twodimensionalarrays
 title: Battleship Regression
+tags:
+  - aicc
 ---
 
 Copy/paste the starter code:

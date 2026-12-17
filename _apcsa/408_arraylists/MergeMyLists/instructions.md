@@ -2,6 +2,8 @@
 layout: project
 category: 408_arraylists
 title: Wordlists
+tags:
+  - apcsa
 ---
 
 

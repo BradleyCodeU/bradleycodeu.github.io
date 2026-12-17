@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Class Codes
+tags:
+  - apcsp
 ---
 
 *Whenever possible, select 'Sign up with Google' and always use your hilliardschools.org account.*

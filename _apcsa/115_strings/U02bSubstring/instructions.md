@@ -2,6 +2,8 @@
 layout: project
 category: 115_strings
 title: U02b First Vowel Substring
+tags:
+  - apcsa
 ---
 First Vowel Substring
 

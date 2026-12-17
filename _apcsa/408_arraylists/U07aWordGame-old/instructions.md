@@ -2,6 +2,8 @@
 layout: project
 category: 408_arraylists
 title: Word Game
+tags:
+  - apcsa
 ---
 
 Concepts: ArrayList, Array, Strings, iteration

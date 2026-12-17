@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle Arguments and Shapes
+tags:
+  - apcsp
 ---
 
 You will create THREE functions. The purpose of this assignment is to create functions with arguments so that you can customize each shape by supplying different arguments.

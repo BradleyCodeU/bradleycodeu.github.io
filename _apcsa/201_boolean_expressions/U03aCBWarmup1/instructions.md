@@ -2,6 +2,8 @@
 layout: project
 category: 201_boolean_expressions
 title: U03a Coding Bat Warmup1
+tags:
+  - apcsa
 ---
 
 Go to https://codingbat.com/ and create an account using you HCSD email information.

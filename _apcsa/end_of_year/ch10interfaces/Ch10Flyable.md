@@ -2,6 +2,8 @@
 layout: project
 category: ch10interfaces
 title: Flyable
+tags:
+  - apcsa
 ---
 Inheritance vs Interface
 

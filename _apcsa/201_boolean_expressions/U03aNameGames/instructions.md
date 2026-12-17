@@ -2,6 +2,8 @@
 layout: project
 category: 201_boolean_expressions
 title: U03a Name Games
+tags:
+  - apcsa
 ---
 
 1. Define a static method named isVowel that requires String parameter singleLetter and returns a boolean

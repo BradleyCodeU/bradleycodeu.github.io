@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: FRQ WordScrambler
+---
 Notes:
 
 - Assume that the classes listed in the Java Quick Reference have been imported where appropriate.

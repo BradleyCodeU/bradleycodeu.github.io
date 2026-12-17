@@ -2,6 +2,8 @@
 layout: project
 category: practice3
 title: Practice3Create3C
+tags:
+  - apcsp
 ---
 REMEMBER: Your selected function MUST have an argument (aka a parameter), MUST have a loop (iteration), and MUST have an if-then (selection)
 

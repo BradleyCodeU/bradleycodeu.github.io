@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Temps
+tags:
+  - apcsp
 ---
 In this project you will use #comments, if, elif, else, input, string(), int(), while, break
 

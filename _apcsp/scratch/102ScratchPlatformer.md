@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Scratch Platformer
+tags:
+  - apcsp
 ---
 
 Pick one of these tutorials:

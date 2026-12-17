@@ -2,6 +2,9 @@
 layout: project
 category: 101_primitive_types
 title: Integer Overflow
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 
 Java primitive data types (with ones we will use in APCSA <mark>highlighted</mark>):

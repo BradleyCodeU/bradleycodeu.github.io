@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Hungry Bug
+tags:
+  - apcsp
 ---
 
 When the green flag is pressed, a timer is set to 20 and starts counting down. After 20 seconds, the game is over and everything stops.

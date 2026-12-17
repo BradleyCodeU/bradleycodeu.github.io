@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: SoloLrn HTML Overview
+tags:
+  - gdad
 ---
 
 First, go to [https://www.sololearn.com](https://www.sololearn.com) and choose "Sign In With Google" using your @hilliardschools.org account.

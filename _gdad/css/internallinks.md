@@ -2,6 +2,8 @@
 layout: page
 category: css
 title: Internal Links
+tags:
+  - gdad
 ---
 <a href="#whenYouClick">I'm an internal link. Click me to test</a>
 

@@ -2,6 +2,8 @@
 layout: project
 category: p5js
 title: Khan Academy Drawing With Code
+tags:
+  - gdad
 ---
 
 Go to KhanAcademy’s Intro to JS: Drawing & Animation course.

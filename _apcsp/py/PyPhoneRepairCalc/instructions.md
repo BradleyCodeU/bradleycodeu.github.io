@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Phone Repair Calc
+tags:
+  - apcsp
 ---
 
 Read these tutorials:

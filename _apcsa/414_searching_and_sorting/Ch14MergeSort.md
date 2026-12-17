@@ -2,6 +2,8 @@
 layout: project
 category: ch14sortingandsearching
 title: MergeSort
+tags:
+  - apcsa
 ---
 
 Watch the following videos about the Merge sort routine.

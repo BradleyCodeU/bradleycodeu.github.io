@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle Polygons
+tags:
+  - apcsp
 ---
 Write code that will draw triangle, square, pentagon, etc.
 

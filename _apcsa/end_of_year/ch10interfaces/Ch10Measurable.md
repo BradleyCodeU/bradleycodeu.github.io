@@ -2,6 +2,8 @@
 layout: project
 category: ch10interfaces
 title: Measurable
+tags:
+  - apcsa
 ---
 
 Create a Person class that implements the Measurable interface.

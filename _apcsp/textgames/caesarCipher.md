@@ -3,6 +3,8 @@ layout: project
 category: textgames
 title: Caesar Cipher
 permalink: /apcsp/textgames/caesarCipher/
+tags:
+  - apcsp
 ---
 
 Caesar Cipher (or Caesar Shift) is one of the simplest encryption techniques. It is a type of substitution in which each letter is replaced by a letter a set number away. For example, with a left shift of 3, D -> A, E -> B, and so on. Decrypt by shifting the same number in the opposite direction. The method is named after Julius Caesar.

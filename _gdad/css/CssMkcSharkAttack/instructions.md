@@ -2,6 +2,8 @@
 layout: project
 category: css
 title: Css Makecode Shark Attack
+tags:
+  - gdad
 ---
 
 NOTE: You may use built-in backgrounds/tiles, but you must DRAW YOUR OWN SPRITES.

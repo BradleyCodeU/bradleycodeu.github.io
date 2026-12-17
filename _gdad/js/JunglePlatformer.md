@@ -2,6 +2,8 @@
 layout: project
 category: js
 title: Jungle Platformer
+tags:
+  - gdad
 ---
 
 First, go to [https://arcade.makecode.com/](https://arcade.makecode.com/) and sign in with your account.

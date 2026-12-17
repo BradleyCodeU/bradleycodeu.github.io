@@ -2,6 +2,8 @@
 layout: project
 category: ch762darrays
 title: Guess With Web Scraping
+tags:
+  - apcsa
 ---
 Extend the previous project, GuessWithFileInput, so that it pulls data directly from the web (from GitHub).
 

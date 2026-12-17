@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: WebGL Bouncy Statue
+tags:
+  - gdad
 ---
 
 [Here is link](https://p5js.org/reference/#group-Shape) to the p5js reference. According to the reference there are currently seven built-in 3D shapes.

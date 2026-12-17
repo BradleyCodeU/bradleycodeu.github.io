@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Py Magic Trick
+tags:
+  - apcsp
 ---
 
 In this project you will demonstrate print statements, assigning a value to a variable, & arithmetic operators.

@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: 051FinishedCreateTaskVideo
+---
 Use https://www.screencastify.com/ to record your demo video. Remember to demonstrate at least one significant feature of your program. Must not exceed 1 minute in length.
 
 When finished recording, you can download the video to your device. It will save as a webm file. Go to https://cloudconvert.com/webm-to-mp4 to convert it to an mp4 file.

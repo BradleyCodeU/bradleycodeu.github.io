@@ -2,6 +2,8 @@
 layout: project
 category: u01numbersAndStrings
 title: U01 Random Art
+tags:
+  - aicc
 ---
 
 

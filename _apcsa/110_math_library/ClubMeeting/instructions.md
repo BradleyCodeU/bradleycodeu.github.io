@@ -2,6 +2,8 @@
 layout: project
 category: 110_math_library
 title: Club Meeting
+tags:
+  - apcsa
 ---
 Club Meeting
 

@@ -2,6 +2,8 @@
 layout: project
 category: binary
 title: Binary Bday
+tags:
+  - apcsp
 ---
 
 Working on your own, you will use either paper, Notability, Google Docs, a spreadsheet, a text file, etc.

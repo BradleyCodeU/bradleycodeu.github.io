@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: Forms Sound Piano
+tags:
+  - gdad
 ---
 ![Screenshot of Sample Sequencer](https://bradleycodeu.github.io/gdad/forms/samplesequencer.jpg)
 

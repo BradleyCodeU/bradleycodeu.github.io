@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Py Fruitful Fun
+tags:
+  - apcsp
 ---
 [Read this tutorial first](https://bradleycodeu.github.io/apcsp/py/pythonfunctions)
 

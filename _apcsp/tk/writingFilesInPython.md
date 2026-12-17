@@ -2,6 +2,8 @@
 layout: project
 category: tk
 title: Writing Files in Python
+tags:
+  - apcsp
 ---
 
 The syntax to open a file object in Python is: 

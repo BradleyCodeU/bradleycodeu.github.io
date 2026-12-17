@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console Function Practice
+tags:
+  - apcsp
 ---
 ## Directions  
 

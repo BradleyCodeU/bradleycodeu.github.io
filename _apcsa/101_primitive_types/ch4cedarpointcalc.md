@@ -2,6 +2,9 @@
 layout: project
 category: ch4fundamentaldatatypes
 title: Ch4 Cedar Point Calc
+tags:
+  - apcsa
+  - 101_primitive_types
 ---
 NOTE: You do NOT need to use any "if" statements for this project
 

@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: Ch2 Swing Projects
+tags:
+  - apcsa
 ---
 
 You will complete 6 exercises for this assignment.

@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: Objects Bubble Game V2
+tags:
+  - gdad
 ---
 
 Copy/paste your previous code into this new p5js project.

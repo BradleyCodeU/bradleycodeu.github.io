@@ -2,6 +2,8 @@
 layout: project
 category: turtlegames
 title: Controlling Tina
+tags:
+  - apcsp
 ---
 Use the arrow keys to move Tina. In this example, the left arrow key rotates Tina to the left. Why doesn't the Up arrow key work? Can you fix it? Can you add code so that the right arrow key rotates Tina to the right?
 ```python

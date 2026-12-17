@@ -2,6 +2,8 @@
 layout: project
 category: ch8designingclasses
 title: Store Class
+tags:
+  - apcsa
 ---
 
 Step 1: Download and complete the Store class: [Store.java](/apcsa/ch8designingclasses/Store.java)

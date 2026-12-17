@@ -2,6 +2,9 @@
 layout: project
 category: 103_modulo_operator
 title: Coin Converter
+tags:
+  - apcsa
+  - 103_modulo_operator
 ---
 
 # Coin Converter

@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: Poker Dice
+tags:
+  - apcsa
 ---
 
 You will be writing a Java program that plays the game Poker Dice. In this game five dice are rolled and scored as if they were a hand of playing cards (Pair, Two pair, three of a kind, full house, etc.). You will be using arrays to implement the ability for a user to roll dice, decide which dice to re­roll and to compute the score for someone playing a solitaire game of Poker Dice.

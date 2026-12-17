@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Foobar Game
+---
 # Foobar Game
 
 Working as team, create your own text game based on Foobar The Bazbarian [https://foobargame.glitch.me/](https://foobargame.glitch.me/)

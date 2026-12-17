@@ -2,6 +2,8 @@
 layout: project
 category: u06confusionmatrix
 title: Coding Teacher Bot
+tags:
+  - aicc
 ---
 
 Based on the ELIZA chatbot from 1966, create a Coding Teacher Bot that can respond like a computer science teacher when given common statements that a student might make.

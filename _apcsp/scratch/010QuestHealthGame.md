@@ -2,6 +2,8 @@
 layout: project
 category: scratch
 title: Quest Health Game
+tags:
+  - apcsp
 ---
 
 Pick *ONE* of these Quest Game starter projects:

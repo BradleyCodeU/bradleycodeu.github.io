@@ -2,6 +2,8 @@
 layout: project
 category: 301_writing_classes
 title: Student
+tags:
+  - apcsa
 ---
 Implement a class Student. For the purpose of this exercise, a student has...
 

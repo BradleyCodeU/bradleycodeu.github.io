@@ -2,6 +2,8 @@
 layout: project
 category: ch57shortcircuitevaluation
 title: De Morgan's Law
+tags:
+  - apcsa
 ---
 
 Complete the following:

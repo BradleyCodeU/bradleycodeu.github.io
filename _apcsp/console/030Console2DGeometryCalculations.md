@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Console 2D Geometry Calculations
+tags:
+  - apcsp
 ---
 
 You ```MUST validate the input using Try/Except``` or the program will crash.

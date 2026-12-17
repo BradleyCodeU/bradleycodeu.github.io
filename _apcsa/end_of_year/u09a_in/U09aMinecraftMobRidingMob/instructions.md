@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: Mob Riding Mob
+---
 # Mob Riding Mob
 
 In the `src` folder, you will write your code in the `MobRidingMob.java` file.

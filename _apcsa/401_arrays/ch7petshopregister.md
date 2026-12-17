@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: Pet Shop Register
+tags:
+  - apcsa
 ---
 Pet Shop Register
 A pet shop gives a discount to its clients if they buy one or more pets and at least 5 other items. The discount is equal to 20% of the cost of the non-pet items, but not the price of the pets.

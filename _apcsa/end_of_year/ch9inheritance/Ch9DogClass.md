@@ -2,6 +2,8 @@
 layout: project
 category: ch9inheritance
 title: Dog Class
+tags:
+  - apcsa
 ---
 
 [Dog.java](/apcsa/ch9inheritance/Dog.java)

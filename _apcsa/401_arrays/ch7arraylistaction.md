@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: ArrayList Action
+tags:
+  - apcsa
 ---
 Manipulate data stored in an ArrayList.
 

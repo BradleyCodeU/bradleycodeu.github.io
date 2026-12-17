@@ -1,7 +1,9 @@
 ---
 layout: project
 category: py
-title: Valid Number 
+title: Valid Number
+tags:
+  - apcsp
 ---
 
 [Read this tutorial on how to define a function](/apcsp/py/pythonfunctions/).

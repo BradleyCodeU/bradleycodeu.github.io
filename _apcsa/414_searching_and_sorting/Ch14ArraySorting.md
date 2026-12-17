@@ -2,6 +2,8 @@
 layout: project
 category: ch14sortingandsearching
 title: Array Sorting
+tags:
+  - apcsa
 ---
 For the AP Exam, you are required to know how 3 popular sort routines work.
   1.  Insertion sort

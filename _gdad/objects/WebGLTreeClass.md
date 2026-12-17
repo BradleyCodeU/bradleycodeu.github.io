@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: WebGL Tree Class
+tags:
+  - gdad
 ---
 
 Read this tutorial about [JavaScript Classes](https://www.w3schools.com/js/js_classes.asp){:target="_blank"}

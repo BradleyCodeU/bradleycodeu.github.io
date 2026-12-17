@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Chatbots
+---
 # Chatbots
 
 Read this w3schools tutorial about [Python dictionaries](https://www.w3schools.com/python/python_dictionaries.asp){:target="_blank"}. Notice that dictionary items are presented in key/value pairs. Here is also a [realpython.com tutorial](https://realpython.com/python-dicts/)

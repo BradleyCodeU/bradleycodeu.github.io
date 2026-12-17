@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Math Fun
+tags:
+  - apcsp
 ---
 
 

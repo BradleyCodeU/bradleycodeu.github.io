@@ -2,6 +2,8 @@
 layout: project
 category: objects
 title: WebGL Animal
+tags:
+  - gdad
 ---
 
 This project is very similar to the previous WebGLStatue and WebGLTree.

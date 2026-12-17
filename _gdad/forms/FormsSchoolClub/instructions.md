@@ -2,6 +2,8 @@
 layout: project
 category: forms
 title: Forms School Club
+tags:
+  - gdad
 ---
 
 Create a page for a school club.

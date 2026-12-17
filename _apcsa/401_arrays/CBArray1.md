@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: CBArray1
+tags:
+  - apcsa
 ---
 
 Go to: https://codingbat.com/java/Array-1

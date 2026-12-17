@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Math Functions
+tags:
+  - apcsp
 ---
 
 Read this tutorial:

@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Hogwarts House
+tags:
+  - apcsp
 ---
 Read this tutorial:
 - [Python Conditionals](https://www.w3schools.com/python/python_conditions.asp){:target="_blank"}

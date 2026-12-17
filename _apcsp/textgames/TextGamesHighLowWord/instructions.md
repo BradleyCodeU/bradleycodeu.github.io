@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: High Low Word Game
+---
 # High Low Word Game
 
 Define a function named randomSecret that requires 3 arguments (list1, list2, list3) and returns 1 string. Concatenate the arrays just like you would concatenate strings: combinedList = list1 + list2 + list3. If the length of the combined list is 0, then always return the word "oops". Otherwise, use the random choice function to randomly select one word from the combined list. Convert the word to lowercase. Return the word.

@@ -2,6 +2,8 @@
 layout: project
 category: turtleart
 title: Turtle Mandala Art
+tags:
+  - apcsp
 ---
 A [mandala](https://en.wikipedia.org/wiki/Mandala) is a type of art that has [rotational symmetry](https://en.wikipedia.org/wiki/Rotational_symmetry). It has been used in works of art throughout human history, all around the world.
 

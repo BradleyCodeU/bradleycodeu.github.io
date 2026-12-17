@@ -2,6 +2,8 @@
 layout: project
 category: u04forandforeachloops
 title: Cloud Storage MVP
+tags:
+  - aicc
 ---
 
 Cloud Storage MVP

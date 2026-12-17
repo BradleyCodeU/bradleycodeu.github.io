@@ -2,6 +2,8 @@
 layout: project
 category: css
 title: Css Puzzle 4 Frogger
+tags:
+  - gdad
 ---
 
 Using [Puzzlescript](https://www.puzzlescript.net/editor.html), create a game that is similar to [Frogger](https://en.wikipedia.org/wiki/Frogger)... a "Frogger-like." The goal is to start on one side of the level and reach the other side of the level (the goal) without touching any of the moving enemies (cars and trucks).

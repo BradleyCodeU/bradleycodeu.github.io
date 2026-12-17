@@ -2,6 +2,8 @@
 layout: project
 category: ch762darrays
 title: Student Two Dim Array
+tags:
+  - apcsa
 ---
 Download both starter files:
   - [Student.java](/apcsa\ch762darrays\Student.java)

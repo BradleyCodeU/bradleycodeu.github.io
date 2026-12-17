@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each_loops
 title: Math Quiz
+tags:
+  - apcsa
 ---
 Create a simple THREE question math quiz.
 

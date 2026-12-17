@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: 3D Geometry
+tags:
+  - apcsp
 ---
 Copy/paste this starter code: [https://repl.it/@JustinRiley1/3d-Geo-starter](https://repl.it/@JustinRiley1/3d-Geo-starter)
 

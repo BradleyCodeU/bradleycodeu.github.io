@@ -3,6 +3,8 @@ layout: project
 category: ch762darrays
 title: Ticket Prices
 permalink: /apcsa/ch762darrays/Ch76TheaterTicketPrices/
+tags:
+  - apcsa
 ---
 A theater seating chart is implemented as a two-dimensional array of ticket prices as seen below, along with the Row number.
 

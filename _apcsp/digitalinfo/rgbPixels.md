@@ -2,6 +2,8 @@
 layout: project
 category: digitalinfo
 title: RGB Pixels
+tags:
+  - apcsp
 ---
 
 Go to [https://studio.code.org/s/csp2-2018/stage/4/puzzle/3](https://studio.code.org/s/csp2-2018/stage/4/puzzle/3)

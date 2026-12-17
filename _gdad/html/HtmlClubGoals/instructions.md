@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Html Club Goals
+tags:
+  - gdad
 ---
 Concepts: ordered lists, unordered lists
 

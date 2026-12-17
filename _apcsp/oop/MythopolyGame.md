@@ -2,6 +2,8 @@
 layout: project
 category: oop
 title: Mythopoly Game
+tags:
+  - apcsp
 ---
 
 Concepts: creating Python classes, the toString method

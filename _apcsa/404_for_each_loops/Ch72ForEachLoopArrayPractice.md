@@ -2,6 +2,8 @@
 layout: project
 category: 404_for_each_loops
 title: For Each Practice
+tags:
+  - apcsa
 ---
 Watch these two videos:
   - [For Each Loops](https://drive.google.com/open?id=10dAbDprQLGFJ4_aTbwVqmLCWGYblGiyS)

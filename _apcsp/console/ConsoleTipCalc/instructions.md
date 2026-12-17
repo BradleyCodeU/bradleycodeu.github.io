@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsp
+title: Console Tip Calculator
+---
 # Console Tip Calculator
 ---
 

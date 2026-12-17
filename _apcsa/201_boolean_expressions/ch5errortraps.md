@@ -2,6 +2,8 @@
 layout: project
 category: ch5decisions
 title: Error Traps
+tags:
+  - apcsa
 ---
 Conditional statements are often used to catch input values that are inaccurate.
 

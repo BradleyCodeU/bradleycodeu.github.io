@@ -2,6 +2,8 @@
 layout: project
 category: textgames
 title: Random Name Generator
+tags:
+  - apcsp
 ---
 <img src="/apcsp/textgames/star-wars-rotten-tomatoes-6000-audience-reviews-2.jpeg" style="max-width:400px!important;padding:15px 20px;float:right;" alt="fake Star Wars Rise of Skywalker movie reviews">
 

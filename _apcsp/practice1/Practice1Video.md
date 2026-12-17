@@ -2,6 +2,8 @@
 layout: project
 category: practice1
 title: Create Practice 1 Video
+tags:
+  - apcsp
 ---
 
 NOTE: Complete this part of the project ON YOUR OWN.

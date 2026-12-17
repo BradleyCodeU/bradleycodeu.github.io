@@ -2,6 +2,8 @@
 layout: project
 category: u02stringMethods
 title: Simple Checkbook
+tags:
+  - aicc
 ---
 
 

@@ -2,6 +2,8 @@
 layout: project
 category: console
 title: Run Errands
+tags:
+  - apcsp
 ---
 
 - Create a new Python project. Copy/paste your FindDistance function from the last project. Do not change the code in your FindDistance function.

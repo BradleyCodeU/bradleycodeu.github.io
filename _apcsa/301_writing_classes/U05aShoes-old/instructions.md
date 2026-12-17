@@ -2,6 +2,8 @@
 layout: project
 category: 301_writing_classes
 title: Shoes
+tags:
+  - apcsa
 ---
 Create a Shoes class and add a 2nd test to its tester file, ShoesTester.
 

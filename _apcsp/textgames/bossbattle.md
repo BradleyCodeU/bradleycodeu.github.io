@@ -3,6 +3,8 @@ layout: project
 category: textgames
 title: Boss Battle
 permalink: /apcsp/textgames/bossBattle/
+tags:
+  - apcsp
 ---
 
 

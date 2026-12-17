@@ -2,6 +2,8 @@
 layout: project
 category: u07twodimensionalarrays
 title: Logistic Hiring App
+tags:
+  - aicc
 ---
 
 NOTE: Use Google Docs, Notepad, or any other text editor to write down your answers. 

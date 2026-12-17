@@ -2,6 +2,8 @@
 layout: project
 category: ch3implementingclasses
 title: Ch3 Student
+tags:
+  - apcsa
 ---
 Implement a class Student. For the purpose of this exercise, a student has...
 

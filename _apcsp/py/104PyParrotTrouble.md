@@ -2,6 +2,8 @@
 layout: project
 category: py
 title: Parrot Trouble
+tags:
+  - apcsp
 ---
 In this project you will use integer conversion, if and else, and logical operators
 

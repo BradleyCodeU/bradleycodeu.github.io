@@ -1,3 +1,8 @@
+---
+tags:
+  - apcsa
+title: Ch2 Pitchers and Batters
+---
 # Ch2 Pitchers and Batters
 ---
 

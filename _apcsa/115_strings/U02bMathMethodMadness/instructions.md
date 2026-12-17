@@ -2,6 +2,8 @@
 layout: project
 category: 115_strings
 title: U02b Math Method Madness
+tags:
+  - apcsa
 ---
 Math Method Madness
 

@@ -2,6 +2,8 @@
 layout: project
 category: unity2
 title: Unity 2 City Maze
+tags:
+  - gdad
 ---
 
 Using the assets from previous assignments (PlayerControl and PacmanHorror), re-create the following maze in Unity. You may need to download new textures for brick walls and buildings.

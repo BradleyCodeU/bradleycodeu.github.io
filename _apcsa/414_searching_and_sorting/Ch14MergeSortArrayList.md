@@ -2,6 +2,8 @@
 layout: project
 category: ch14sortingandsearching
 title: MergeSort ArrayList
+tags:
+  - apcsa
 ---
 
 Using the starter template and your static Merge Sort algorithms (from previous assignments):

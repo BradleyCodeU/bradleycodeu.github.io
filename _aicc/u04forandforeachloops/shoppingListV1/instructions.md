@@ -2,6 +2,8 @@
 layout: project
 category: u04forandforeachloops
 title: localStorage Shopping List v1
+tags:
+  - aicc
 ---
 In this project, you will create an app that allows you to store a list of items for a long time. It's currently a Shopping List App, but I want you to change that and design it for your own purpose. For example...
   - Video Game Collection App

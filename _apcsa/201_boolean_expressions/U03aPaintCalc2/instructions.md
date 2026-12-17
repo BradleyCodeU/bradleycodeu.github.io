@@ -2,6 +2,8 @@
 layout: project
 category: 201_boolean_expressions
 title: U03a Paint Calc 2
+tags:
+  - apcsa
 ---
 
 Paint Calc 2

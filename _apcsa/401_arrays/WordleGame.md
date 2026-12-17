@@ -2,6 +2,8 @@
 layout: project
 category: 401_arrays
 title: Wordle Game
+tags:
+  - apcsa
 ---
 
 

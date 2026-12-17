@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: Method Madness
+tags:
+  - apcsa
 ---
 Combine these 3 parts to create one big Method Madness program.
 

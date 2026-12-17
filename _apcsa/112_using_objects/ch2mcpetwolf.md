@@ -2,6 +2,8 @@
 layout: project
 category: 112_using_objects
 title: Ch2 MC Pet Wolf
+tags:
+  - apcsa
 ---
 
 NOTE: This project uses Replit, but your files will be not be saved in Replit Teams. I couldn't get this project to run inside of Replit Teams.

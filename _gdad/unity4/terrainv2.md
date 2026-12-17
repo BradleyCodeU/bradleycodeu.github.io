@@ -2,6 +2,8 @@
 layout: project
 category: unity3d
 title: Terrain v2
+tags:
+  - gdad
 ---
 In addition to the mountains, grass, hills, shrubs, and first/third person camera from Terrain proj 1, you will add the following:
 

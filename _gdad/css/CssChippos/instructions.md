@@ -2,6 +2,8 @@
 layout: project
 category: css
 title: Css Chippos
+tags:
+  - gdad
 ---
 Concepts: external CSS, Google Fonts, rgba color
 

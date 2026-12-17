@@ -2,6 +2,8 @@
 layout: project
 category: html
 title: Club Goals Lists
+tags:
+  - gdad
 ---
 
 Watch this [KhanAcademy tutorial about HTML lists](https://www.khanacademy.org/computing/hour-of-code/hour-of-html/pt/html-lists)

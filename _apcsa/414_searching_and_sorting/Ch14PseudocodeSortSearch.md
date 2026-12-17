@@ -2,6 +2,8 @@
 layout: project
 category: ch14sortingandsearching
 title: Pseudocode Sort Search
+tags:
+  - apcsa
 ---
 
 Imagine a Student class (with several instance variables) that implements the Measurable and Comparable Interfaces.

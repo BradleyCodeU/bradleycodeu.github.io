@@ -2,6 +2,8 @@
 layout: project
 category: p5js
 title: P5 Art Sqool Game
+tags:
+  - gdad
 ---
 
 Copy/paste your code from the P5Whiteboard project.

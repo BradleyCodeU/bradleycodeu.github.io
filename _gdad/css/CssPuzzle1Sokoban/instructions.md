@@ -2,6 +2,8 @@
 layout: project
 category: css
 title: Css Puzzle 1 Sokoban
+tags:
+  - gdad
 ---
 
 How To Make A Good Puzzle ([source](https://auroriax.com/puzzle-explorable/)): 
