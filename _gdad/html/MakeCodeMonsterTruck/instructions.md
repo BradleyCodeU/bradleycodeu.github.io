@@ -16,10 +16,11 @@ When you are finished following the tutorials, click the Save To My Projects but
 
 - Edit the tilemap and ADD EXTRA lava pits or spikes to the floor that the player must jump over.
 
-
-
-
 REMEMBER: You may use built-in backgrounds/tiles, but you must DRAW YOUR OWN SPRITES.
+
+How to edit walls...
+
+![An animation showing how to edit walls in MakeCode](https://bradleycodeu.github.io/gdad/html/MakeCodeMonsterTruck/makeCodeWalls.gif)
 
 Show Mr Riley when finished.
 

@@ -1,7 +1,7 @@
 ---
 layout: project
-category: unity1
-title: Unity 1 Dominos
+category: css
+title: Unity Chain Reaction Dominoes
 ---
 
 The motion should mostly be horizontal (moving from left to right or from right to left).
@@ -10,6 +10,6 @@ The motion should mostly be horizontal (moving from left to right or from right 
   1.  Every object MUST have a Material (must NOT be plain white).
   1.  You MUST use 3 or more colors.
 
-Use the free screen recorder [https://screenpal.com/](https://screenpal.com/) to record a fullscreen video of your project running.
+Use a free screen recorder OBS or [https://screenpal.com/](https://screenpal.com/) to record a **fullscreen** video of your project running.
 
 Upload the video to Canvas

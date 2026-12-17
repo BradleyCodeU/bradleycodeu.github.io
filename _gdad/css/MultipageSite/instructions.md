@@ -1,7 +1,7 @@
 ---
 layout: project
-category: html
-title: Html Multipage Site
+category: css
+title: Multipage Site
 ---
 
 
