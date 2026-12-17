@@ -15,9 +15,10 @@ tags:
     {{ unit.heading | markdownify }}
   {% endif %}
   {% if unit.file %}
-    {% assign unit_doc = site.gdad_units | where: "path", unit.file | first %}
+    {% assign unit_doc = site.gdad_units | where: "relative_path", unit.file | first %}
     {{ unit_doc.content | markdownify }}
   {% else %}
     {{ unit.content | markdownify }}
   {% endif %}
 {% endfor %}
+
