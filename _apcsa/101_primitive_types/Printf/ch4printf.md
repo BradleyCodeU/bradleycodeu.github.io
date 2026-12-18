@@ -44,7 +44,7 @@ width 10   and4
 
 Write a program that produces the following output. All display lines MUST use printf()!!!
 
-![printf example](/apcsa\ch4fundamentaldatatypes\printfexample.png)
+![printf example](../printfexample.png)
 
   - Assign values to variables for number of items purchased, subtotal, and tax. DO NOT use Scanner. DO NOT collect user input.
   - Calculate the total including tax.

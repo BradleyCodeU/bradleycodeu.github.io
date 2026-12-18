@@ -1,7 +1,6 @@
 Don't fo
 
-- [[/apcsa\ch4fundamentaldatatypes\ArithmeticAndCasting.pdf]] in [[_apcsa/101_primitive_types/ch4arithmeticcasting]]
-- [[/apcsa\ch4fundamentaldatatypes\ArithmeticAndCasting.docx]] in [[_apcsa/101_primitive_types/ch4arithmeticcasting]]
+
 - [[/apcsa\ch4fundamentaldatatypes\printfexample.png]] in [[_apcsa/101_primitive_types/ch4printf]]
 - [[/apcsa\ch4fundamentaldatatypes\Ch4ReviewExercises.pdf]] in [[_apcsa/101_primitive_types/ch4reviewsheet]]
 - [[/apcsa\ch4fundamentaldatatypes\Ch4ReviewExercises.docx]] in [[_apcsa/101_primitive_types/ch4reviewsheet]]
