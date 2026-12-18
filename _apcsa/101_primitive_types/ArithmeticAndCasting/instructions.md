@@ -9,10 +9,10 @@ tags:
 
 Download and fill in the following practice worksheet
 
-[PDF format (Notability recommended)](/apcsa\ch4fundamentaldatatypes\ArithmeticAndCasting.pdf)
+[PDF format (Notability recommended)](_apcsa/101_primitive_types/ArithmeticAndCasting/ArithmeticAndCasting.pdf)
 
 or
 
-[DOCX format](/apcsa\ch4fundamentaldatatypes\ArithmeticAndCasting.docx)
+[DOCX format](_apcsa/101_primitive_types/ArithmeticAndCasting/ArithmeticAndCasting.pdf)
 
 Upload completed worksheet to Canvas
