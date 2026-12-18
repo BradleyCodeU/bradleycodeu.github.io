@@ -1,959 +1,119 @@
 apcsp:
-- title: 1stQuarter
-  heading: "# 1st Quarter"
-  content: "*Whenever possible, select 'Sign up with Google' & use your hilliardschools.org account.* &nbsp; &nbsp; <a href='https://github.com/BradleyCodeU/bradleycodeu.github.io/blob/master/_data/apcsp_units.yml'>.</a>
-
-
-  ### Sign up for:
-
-  - [scratch.mit.edu](https://scratch.mit.edu)
-
-  - [digitalportfolio.collegeboard.org](https://digitalportfolio.collegeboard.org) Sign up with the email you check most frequently (probably your non-school email)
-
-  - 'Sign up with Google' [code.org](https://code.org/) AND use the *class code* posted on Canvas
-
-  - 'Sign up with Google' [khanacademy.org](https://khanacademy.org) AND use the *class code* posted on Canvas
-
-  - 'Sign up with Google' [sololearn.com](https://www.sololearn.com/)
-
-
-  #### Texts:
-
-  - [Python for Everybody by Charles Severance](https://books.trinket.io/pfe/index.html)
-
-  - [An Introduction to Tkinter](https://effbot.org/tkinterbook/)
-
-
-  AP Details:
-
-  - Create a College Board account by Sept 1, 2022 and join our AP class section via collegeboard.org/joinapclass
-
-  - Commit to take the AP test by Nov 1, 2022. Late fee is $40.
-
-  - The written portion of the AP CSP exam will be held on Monday, May 8, 2023
-
-  - [AP Computer Science Principles / The Exam](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam)
-
-
-
-  References and Other Info:
-
-  - [What is AP Computer Science Principles?](https://drive.google.com/file/d/1NNAFOaY4L8Y8BOdeQ_5uPmwjJEns8gii/view?usp=sharing)
-
-  - [College Board AP Computer Science Principles](https://drive.google.com/file/d/1TCRLWWJbCIa9TLMEevLJlTWyKGGd1CKa/view?usp=sharing)
-
-  - [How to Get a Five: AP Computer Science Principles (AP CSP)](https://drive.google.com/file/d/1EYtMYgcG_SxX5tSnTpzWeceLvKVM3BEC/view?usp=sharing)
-
-  - [How to Help Someone Use a Computer](https://pages.gseis.ucla.edu/faculty/agre/how-to-help.html)
-
-
-
-
-
-  -------
-
-
-  “...the essence and philosophy of programming. Resilience - Nothing is working but I’ll find a way! Perseverance - Just gotta keep trying. Empowerment - Anything I can think of I can make it a reality”
-
-
-  *-Jessica Lam*
-
-
-  “People think that computer science is the art of geniuses but the actual reality is the opposite, just many people doing things that build on each other, like a wall of mini stones.”
-
-
-  *-Donald Knuth*
-
-
-
-
-  -------
-
-
-"
-- title: menu1
-  content:
-    "[1st Quarter](#1st-quarter)
-
-
-  1. [Scratch](#scratch) - *2 wks*
-
-  1. [Py](#py) - *3 wks*
-
-  1. [Practice1](#practice1) - *1 wk*
-
-  1. [Binary](#binary) - *2 wks*"
-
-
-
-- title: scratch
-  heading: "# Scratch"
-  content: "*2 wks*
-
-
-
-
-Projects:
-
-
-1. [All About Me](/apcsp/scratch/001AboutMe/)
-
-1. [Random Walk](/apcsp/scratch/randomWalk/)
-
-1. [Walking And Jumping](/apcsp/scratch/004WalkingAndJumping/)
-
-1. [Shapes And Initials](/apcsp/scratch/007ShapesAndInitials/)
-
-1. [Star Hunter](/apcsp/scratch/003StarHunter/)
-
-1. [Cheese Chase](/apcsp/scratch/005CheeseChase/)
-
-1. Scratch Quiz (Scratch vocab, debugging, control structure flowcharts)
-
-
-Additional Projects:
-
-
-
-1. [Launcher Game](/apcsp/scratch/006LauncherGame/) 
-
-1. [Hungry Bug](/apcsp/scratch/008HungryBug/) 
-
-1. [Racing Game](/apcsp/scratch/009RacingGame/)
-
-1. Pick- [Quest Health Game](/apcsp/scratch/010QuestHealthGame/) or [Scratch Platformer](/apcsp/scratch/102ScratchPlatformer/)
-
-1. [Scratch Freedom Of Choice](/apcsp/scratch/011ScratchFreedomOfChoice/)
-
-
-Vocab: growth mindset, fixed mindset, Scratch, MIT, high-level language, low-level language, script, front end, back end, input, prompt, output, variable, assignment, string, int, boolean, sprite, control structure, iteration, loop, selection, conditional, sequencing, event listener, comparison operator, equality operator, bug, debugging
-
-
-Resources: [Scratch tutorial folder](https://drive.google.com/open?id=128oYSzZetK25nTV-0YInwofJ_TrGKf3W), [Scratch unit vocab list](https://docs.google.com/document/d/11kO-_JeG52VHzmv8KBKJtYBh4YvldSXDkjMGVQ-S-bo/), [Scratch unit review game](/apcsp/scratch/review/)
-
-
-
-
-"
-
-- title: py
-  heading: "# Py"
-  content: "*3 wks*
-
-
-Projects:
-
-  1. [Py SoloLrn Basics](/apcsp/py/sololrnPythonBasicConcepts/)
-
-  1. [Py Magic Trick](/apcsp/py/PyMagicTrick/)
-
-  1. [Py Sell Phones](/apcsp/py/PySellPhones/)
-
-  1. [Py Buy Phones](/apcsp/py/PyBuyPhones/)
-
-  1. [Py Fruitful Fun](/apcsp/py/PyFruitfulFun/)
-
-  1. [Py Call Fun](/apcsp/py/PyCallFun/)
-
-  1. [Py Phone Repair Calc](/apcsp/py/PyPhoneRepairCalc/)
-
-  1. [Py Math Fun](/apcsp/py/PyMathFun/)
-
-  1. [Py Hogwarts House](/apcsp/py/109PyHogwartsHouse/)
-
-  1. [Py Valid Number](/apcsp/py/111PyValidNumber/)
-
-  1. [Py Weight On Planets](/apcsp/py/114PyWeightOnPlanets/)
-
-  1. Py Basics Review Quiz
-
-  1. Py Basics Test (Py Vocab, Py basics practice, debugging)
-
-
-
-
-
-
-Additional Projects:
-
-    1. Pair-Pick- [Py Dollar Convert](/apcsp/py/108PyDollarConvert/) or [Py Weight On Planets](/apcsp/py/114PyWeightOnPlanets/)
-
-    1. Pair-Pick- [Py 2D Geometry](/apcsp/py/Py2DGeometry/) or [Py 3D Geometry](/apcsp/py/112Py3DGeometry/)
-
-    1. Pair-Pick- [Py Three Args](/apcsp/py/106PyThreeArgs/) or [Py Collision Fun](/apcsp/py/110PyCollisionFun/)
-
-
-
-Vocab: syntax, syntax error, variable, assignment, mathematical operator, float, casting, function definition, function call, black box, return, argument, expected result, actual result, comment, camelCase, concatenate, scope, local variable, logical operator 'and'
-
-
-
-Resources:
- [Python Functions Tutorial](/apcsp/py/pythonfunctions/)
-, [w3school Python define your own function](https://www.w3schools.com/python/python_functions.asp)
-, [Functions are Recipes](https://hourofpython.trinket.io/a-visual-introduction-to-python#/functions/functions-are-recipes)
-, [w3schools Python variables](https://www.w3schools.com/python/python_variables.asp)
-, [learnpython.org/en/Variables_and_Types](https://www.learnpython.org/en/Variables_and_Types)
-, [w3schools Python input function](https://www.w3schools.com/python/ref_func_input.asp)
-, [w3schools Convert string to int](https://www.w3schools.com/python/python_casting.asp)
-, [learnpython.org/en/Basic_Operators](https://www.learnpython.org/en/Basic_Operators)
-, [learnpython.org/Conditions](https://www.learnpython.org/en/Conditions)
-, [Abstraction illustration](https://bradleycodeu.github.io/gdad/objects/abstraction2.png)
-, [Py Basics Vocab List](https://docs.google.com/document/d/1WJdtMRRfrOlzFjXvoKIH4t_Pm-9T6tPkhdERQmr1c1Y/)
-, [Py Basics Review Game](https://bradleycodeu.github.io/apcsp/py/review/)
-
-
-
-
-
-"
-- title: practice1
-  heading: "# Practice1"
-  content: "
-*1 wk*, Create Task Practice 1
-
-  1.  Pair- [Create Practice 1 Educational Game Code](/apcsp/practice1/Practice1Code/)
-
-  1.  [Create Practice 1 Video](/apcsp/practice1/Practice1Video/)
-
-  1.  [Create Practice 1 Questions](/apcsp/practice1/Practice1Questions/)
-
-
-"
-- title: binary
-  heading: "# Binary"
-  content: "*2 wks*
-
-
-
-Projects:
-
-1. [Counting Coins](/apcsp/binary/BinaryCoinsWorksheet/)
-
-1. [Binary Bday](/apcsp/binary/BinaryBday/)
-
-1. [Binary Worksheet](/apcsp/binary/BinaryWorksheet/)
-
-1. [Octal Worksheet](/apcsp/binary/BinaryOctalWorksheet/)
-
-1. [Hex Worksheet](/apcsp/binary/BinaryHexWorksheet/)
-
-1. Quizizz 4bit Binary
-
-1. Quizizz 8bit Binary
-
-1. Quizizz 2 digit Hex
-
-1. Binary Test (binary vocab, 4bit binary, 6bit binary, 2bit hex, 3bit octal, other bases)
-
-
-Vocab: binary, base-2, decimal, base-10, digit, bit, byte, hexadecimal, base-16, octal, base-8, ASCII, base-64 Big Data
-
-
-Resources:
-[Binary Vocab List](https://docs.google.com/document/d/1DKv02CtCsJLUpmbXnayVNLWx5YPYhMTi8tumN7ZRpF0/edit?usp=sharing)
-, [Binary Review Game](https://bradleycodeu.github.io/apcsp/binary/review/)
-, Code.org Unit 1, Chapter 1: Representing and Transmitting Information, [https://studio.code.org/s/csp1-2020](https://studio.code.org/s/csp1-2020)
-, [How To Convert Binary To Decimal Tutorial (The Easy Way)](https://drive.google.com/file/d/1-HykewRcCWrClHgX6BOKxTPDoqVlH-rI/view?usp=sharing)
-, [Decimal To Hexadecimal Made Easy](https://drive.google.com/file/d/1iXrkKJEAZGkcMxlli6zpC59VD53P5GM4/view?usp=sharing)
-, [How To Easily Convert Hexadecimal To Binary And To Decimal Tutorial](https://drive.google.com/file/d/1htXqdfLbYPOOIWrmYlp5LZAXxWho84lV/view?usp=sharing)
-, [Will YouTube Ever Run Out Of Video IDs? (Base 64)](https://drive.google.com/file/d/1Rkck--o5olYdpS0vZucasha8hy4XD0oH/view?usp=sharing)
-, [Squirrel Girl Teaches Binary Finger Counting](https://drive.google.com/file/d/1EiGx0pPU4E57w4D9wzfExLm5zm_eVWEx/view?usp=sharing)
-
-
-
-
-
-
-"
-
-
-
-- title: 2ndquarter
-  heading: "# 2nd Quarter"
-  content: "
-“Within a computer natural language is unnatural.”
-
-
-*-Alan J. Perlis*
-
-
-“One of the best programming skills you can have is knowing when to walk away for awhile.”
-
-
-*-Oscar Godson*
-
-
-“No one in the brief history of computing has ever written a piece of perfect software. It's unlikely that you'll be the first.”
-
-
-*-Andy Hunt*
-
-
-[https://hacktoberfest.digitalocean.com/](https://hacktoberfest.digitalocean.com/)
-
-
--------
-
-
-"
-- title: menu2
-  content: "
-  [2nd Quarter](#2nd-quarter)
-
-  1. [Turtle Art](#turtleart) - *3 wks*
-
-  1. [IP](#ip) - *2 wks*
-
-  1. [Scrum](#scrum) - *2 wk*
-
-  1. [Practice 2](#practice2) - *2 wk*
-
-  "
-
-- title: turtleart
-  heading: "# TurtleArt"
-  content: "
-
-*4 wks*
-
-
-
-
-
-Projects:
-
-1. Join Khan Academy
-
-
-
-1. [Trt Initials](/apcsp/turtleart/TurtleInitials/instructions/)
-
-1. [Trt Simple Drawing](/apcsp/turtleart/TurtleSimpleDrawing/instructions/)
-
-1. KAProgramming1
-
-1. [Trt Random Locations](/apcsp/turtleart/TurtleRandomLocations/instructions/)
-
-1. [Trt How Many Squares](/apcsp/turtleart/TurtleHowManySquares/instructions/)
-
-1. [Trt Args and Shapes](/apcsp/turtleart/TurtleArgsAndShapes/instructions/)
-
-1. KAProg2
-
-1. Turtle Test (vocab, debugging, python basics)
-
-1. [Trt Random Faces](/apcsp/turtleart/TurtleRandomFaces/instructions/)
-
-1. [Trt Bouncing Off Walls](/apcsp/turtleart/TurtleBounceOffWalls/instructions/)
-
-1. [Trt Big Shape Lil Shapes](/apcsp/turtleart/TurtleBigShapeLilShapes/instructions/)
-
-1. KAProg3
-
-
-
-
-
-
-
-
-Additional Projects:
-
-1. [Trt Mondrian](/apcsp/turtleart/TurtleMondrian/instructions/)
-
-1. [Trt Op Art](/apcsp/turtleart/TurtleOpArt/instructions/)
-
-1. [Trt Block Letters](/apcsp/turtleart/TurtleBlockLetters/instructions/)
-
-1. [Trt Polygons](/apcsp/turtleart/013TurtlePolygons/)
-
-1. Pick- [Trt Random Shapes](/apcsp/turtleart/015TurtleRandomShapes/) or [Trt Mandala Art](/apcsp/turtleart/018TurtleMandalaArt/)
-
-1. Pair- [Trt Stars 1](/apcsp/turtleart/016TurtleStars1/)
-
-1. Pair- [Trt Stars 2](/apcsp/turtleart/017TurtleStars2/)
-
-
-
-Vocab: IDE, turtle, import, object, instance, instantiate, method, abstraction, constructor, class, random, randint, algorithm, rgb color, hex color, for loop, while loop, input, function definition, function call, getter, setter
-
-
-Resources:
-[Trinket Turtle art tutorial](https://hourofpython.trinket.io/a-visual-introduction-to-python#/welcome/an-hour-of-code)
-, [Functions are Recipes](https://hourofpython.trinket.io/a-visual-introduction-to-python#/functions/functions-are-recipes)
-, [learnpython.org/Basic_Operators](https://www.learnpython.org/en/Basic_Operators)
-, [learnpython.org/Conditions](https://www.learnpython.org/en/Conditions)
-, [learnpython.org/Loops](https://www.learnpython.org/en/Loops)
-, [w3schools Python While loops](https://www.w3schools.com/python/python_while_loops.asp)
-, [Trt Art unit vocab](https://docs.google.com/document/d/1N__wvP1nQs7LAIH7ziRUlWPVKZxDMlzaLtgamtPvlSo/edit?usp=sharing)
-, [Trt Art review game](https://bradleycodeu.github.io/apcsp/turtleart/review/)
-
-"
-
-- title: ip
-  heading: "# IP"
-  content: "
-*1 wk*
-
-
-
-
-Projects:
-
-
-
-1. WhatIsTheInternet Quiz
-
-1. IPAddressesAndDNS Quiz
-
-1. PacketsRoutingAndReliability Quiz
-
-1. HttpAndHtml Quiz
-
-1. CablesWiresWifi Quiz
-
-
-Vocab: protocol, tcp, ip, http, ssl
-
-Resources:
-Code.org Unit 1, Chapter 2: Inventing the Internet, [https://studio.code.org/s/csp1-2018](https://studio.code.org/s/csp1-2018)
-, [IP unit vocab](https://docs.google.com/document/d/1IwvC3UcJPdZyh8Jtoax9wBLgOCkkW7eDjmuJmFJhnws/edit?usp=sharing)
-
-
-"
-- title: scrum
-  heading: "# Scrum"
-  content: "
-*2 wk*
-
-
-
-
-
-Projects:
-
-1. ScrumInSchool Quiz
-
-1. ScrumInUnder5Minutes Quiz
-
-1. Team- [Sprint 1](/apcsp/scrum/scrumsprint1/)
-
-1. WaterfallDevelopment Quiz
-
-1. TheAgileManifesto Quiz
-
-1. Team- [Sprint 2](/apcsp/scrum/scrumsprint2/)
-
-1. Team- [Sprint 3](/apcsp/scrum/scrumsprint3/)
-
-1. Team- [Sprint 4](/apcsp/scrum/scrumsprint4/)
-
-1. Scrum and IP vocab test
-
-
-
-
-Vocab: iteration, waterfall, scrum, collaboration, iterative versions, def new functions, loops, random, colors, Create 2
-
-
-Resources:
-
-[Scrum in under 5 mins](https://www.youtube.com/watch?v=2Vt7Ik8Ublw), [Waterfall model definition and example
-](https://www.youtube.com/watch?v=Y_A0E1ToC_I), [The Agile Manifesto - 4 Agile Values Explained](https://www.youtube.com/watch?v=rf8Gi2RLKWQ), [A Brief Overview of the Scrum Framework](https://www.youtube.com/watch?v=gy1c4_YixCo), [Screencast Instructions for OBS](/apcsp/scrum/screencastobs), [Scrum vocab list](https://docs.google.com/document/d/1W2XWOGrPkRcey1bz16oligZgUBBjUUI4V6-e056omaw/edit?usp=sharing), [Scrum vocab review game](https://bradleycodeu.github.io/apcsp/scrum/review/)
-"
-- title: practice2
-  heading: "# Practice2"
-  content: "
-
-1. [Create Practice 2 Code PDF](/apcsp/practice2/Create2CodePDF/)
-
-1. [Create Practice 2 Video](/apcsp/practice2/Create2Video/)
-
-1. [Create Practice 2 Questions](/apcsp/practice2/Create2Questions/)
-
-"
-
-- title: 3rdquarter
-  heading: "# 3rd Quarter"
-  content: "
-“Any sufficiently advanced technology is indistinguishable from magic.”
-
-
-*-Arthur C. Clarke*
-
-
- “Birds don't just fly, They fall down and get up, Nobody learns without getting it wrong.”
-
-
- *-Shakira*
-
-
- -------
-
-
-"
-- title: menu3
-  content: "
-  [3rd Quarter](#3rd-quarter)
-
-  1. [Console](#console) - *2 wk*
-
-  1. [Text Games](#textgames) - *2 wks*
-
-  1. [Objects](#objects) - *2 wks*
-
-  1. [Digital Info](#digitalinfo) - *1 wk*
-
-  1. [Big Data](#bigdata) - *1 wk*
-
-  1. [Practice3](#practice3) - *2 wks*
-
-  1. [OOP](#oop) - *1 wk*
-
-
-
-
-
-
-
-
-  "
-- title: console
-  heading: "# Console"
-  content: "
-
-
-*2 wk*
-
-
-
-
-
-Projects:
-
-
-
-1. [StringsAndScreams](/apcsp/console/ConsoleStringsAndScreams/)
-
-1. [RandNameGenerator](/apcsp/console/randomNameGenerator)
-
-1. KAAlgorithms1
-
-1. [RandIntArray](/apcsp/console/103ConsoleRandomIntArray/)
-
-1. [CBWarmup1](/apcsp/console/CodingBatWarmup1/)
-
-1. Pair- [FillTheBlankGame](/apcsp/console/028ConsoleFillInTheBlankQuizGame/)
-
-1. KAAlgo2
-
-1. [CBList1](/apcsp/console/CodingBatList1/)
-
-1. [FunctionPractice](/apcsp/console/FunctionPractice/)
-
-1. [TipCalculator](/apcsp/console/029ConsoleTipCalculator/)
-
-1. Console Test (arrays, nested conditionals, logical operators)
-
-
-
-
-Additional Projects:
-
-1. [Pseudocode3PPong](/apcsp/console/023ConsolePseudocode3PPong/)
-
-1. Pair-Pick- [Temps](/apcsp/console/022ConsoleTemps/) or [MultiChoiceGame](/apcsp/console/024ConsoleMultiChoiceQuizGame/)
-
-1. [ModFun](/apcsp/console/105ConsoleModFun/)
-
-1. [FindDistance](/apcsp/console/ConsoleFindDistance/)
-
-1. [RunErrands](/apcsp/console/ConsoleRunErrands/)
-
-1. Pair- [2DGeometryCalculations](/apcsp/console/030Console2DGeometryCalculations/)
-
-1. Pair-Pick- [HourlyAndYearlyWages](/apcsp/console/031ConsoleHourlyAndYearlyWages/) or [TriviaHighLow](/apcsp/console/032ConsoleTriviaHighLow/)
-
-
-
-
-
-Vocab: array, iteration, iterate through an array, input, for each loops, input validation, try/except, conditionals, functions, pre-conditional loop, post-conditional loop, pseudocode,
-
-
-Resources:
-[learnpython.org/Basic_Operators](https://www.learnpython.org/en/Basic_Operators)
-, [learnpython.org/Conditions](https://www.learnpython.org/en/Conditions)
-, [learnpython.org/Loops](https://www.learnpython.org/en/Loops)
-, [w3schools Python While loops](https://www.w3schools.com/python/python_while_loops.asp)
-, [If not equal to](/apcsp/console/ifnotequalto.md)
-, [w3schools arrays](https://www.w3schools.com/python/python_arrays.asp)
-, [w3schools try except](https://www.w3schools.com/python/python_try_except.asp)
-, [101computing.net/number-only/](https://www.101computing.net/number-only/)
-, [Global variables](/apcsp/console/globalvariables.md)
-
-- [arrayPracticeGenerator](/apcsp/textgames/arrayPracticeGenerator/)
-
-"
-
-- title: textgames
-  heading: "# TextGames"
-  content: "
-*2 wks*
-
-
-
-
-
-
-
-Projects:
-
-  1. KASecurity1&2
-
-  1. Pair- [BossBattle](/apcsp/textgames/bossBattle/)
-
-  1. [HighLowWord](/apcsp/textgames/highLowWord/)
-
-  1.  KASecurity3
-
-
-
-
-
-Additional:
-
-  1. [CBString1](/apcsp/textgames/CodingBatString1/)
-
-  1. [ArraySearch](/apcsp/textgames/arraySearch/)
-
-
-
-
-
-
-Vocab: text game, arrays, logical operators, two-dimensional array, global variables, runtime error, syntax error, while loop, logical operators, nested conditionals, dictionary, object
-
-
-
-Resources:
-[learnpython.org/Loops](https://www.learnpython.org/en/Loops)
-, [w3schools Python While loops](https://www.w3schools.com/python/python_while_loops.asp)
-, [If not equal to](/apcsp/console/ifnotequalto/)
-, [w3schools arrays](https://www.w3schools.com/python/python_arrays.asp)
-, [w3schools try except](https://www.w3schools.com/python/python_try_except.asp)
-, [101computing.net/number-only/](https://www.101computing.net/number-only/)
-, [Global variables](/apcsp/console/globalvariables/)
-
-
-
-- [And Or Not examples](/apcsa/ch57shortcircuitevaluation/ch57andornotexamples/)
-
-- [logicalOperatorGenerator](/apcsp/textgames/logicalOperatorGenerator/)
-
-- [nestedConditionalsGenerator](/apcsp/textgames/nestedConditionalsGenerator/)
-
-- [arrayPracticeGenerator](/apcsp/textgames/arrayPracticeGenerator/)
-
-"
-
-
-
-- title: objects
-  heading: "# Objects"
-  content: "
-*2 wk*
-
-
-
-Projects:
-
-
-  1. Pair- [Chatbots](/apcsp/objects/chatbots/)
-
-  1. Pair- [Castles And Creatures](/apcsp/objects/033TextGamesCastlesAndCreatures/)
-
-
-
-
-Vocab: dictionary, object, key, value, class, attribute, instance variable
-
-Resources:
-[Array Review](https://bradleycodeu.github.io/apcsp/tk/dictionaries01-array-review/)
-, [Key Value Pairs](https://bradleycodeu.github.io/apcsp/tk/dictionaries02-key-value-pairs/)
-, [Looping Thru A Dictionary](https://bradleycodeu.github.io/apcsp/tk/dictionaries03-looping-through-a-dictionary/)
-, [Check If Key Exists](https://bradleycodeu.github.io/apcsp/tk/dictionaries04-check-if-key-exists/)
-, [Dictionary Length](https://bradleycodeu.github.io/apcsp/tk/dictionaries05-dictionary-length/)
-"
-
-- title: digitalinfo
-  heading: "# DigitalInfo"
-  content: "
-*1 wk*
-
-
-Projects:
-
-  1. [RGB Pixels](/apcsp/digitalinfo/rgbPixels/)
-
-  1. Team- [Foobar v1](/apcsp/digitalinfo/037TextgamesFoobarv1/)
-
-  1. Team- [Foobar v2](/apcsp/digitalinfo/038TextgamesFoobarv2/)
-
-  1. [CBString1](/apcsp/digitalinfo/CodingBatString1/)
-
-  1. Team- [Foobar v3](/apcsp/digitalinfo/foobarv3/)
-
-  1. Python Loop Tracing Quiz
-
-
-
-
-Vocab: bits, bytes, kilobytes, megabytes, gigabytes, lossy compression, lossless compression, heuristic, Huffman coding, metadata, raster, bitmap, pixel, hexadecimal, RGB, image resolution, bit depth, dictionary, object
-
-
-Resources:
-
-  - Code.org Unit 2: Digital Information, [https://studio.code.org/s/csp2-2018](https://studio.code.org/s/csp2-2018)
-
-  - [Foobar the Bazbarian](https://foobar-the-bazbarian.glitch.me/)
-
-"
-
-- title: bigdata
-  heading: "# BigData"
-  content: "
-*1 wk*,
-
-
-1.  KADataAnalysis
-
-
-Vocab: datatype, database, data structure, API, data mining, SQL, callback, Internet of Things, JSON, metadata, AJAX, server, analytics, server farm, query, XML
-
-Code.org Unit 4: Big Data and Privacy, [https://studio.code.org/s/csp4-2018](https://studio.code.org/s/csp4-2018)
-
-"
-
-
-
-
-
-- title: practice3
-  heading: "# Practice3"
-  content: "
-*2 wks* - Review student sample responses
-
-Projects:
-
-  1. [Create Practice 3 Code](/apcsp/practice3/PracticeCreateCode/)
-
-  1. [Create Practice 3 Video](/apcsp/practice3/PracticeCreateVideo/)
-
-  1. Create Practice 3 Questions
-
-
-"
-- title: oop
-  heading: "# Oop"
-  content: "
-
-*1 wk*
-
-Projects:
-
-  1. Pair- [Chili Game](/apcsp/oop/chiliGame/)
-
-  1. [Caesar Cipher Game](/apcsp/oop/CaesarCipherGame/)
-
-  1. [Mythopoly Game](/apcsp/oop/MythopolyGame/)
-
-  1. [Home Run Game](/apcsp/oop/HomeRunGame/)
-
-  1. [Virtual Pet Game](/apcsp/oop/VirtualPetGame/)
-
-
-  "
-
-
-
-
-
-- title: 4thquarter
-  heading: "# 4th Quarter"
-  content: "
-“Always remember, however, that there’s usually a simpler and better way to do something than the first way that pops into your head.”
-
-
-*-Donald Knuth*
-
-
-“If you want to increase your success rate, double your failure rate.”
-
-
-*-Thomas J. Watson*
-
-
--------
-
-
-"
-- title: menu4
-  content: "
-  [4th Quarter](#4th-quarter)
-
-  1. WebXam - *1 wk*
-
-  1. [Create](#create) - *3 wks*
-
-  1. [Tk](#tk) - *2 wks*
-
-  1. [Greenfoot](#greenfoot) - *2 wks*
-
-  1. [Java](#java) - *2 wks*
-
-  1. [Turtle Games](#turtlegames) - *2 wks*
-
-  "
-- title: create
-  heading: "# Create"
-  content: "
-  *3 wks* - Create - AP Performance Task Prep, Final Create
-
-  1. KAInternet1&2
-
-  1. KAInternet3
-
-  1. KADigInfo1
-
-  1. KADigInfo2
-
-  1. KADigInfo3
-
-  1. KASimulations
-
-  1. CTVideo
-
-  1. CTPrompt3a
-
-  1. CTPrompt3b
-
-  1. CTPrompt3c
-
-  1. CTPrompt3d
-
-  1. CTCodePDF
-
-  1. KAExamPrep
-
-  1. 2017 APCSP Review Quiz (Multiple Attempts) 
-
-  1. 2020 APCSP Review Quiz (Multiple Attempts) 
-
-"
-
-- title: tk
-  heading: "# Tk"
-  content: "
-*2 wks*
-
-
-
-
-Projects:
-
-
-1. [Tk Shapes And Buttons](/apcsp/tk/045TkShapesAndButtons/)
-
-1. [Tk Weird Calc](/apcsp/tk/044TkWeirdCalcInputValidationReview/)
-
-1. [Tk Poll v1](/apcsp/tk/047TkPollv1/)
-
-1. [Tk Poll v2](/apcsp/tk/048TkPollv2/)
-
-
-
-Additional:
-
-  1. [SoloLrn Control Structures](/apcsp/tk/SoloLrnControlStructures/)
-
-  1. [Tk Menu Calculator1](/apcsp/tk/113TkMenuCalculator1/)
-
-  1. [Tk App With Input Validation](/apcsp/tk/046TkAppWithInputValidation/)
-
-  1. Pair- [Tk Try Load File](/apcsp/tk/107TkTryLoadFile/)
-
-  1. Pair-Pick- [TkAddressBook]() or [TkMenuOrder]()
-
-  1. Pair-Pick- [TkPollAverage]() or [TkMultiQuestion]()
-
-
-
-
-Vocab: IDLE, reading files, canvas, dictionary, objects, classes, writing files, logical operators
-
-
-
-Resources:
-
-- [effbot.org/tkinterbook](https://effbot.org/tkinterbook/)
-
-- [Tkinter Widget Classes](https://effbot.org/tkinterbook/tkinter-classes.htm)
-
-- [Introduction to GUI With Tkinter in Python](https://www.datacamp.com/community/tutorials/gui-tkinter-python)
-
-- [Python Tkinter Introduction](https://www.python-course.eu/python_tkinter.php)
-
-- [Tkinter messagebox](https://www.javatpoint.com/python-tkinter-messagebox)
-"
-
-- title: greenfoot
-  heading: "# Greenfoot"
-  content: "
-  *3 wks* - objects, classes
-"
-- title: java
-  heading: "# Java"
-  content: "
-  *3 wks* - input, output, objects, classes
-
-  1. SoloLrnJavaBasics
-
-"
-
-- title: turtlegames
-  heading: "# TurtleGames"
-  content: "
-*2wks*
-
-
-
-Projects:
-
-1. [Turtlegame v1](/apcsp/turtlegames/039Turtlegamev1/)
-
-1. [Turtlegame v2](/apcsp/turtlegames/040Turtlegamev2/)
-
-1. [Turtlegame v3](/apcsp/turtlegames/041Turtlegamev3/)
-
-1. [Create Practice 3](/apcsp/turtlegames/CreatePractice3/)
-
-
-
-Vocab: instance, instanciate, object, class, method, logical operators, while loop, event listener, boolean flag, scope, local variable, global variable
-
-Resources:
-
-  - [Naming a Turtle object](https://bradleycodeu.github.io/apcsp/turtlegames/multipleTurtles01-naming-a-turtle-object/)
-
-  - [Tina and Tommy's colors](https://bradleycodeu.github.io/apcsp/turtlegames/multipleTurtles02-tina-and-tommys-colors/)
-
-  - [Name the Screen object](https://bradleycodeu.github.io/apcsp/turtlegames/multipleTurtles03-name-the-screen-object/)
-
-  - [Controlling Tina](https://bradleycodeu.github.io/apcsp/turtlegames/multipleTurtles04-controlling-tina/)
-
-  - [How to make Python games with Trinket](https://blog.trinket.io/python-games/)
-
-  - [Screencast Instructions for OBS](/apcsp/scrum/screencastobs)
-"
+  - title: 3rdquarter
+    heading: "# 3rd Quarter"
+    file: _apcsp/units/3rdquarter_apcsp.md
+
+  - title: menu3
+    content: |
+      [3rd Quarter](#3rd-quarter)
+
+      1. [Scratch](#scratch) - *2 wks*
+      1. [Py](#py) - *3 wks*
+      1. [Practice1](#practice1) - *1 wk*
+      1. [Binary](#binary) - *2 wks*
+      1. [Turtle Art](#turtleart) - *3 wks*
+      1. [IP](#ip) - *2 wks*
+      1. [Scrum](#scrum) - *2 wk*
+      1. [Practice 2](#practice2) - *2 wk*
+
+  - title: scratch
+    heading: "# Scratch"
+    file: _apcsp/units/scratch_unit.md
+
+  - title: py
+    heading: "# Py"
+    file: _apcsp/units/py_unit.md
+
+  - title: practice1
+    heading: "# Practice1"
+    file: _apcsp/units/practice1_unit.md
+
+  - title: binary
+    heading: "# Binary"
+    file: _apcsp/units/binary_unit.md
+
+  - title: turtleart
+    heading: "# TurtleArt"
+    file: _apcsp/units/turtleart_unit.md
+
+  - title: ip
+    heading: "# IP"
+    file: _apcsp/units/ip_unit.md
+
+  - title: scrum
+    heading: "# Scrum"
+    file: _apcsp/units/scrum_unit.md
+
+  - title: practice2
+    heading: "# Practice2"
+    file: _apcsp/units/practice2_unit.md
+
+  - title: 4thquarter
+    heading: "# 4th Quarter"
+    file: _apcsp/units/4thquarter_apcsp.md
+
+  - title: menu4
+    content: |
+      [4th Quarter](#4th-quarter)
+
+      1. [Console](#console) - *2 wk*
+      1. [Text Games](#textgames) - *2 wks*
+      1. [Objects](#objects) - *2 wks*
+      1. [Digital Info](#digitalinfo) - *1 wk*
+      1. [Big Data](#bigdata) - *1 wk*
+      1. [Practice3](#practice3) - *2 wks*
+      1. [OOP](#oop) - *1 wk*
+      1. WebXam - *1 wk*
+      1. [Create](#create) - *3 wks*
+      1. [Tk](#tk) - *2 wks*
+      1. [Greenfoot](#greenfoot) - *2 wks*
+      1. [Java](#java) - *2 wks*
+      1. [Turtle Games](#turtlegames) - *2 wks*
+
+  - title: console
+    heading: "# Console"
+    file: _apcsp/units/console_unit.md
+
+  - title: textgames
+    heading: "# TextGames"
+    file: _apcsp/units/textgames_unit.md
+
+  - title: objects
+    heading: "# Objects"
+    file: _apcsp/units/objects_unit.md
+
+  - title: digitalinfo
+    heading: "# DigitalInfo"
+    file: _apcsp/units/digitalinfo_unit.md
+
+  - title: bigdata
+    heading: "# BigData"
+    file: _apcsp/units/bigdata_unit.md
+
+  - title: practice3
+    heading: "# Practice3"
+    file: _apcsp/units/practice3_unit.md
+
+  - title: oop
+    heading: "# Oop"
+    file: _apcsp/units/oop_unit.md
+
+  - title: create
+    heading: "# Create"
+    file: _apcsp/units/create_unit.md
+
+  - title: tk
+    heading: "# Tk"
+    file: _apcsp/units/tk_unit.md
+
+  - title: greenfoot
+    heading: "# Greenfoot"
+    file: _apcsp/units/greenfoot_unit.md
+
+  - title: java
+    heading: "# Java"
+    file: _apcsp/units/java_unit.md
+
+  - title: turtlegames
+    heading: "# TurtleGames"
+    file: _apcsp/units/turtlegames_unit.md

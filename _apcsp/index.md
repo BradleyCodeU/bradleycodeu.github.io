@@ -5,19 +5,21 @@ permalink: /apcsp/
 tags:
   - apcsp
 ---
+
 {% for unit in site.data.apcsp_units[page.collection] %}
-  {% if unit.title == 'menu1' %}{{ unit.content | markdownify }}{% endif %}
-  {% if unit.title == 'menu2' %}{{ unit.content | markdownify }}{% endif %}
-  {% if unit.title == 'menu3' %}{{ unit.content | markdownify }}{% endif %}
-  {% if unit.title == 'menu4' %}{{ unit.content | markdownify }}{% endif %}
+{% if unit.title contains 'menu' %}{{ unit.content | markdownify }}{% endif %}
 {% endfor %}
 
-<!-- {{ site.data.apcsp_units.apcsp[1].content | markdownify }}
-{{ site.data.apcsp_units.apcsp[6].content | markdownify }}
-{{ site.data.apcsp_units.apcsp[13].content | markdownify }}
-{{ site.data.apcsp_units.apcsp[20].content | markdownify }} -->
-
 {% for unit in site.data.apcsp_units[page.collection] %}
-  {{ unit.heading | markdownify }}
-  {{ unit.content | markdownify }}
+{% if unit.heading %}
+{{ unit.heading | markdownify }}
+{% endif %}
+{% if unit.file %}
+{% assign unit_doc = site.apcsp | where: "relative_path", unit.file | first %}
+{{ unit_doc.content | markdownify }}
+{% else %}
+{% unless unit.title contains 'menu' %}
+{{ unit.content | markdownify }}
+{% endunless %}
+{% endif %}
 {% endfor %}

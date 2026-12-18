@@ -1,7 +1,7 @@
 gdad:
   - title: 1stquarter
     heading: "# 1st Quarter"
-    file: _gdad_units/1stquarter.md
+    file: _gdad/units/1stquarter_gdad.md
 
   - title: menu1
     content: |
@@ -16,31 +16,35 @@ gdad:
 
   - title: html
     heading: "# HTML"
-    file: _gdad_units/html_unit.md
+    file: _gdad/units/html_unit.md
 
   - title: css
     heading: "# CSS"
-    file: _gdad_units/css_unit.md
+    file: _gdad/units/css_unit.md
 
   - title: js
     heading: "# JS"
-    file: _gdad_units/js_unit.md
+    file: _gdad/units/js_unit.md
 
   - title: forms
     heading: "# Forms"
-    file: _gdad_units/forms_unit.md
+    file: _gdad/units/forms_unit.md
 
   - title: p5js
     heading: "# p5js"
-    file: _gdad_units/p5js_unit.md
+    file: _gdad/units/p5js_unit.md
 
   - title: arrays
     heading: "# Arrays"
-    file: _gdad_units/arrays_unit.md
+    file: _gdad/units/arrays_unit.md
 
   - title: 2ndquarter
     heading: "# 2nd Quarter"
-    file: _gdad_units/2ndquarter.md
+    file: _gdad/units/2ndquarter_gdad.md
+
+  - title: 2ndquarter
+    heading: "# 2nd Quarter"
+    file: _gdad/units/2ndquarter_gdad.md
 
   - title: menu2
     content: |
@@ -57,32 +61,32 @@ gdad:
 
   - title: objects
     heading: "# Objects"
-    file: _gdad_units/objects_unit.md
+    file: _gdad/units/objects_unit.md
 
   - title: unity1
     heading: "# Unity1"
-    file: _gdad_units/unity1_unit.md
+    file: _gdad/units/unity1_unit.md
 
   - title: unity2
     heading: "# Unity2"
-    file: _gdad_units/unity2_unit.md
+    file: _gdad/units/unity2_unit.md
 
   - title: agile
     heading: "# Agile"
-    file: _gdad_units/agile_unit.md
+    file: _gdad/units/agile_unit.md
 
   - title: swift
     heading: "# Swift"
-    file: _gdad_units/swift_unit.md
+    file: _gdad/units/swift_unit.md
 
   - title: bootstrap
     heading: "# Bootstrap"
-    file: _gdad_units/bootstrap_unit.md
+    file: _gdad/units/bootstrap_unit.md
 
   - title: materialize
     heading: "# Materialize"
-    file: _gdad_units/materialize_unit.md
+    file: _gdad/units/materialize_unit.md
 
   - title: nodejs
     heading: "# NodeJS"
-    file: _gdad_units/nodejs_unit.md
+    file: _gdad/units/nodejs_unit.md

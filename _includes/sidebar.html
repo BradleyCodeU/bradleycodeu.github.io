@@ -4,24 +4,29 @@
       <h5 class="text-capitalize"><a href="/{{page.collection}}/#{{page.category}}">{{page.category}} Unit</a></h5>
       <small class="smaller">
         {% assign unit = site.data.apcsp_units[page.collection] | where:"title",page.category %}
-        {% unless unit[0].content %}
+        {% unless unit[0] %}
           {% assign unit = site.data.apcsa_units[page.collection] | where:"title",page.category %}
         {% endunless %}
-        {% unless unit[0].content %}
+        {% unless unit[0] %}
           {% assign unit = site.data.gdarchive_units[page.collection] | where:"title",page.category %}
         {% endunless %}
-        {% unless unit[0].content %}
+        {% unless unit[0] %}
           {% assign unit = site.data.wdarchive_units[page.collection] | where:"title",page.category %}
         {% endunless %}
-        {% unless unit[0].content %}
+        {% unless unit[0] %}
           {% assign unit = site.data.gdad_units[page.collection] | where:"title",page.category %}
         {% endunless %}
-        {% unless unit[0].content %}
+        {% unless unit[0] %}
           {% assign unit = site.data.aicc_units[page.collection] | where:"title",page.category %}
         {% endunless %}
-        {{ unit[0].content | markdownify }}
-      </small>
 
+        {% if unit[0].file %}
+          {% assign unit_doc = site[page.collection] | where: "relative_path", unit[0].file | first %}
+          {{ unit_doc.content | markdownify }}
+        {% elsif unit[0].content %}
+          {{ unit[0].content | markdownify }}
+        {% endif %}
+      </small>
     </div>
   </div>
 </div>
