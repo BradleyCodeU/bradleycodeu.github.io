@@ -17,9 +17,16 @@
   "unresolvedLinksIgnoreDirectories": true,
   "unresolvedLinksOutputFileName": "broken links output",
   "unresolvedLinksDirectoriesToIgnore": [
-    "_apcsp/"
+    "_wdarchive/",
+    "_gdarchive/",
+    "_apcsa/",
+    "_gdad/",
+    "_aicc/",
+    "_studyGuides/"
   ],
-  "unresolvedLinksFilesToIgnore": [],
+  "unresolvedLinksFilesToIgnore": [
+    ""
+  ],
   "unresolvedLinksFileTypesToIgnore": [],
   "unresolvedLinksLinksToIgnore": [],
   "unresolvedLinksTagsToIgnore": [],

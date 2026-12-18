@@ -12,8 +12,8 @@ Next, click the prefs link in the top-right corner and add justin_riley@hboe.org
 
 Complete 1 column of Python "Warmup - 1" problems. 
 
-![Coding Bat screenshot with the text Complete one column](/apcsp/console/completeOneColumn.png)
+![Coding Bat screenshot with the text Complete one column](../completeOneColumn.png)
 
 On the "Python" tab, click "Warmup-1" and complete 1 vertical column (4 questions) out of the 3 columns. Turn in your DONE page url when finished.
 
-![Coding Bat Done link](/apcsp/console/codingbatwarmup1.jpeg)
+![Coding Bat Done link](../codingbatwarmup1.jpeg)

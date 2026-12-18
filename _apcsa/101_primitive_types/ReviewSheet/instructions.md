@@ -9,10 +9,10 @@ tags:
 
 Download and fill in the following practice worksheet
 
-[PDF format (Notability recommended)](/apcsa\ch4fundamentaldatatypes\Ch4ReviewExercises.pdf)
+[PDF format (Notability recommended)](../Ch4ReviewExercises.pdf)
 
 or
 
-[DOCX format](/apcsa\ch4fundamentaldatatypes\Ch4ReviewExercises.docx)
+[DOCX format](../Ch4ReviewExercises.docx)
 
 Upload completed worksheet to Canvas
