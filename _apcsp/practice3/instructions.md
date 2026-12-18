@@ -8,7 +8,7 @@ category: practice3
 
 With your partner, create an app that stores a collection of things. Each thing has 3 or more details (key/value pairs).
 
-Your collection is a list of dictionaries. [ { }, { }, { } ]
+Your collection is a list of dictionaries. `[ { }, { }, { } ]`
 
 Each dictionary object has 3 or more key/value pairs. For example... "name":"Chipotle", "type":"mexican", "stars":4
 

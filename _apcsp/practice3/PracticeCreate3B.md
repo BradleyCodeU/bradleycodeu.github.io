@@ -8,7 +8,7 @@ tags:
 
 NOTE: Remember that question 3b-v is a trap. Do NOT answer question 3b-v by saying "my code could not be written without this list"
 
-![Meme that says "It's a trap"](/apcsp\practice3\itsatrap.jpg)
+![Meme that says "It's a trap"](https://bradleycodeu.github.io/apcsp\practice3\itsatrap.jpg)
 
 <hr>
 

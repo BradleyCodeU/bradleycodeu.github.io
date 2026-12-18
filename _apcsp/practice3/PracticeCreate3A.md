@@ -8,7 +8,7 @@ tags:
 
 NOTE: Don't forget that questions 3a-ii and 3a-iii are asking about what happened IN THE VIDEO.
 
-![Youtube thumbnail that says "idk what happened in this video lol"](/apcsp\practice3\whathappened.jpg)
+![Youtube thumbnail that says "idk what happened in this video lol"](https://bradleycodeu.github.io/apcsp\practice3\whathappened.jpg)
 
 <hr>
 

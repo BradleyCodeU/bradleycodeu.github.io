@@ -23,7 +23,7 @@ Your video MUST demonstrate your program running, including:
 
 Use the iPad floating keyboard:
 
-![Using the iPad floating keyboard](/apcsp\practice1\ipadFloatingKeyboard.gif)
+![Using the iPad floating keyboard](https://bradleycodeu.github.io/apcsp\practice1\ipadFloatingKeyboard.gif)
 
 
 Your video may NOT contain:

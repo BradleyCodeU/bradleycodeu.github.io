@@ -1,25 +1,10 @@
 ---
 layout: project
 category: py
-title: Concat Practice
+title: Python Concat Practice
 tags:
   - apcsp
 ---
-<style>
-  .hide {
-      display:none !important;
-  }
-  .show {
-      display:block !important;
-  }
-  pre{
-      font-size: 1.5rem;
-  }
-  ul{
-      padding:0px;
-  }
-</style>
-
         
 <button onclick="generate()">Generate Concat Practice</button>
 <p>What will print when this code runs?</p>
