@@ -46,8 +46,35 @@ index.html
 
 ```
 
-[style.css](../style.css)
+style.css
+```
+html, body {
+  margin: 0;
+  height: 100%;
+  width:100%;
+  overflow: hidden
+}
 
-[sketch.js](../sketch.js)
+```
+
+sketch.js
+```
+// create global variables up here
+let foobar = 500;
+
+function setup(){ // only when game loads
+  createCanvas(windowWidth,windowHeight);
+
+}
+
+function draw(){ // this is a built-in forever loop
+  background("lightblue");
+
+  rect(200,200,100,50)
+  
+  ellipse(mouseX,mouseY,50,50);
+  
+}
+```
 
 

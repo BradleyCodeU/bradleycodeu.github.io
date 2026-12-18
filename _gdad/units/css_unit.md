@@ -15,10 +15,10 @@ type: unit
 1. [Hexcode Pixels](/gdad/css/CssHexcodePixels/instructions/)
 1. [Multipage Site V2](/gdad/css/MultipageSiteV2/instructions/)
 1. [Colorful Tables](/gdad/css/CssColorfulTables/instructions/)
-1. [MC Shark Attack](/gdad/css/MkcSharkAttack/instructions/)
+1. [MC Shark Attack](/gdad/css/CssMkcSharkAttack/instructions/)
 1. [Chippos](/gdad/css/CssChippos/instructions/)
-1. [Twine Game v1](/gdad/html/twinegamev1/)
-1. [MC Maze Game](/gdad/css/MkcMazeGame/instructions/)
+1. [Twine Game v1](/gdad/css/TwineGameV1/instructions/)
+1. [MC Maze Game](/gdad/css/CssMkcMazeGame/instructions/)
 
 Additional:
 
@@ -26,9 +26,9 @@ Additional:
 1. Puzzle 2 Zelda
 1. Puzzle 3 Frogger
 1. Puzzle 4 Pacman
-1. [KhanAcademy Drawing with Code](/gdad/css/khanacademydrawingwithcode/)
-1. [Food Drive](/gdad/css/fooddrive/)
-1. [Twine Game v2](/gdad/css/twinegamev2/)
+1. [KhanAcademy Drawing with Code](/gdad/css/CSSKADrawing1/instructions/)
+1. [Food Drive](/gdad/css/CssFoodDrive/instructions/)
+1. [Twine Game v2](/gdad/css/TwineGameV2/instructions/)
 
 #### Vocab:
 

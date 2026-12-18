@@ -1,7 +1,7 @@
 ---
 layout: project
 category: js
-title: Js Makecode Galaga Like
+title: Js Makecode Galaga-Like
 tags:
   - gdad
 ---
@@ -17,7 +17,7 @@ On [https://arcade.makecode.com/](https://arcade.makecode.com/) create a Galaga-
 
 You must have a way to win AND a way to lose.
 
-![Demo Galaga Like Projects](/gdad\js\towerDefenseDemo.gif)
+![Demo Galaga-Like Projects](/gdad/js/TowerDefense/towerDefenseDemo.gif)
 
 
 When finished, show Mr. Riley how to win the game and how to lose.

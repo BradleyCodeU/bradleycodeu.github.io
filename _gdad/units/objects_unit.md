@@ -26,7 +26,7 @@ Additional:
 
 #### Resources:
 
-- [Abstraction illustration](https://bradleycodeu.github.io/gdad/objects/abstraction2.png)
+- [Abstraction illustration](https://bradleycodeu.github.io/images/abstraction2.png)
 - [Nested Conditionals practice generator](https://replit.com/@JustinRiley1/JS-Nested-Conditionals-Practice-Generator?v=1)
 - [GDAD OOP vocab](https://docs.google.com/document/d/1KRKlcFDkt1IZplejPZ7GWC-5nNVnWqSw3GyT-Z3PWrE/edit?usp=sharing)
 - [GDAD OOP Vocab Review](/gdad/objects/review/)

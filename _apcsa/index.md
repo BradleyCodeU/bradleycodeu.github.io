@@ -1,24 +1,25 @@
 ---
 layout: default
-title: APCSA Curriculum Overview
+title: AP Computer Science A Curriculum Overview
 permalink: /apcsa/
 tags:
   - apcsa
 ---
 
 {% for unit in site.data.apcsa_units[page.collection] %}
-  {% if unit.title == 'menu1' %}{{ unit.content | markdownify }}{% endif %}
-  {% if unit.title == 'menu2' %}{{ unit.content | markdownify }}{% endif %}
-  {% if unit.title == 'menu3' %}{{ unit.content | markdownify }}{% endif %}
-  {% if unit.title == 'menu4' %}{{ unit.content | markdownify }}{% endif %}
+{% if unit.title contains 'menu' %}{{ unit.content | markdownify }}{% endif %}
 {% endfor %}
 
-<!-- {{ site.data.apcsa_units.apcsa[1].content | markdownify }} -->
-<!-- {{ site.data.apcsa_units.apcsa[7].content | markdownify }} -->
-<!-- {{ site.data.apcsa_units.apcsa[14].content | markdownify }} -->
-<!-- {{ site.data.apcsa_units.apcsa[20].content | markdownify }} -->
-
 {% for unit in site.data.apcsa_units[page.collection] %}
-  {{ unit.heading | markdownify }}
-  {{ unit.content | markdownify }}
+{% if unit.heading %}
+{{ unit.heading | markdownify }}
+{% endif %}
+{% if unit.file %}
+{% assign unit_doc = site.apcsa | where: "relative_path", unit.file | first %}
+{{ unit_doc.content | markdownify }}
+{% else %}
+{% unless unit.title contains 'menu' %}
+{{ unit.content | markdownify }}
+{% endunless %}
+{% endif %}
 {% endfor %}

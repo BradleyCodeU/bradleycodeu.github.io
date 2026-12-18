@@ -1,847 +1,120 @@
 apcsa:
-
-- title: 1stquarter
-  heading: "# 1st Quarter"
-  content: "*Whenever possible, select 'Sign up with Google' & use your hilliardschools.org account.* &nbsp; &nbsp; <a href='https://github.com/BradleyCodeU/bradleycodeu.github.io/blob/master/_data/apcsa_units.yml'>.</a>
-
-
-### Sign up for:
-
-- [Runestone Academy](https://runestone.academy/runestone/default/user/register) AND use the *class code* posted on Canvas
-
-- [myap.collegeboard.org](http://myap.collegeboard.org) Sign up with the email you check most frequently (probably your non-school email)
-
-- [bookshelf.vitalsource.com](https://bookshelf.vitalsource.com)
-
-- 'Sign up with Google' [repl.it](https://repl.it) AND use the *class code* posted on Canvas
-
-- 'Sign up with Google' [sololearn.com](https://www.sololearn.com/)
-
-
-
-
-#### Texts:
-
-- [Big Java: Early Objects, Interactive Edition 6/e by Cay S. Horstmann](https://www.google.com/search?q=Big+Java%3A+Early+Objects%2C+Interactive+Edition+6%2Fe+by+Cay+S.+Horstmann)
-
-
-Adding Big Java Textbook to student iPads:
-
-1. Download VitalSource Bookshelf
-
-1. Click “forgot password” and enter school email and click “create account”
-
-1. Complete registration info
-
-1. Click “Redeem Code” and enter textbook code given to you by your teacher
-
-1. Exit browser and download book through the app
-
-1. You can use either the iPad app OR go to [bookshelf.vitalsource.com](https://bookshelf.vitalsource.com/)
-
-
-AP Details:
-
-- Create a College Board account by Sept 1, 2022 and join our AP class section via collegeboard.org/joinapclass
-
-- Commit to take the AP test by Nov 1, 2022. Late fee is $40.
-
-- The AP CSA exam will be held on Wednesday, May 3, 2023
-
-
-References and Other Info:
-
-- [Java Quick Reference, Appendix B](https://apstudents.collegeboard.org/sites/default/files/2019-05/ap-computer-science-a-2014-java-quick-reference.pdf)
-
-- [Java printf() Method Quick Reference](https://www.cs.colostate.edu/~cs160/.Summer16/resources/Java_printf_method_quick_reference.pdf)
-
-- [Java Money Formatting](https://github.com/ohiofi/Java-Money-Formatting/blob/master/MoneyFormatting.java)
-
-- [How to Help Someone Use a Computer](https://pages.gseis.ucla.edu/faculty/agre/how-to-help.html)
-
-
--------
-
-
-“Programs must be written for people to read, and only incidentally for machines to execute.”
-
-
-*—Abelson and Sussman*
-
-
-“I hear and I forget; I see and I remember; I do and I understand.”
-
-
-*-Confucius*
-
-
-“Computers are good at following instructions, but not at reading your mind.”
-
-
-*—Donald Knuth*
-
-
--------
-
-
-"
-- title: menu1
-  content: "[1st Quarter](#1st-quarter)
-
-
-1. **[Primitive Types](#101_primitive_types)**
-
-1. **[Modulo Operator](#103_modulo_operator)**
-
-1. **[Math Class](#110_math_library)**
-
-1. **[Using Objects](#112_using_objects)**
-
-1. **[Strings](#115_strings)**
-
-"
-
-- title: 101_primitive_types
-  heading: "# 101_primitive_types"
-  content: "
-
-  *1 wk*
-
-
-
-  1. Class Codes - SoloLrn, Runestone
-
-  1. [SoloLrn Java Basic Concepts](/apcsa/101_primitive_types/SoloLrnJava/instructions/)
-
-  1. [Kings Island](/apcsa/101_primitive_types/KingsIsland/instructions/)
-
-  1. [Paint Calc Int Only](/apcsa/101_primitive_types/PaintCalculatorIntOnly/instructions/)
-
-  1. [Passer Rating](/apcsa/101_primitive_types/PasserRating/instructions/)
-
-  1. [Integer Overflow](/apcsa/101_primitive_types/IntegerOverflow/instructions/)
-
-  1. U1 FRQ Primitive Types
-
-
-
-Additional:
-
-  1. [ASCII Art](/apcsa/101_primitive_types/U01aASCIIArt/instructions/)
-
-  1. [Computer Parts](/apcsa/101_primitive_types/ch1review1/)
-
-
-Vocab: platform, assembly, binary, bit, byte, declare, assignment, initialize, JVM, IDE, RAM, CPU, primary storage, secondary storage, peripheral, source code, compiler, bytecode, .java file, .class file, class, method, main, println, Scanner, int, double, boolean, char, String, overflow, comment, magic number, final, literal, syntax error, compiler error, logic error, runtime error, method call, argument, portable, high-level language, low-level language, casting, implicit conversion, explicit conversion, lossy conversion
-
-
-
-
-
-- [The History of the Java Programming Language](https://drive.google.com/file/d/1KbxMKqNgw6T_7EaS8t1hfjnwyJsFhaSd/view?usp=sharing)
-
-- [What is Java - Java Programming Tutorial](https://drive.google.com/file/d/1fHDyzlE35710X9sQUoS-Ule6VbqfijLh/view?usp=sharing)
-
-- [The Fetch-Execute Cycle Whats Your Computer Actually Doing](https://drive.google.com/file/d/1f94tL6PrfS1gtTMUn_8ZJawEZS6HYQLT/view?usp=sharing)
-
-- [Unit 1 Test Review](/apcsa/101_primitive_types/unit1testreview/)
-
-"
-
-- title: 103_modulo_operator
-  heading: "# 103_modulo_operator"
-  content: "
-
-*3 wks*
-
-  1. Integer Overflow Review Multiple Attempts
-
-  1. Integer Division Review Multiple Attempts
-
-  1. Modulo Operator Review Multiple Attempts
-
-  1. [Coin Converter](/apcsa/103_modulo_operator/CoinConverter/instructions/)
-
-  1. [Mod Clock](/apcsa/103_modulo_operator/ModClock/instructions/)
-
-  1. U1Review Multiple Attempts
-
-  1. U1 Test Primitive Types
-
-
-
-  - [Floating Point Numbers - Computerphile](https://drive.google.com/file/d/15GKsGtSMyjbnm9rMIx3br9ypYq3p33LO/view)
-
-  - [Characters, Symbols and the Unicode Miracle - Computerphile](https://drive.google.com/file/d/1VwA4wt4wxBLPrGuVPTmCVUdTl1JMiIax/view)
-
-"
-
-- title: 110_math_library
-  heading: "# 110_math_library"
-  content: "
-  
-  1. [Club Meeting](/apcsa/110_math_library/ClubMeeting/instructions/)
-
-  1. [Drone Delivery](/apcsa/110_math_library/DroneDelivery/instructions/)
-  
-  "
-
-- title: 112_using_objects
-  heading: "# 112_using_objects"
-  content: "
-
-*3 wks*
-  
-
-1. [Rectangles and Points](/apcsa/112_using_objects/U02aRectanglesPoints/instructions/)
-
-1. [Swing Projects](/apcsa/112_using_objects/U02aSwingProjects/instructions/)
-
-1. [Pitchers and Batters](/apcsa/112_using_objects/U02aPitchersBatters/instructions/)
-
-1. [Dollar Object](/apcsa/112_using_objects/U02aDollarObject/instructions/)
-
-1. [Cedar Point Calc](/apcsa/112_using_objects/U02aCedarPointCalc/instructions/)
-
-
-
-
-
-
-Additional:
-
-
-
-1. [String Exercises](/apcsa/112_using_objects/ch2stringexercises/)
-
-1. [LocalDate](/apcsa/112_using_objects/ch2localdate/)
-
-1. Review Quiz
-
-1. [Method Madness](/apcsa/112_using_objects/ch2methodmadness/)
-
-1. FRQ Using Objects
-
-1. Ch1 and 2 Test
-
-1. [Summary](/apcsa/112_using_objects/ch2summary/)
-
-
-
-Vocab: object, accessor, mutator, method, constructor, new, API, naming convention, camelCase, PascalCase, comment, argument, parameter, no argument constructor, return type, void, overloaded, String, immutable object, invoke, public interface, PrintStream, peripheral, Math.min(), Math.max(), syntax error, runtime error, logic error, concatenation, API, public interface, private implementation, immutable
-
-
-
-
-- [Java Rectangle class API](https://docs.oracle.com/javase/7/docs/api/index.html?java/awt/Rectangle.html)
-
-
-"
-
-
-- title: 115_strings
-  heading: "# 115_strings"
-  content: "
-
-1. [MC Pet Wolf](/apcsa/115_strings/U02bMinecraftPetWolf/instructions/)
-
-1. [String Builder](/apcsa/115_strings/U02bStringBuilderComparison/instructions/)
-
-1. [First Vowel Substring](/apcsa/115_strings/U02bSubstring/instructions/)
-
-1. [Phone Number App](/apcsa/115_strings/PhoneNumberApp/instructions/)
-
-1. [Math Method Madness](/apcsa/115_strings/U02bMathMethodMadness/instructions/)
-
-1. FRQ String and Random
-
-1. U2 Review (Multiple Attempts)
-
-1. U2 Test Using Objects and Strings
-
-
-
-Additional:
-
-1. [Name Games](/apcsa/115_strings/ch45namegames/)
-
-1. [Replace](/apcsa/115_strings/U02bReplace/instructions/)
-
-1. [Substring](/apcsa/115_strings/Substring/)
-
-1. [Phone Number](/apcsa/115_strings/ch45phonenumber/)
-
-1. [String Review Worksheet](/apcsa/115_strings/ch45stringreviewworksheet/)
-
-
-
-
-  - [String Methods tutorial](https://drive.google.com/open?id=1XZih87y10vIHvB68vk0CR5rVkYSgbCyi)
-
-"
-
-
-
-- title: 2ndquarter
-  heading: "# 2nd Quarter"
-  content: "
-“Commenting your code is like cleaning your bathroom — you never want to do it, but it really does create a more pleasant experience for you and your guests.”
-
-
-*—Ryan Campbell*
-
-
-“Making the simple complicated is commonplace; making the complicated simple, awesomely simple, that's creativity.”
-
-
-*—Charles Mingus*
-
-
--------
-
-
-"
-- title: menu2
-  content: "
-[2nd Quarter](#2nd-quarter)
-
-1. **[Boolean Expressions](#201_boolean_expressions)**
-
-1. **[Short Circuit](#205_short_circuit)**
-
-1. **[Iteration](#207_iteration)**
-
-1. **[Nested Loops](#211_nested_loops)**
-
-"
-
-- title: 201_boolean_expressions
-  heading: "# 201_boolean_expressions"
-  content: "
-
-
-
-  1. [Paint Calc 2](/apcsa/201_boolean_expressions/U03aPaintCalc2/instructions/)
-
-  1. [Error Traps](/apcsa/201_boolean_expressions/U03aErrorTraps/instructions/)
-
-  1. [CB Warmup 1](/apcsa/201_boolean_expressions/U03aCBWarmup1/instructions/)
-
-  1. Boolean Expression Unit Review
-
-  
-
-
-
-  
-
-
-Additional:
-
-   1. [Ch5 Paint Calc 2](/apcsa/ch5decisions/ch5paintcalc2/)
-
-1. [Ch5 Single Digit Roman Numerals](/apcsa/ch5decisions/ch5singledigitromannumerals/)
-
-
-1. [Ch5 Error Traps](/apcsa/ch5decisions/ch5errortraps/)
-
-1. [Ch5 Find Distance](/apcsa/ch5decisions/ch5finddistance/)
-
-1. [Ch5 Four Digit Roman Numerals](/apcsa/ch5decisions/ch5fourdigitromannumerals/)
-
-1. [Ch5 French Country Flowchart](/apcsa/ch5decisions/ch5frenchflowchart/)
-
-1. [Ch5 French Country Prefixes](/apcsa/ch5decisions/ch5frenchprefixes/)
-
-
-
-
-
-
-
-  
-  - VOCAB: integer division, modulo, wrapper classes
-
-  - [And Or Not examples](/apcsa/ch57shortcircuitevaluation/ch57andornotexamples/)
-
-"
-
-
-- title: 205_short_circuit
-  heading: "# 205_short_circuit"
-  content: "
-  
-  1. BooleanExpWorksheet
-
-  1. ShortCircuitWorksheet
-
-  1. DeMorgansLawsWorksheet
-
-  1. Boolean Expressions FRQ
-
-  1. Boolean Expressions Unit Test
-  
-  
-  "
-
-
-
-- title: 207_iteration
-  heading: "# 207_iteration"
-  content: "
-
-
-
-1. [While Loops](/apcsa/207_iteration/U04aWhileLoops/instructions/)
-
-1. [CBString2](/apcsa/207_iteration/U04aCBString2/instructions/)
-
-1. [For Loops](/apcsa/207_iteration/U04aForLoops/instructions/)
-
-
-
-
-
-
-
-Additional:
-
-1. [Ch6 SoloLrn Conditionals And Loops](/apcsa/207_iteration/Ch6SoloLrnConditionalsAndLoops/)
-
-1. [Loop Practice](/apcsa/207_iteration/LoopPractice/)
-
-1. [Ch6 Loop Info](/apcsa/207_iteration/ch6loopinfo/)
-
-1. [Ch6 Multiplication Table](/apcsa/207_iteration/ch6multitable/)
-
-1. [Ch6 Palindrome Checker](/apcsa/207_iteration/ch6palindrome/)
-
-1. [Ch6 Prime Generator](/apcsa/207_iteration/ch6primegenerator/)
-"
-
-
-- title: 211_nested_loops
-  heading: "# 211_nested_loops"
-  content: "
-  
-  1. [2D Squares](/apcsa/211_nested_loops/U04b2DSquares/instructions/)
-
-  1. Iteration Unit Review
-
-  1. [Minecraft Road Builder](/apcsa/211_nested_loops/U04bMinecraftRoadBuilder/instructions/)
-  
-  1. Loops FRQ
-
-  1. Loops FRQ2
-
-  1. Unit 4 Iteration Test
-  
-  "
-
-
-
-- title: 301_writing_classes
-  heading: "# 301_writing_classes"
-  content: "
-
-*3 wks*
-
-1. [Shoes](/apcsa/301_writing_classes/U05aShoes/instructions/)
-
-1. [Balloon](/apcsa/301_writing_classes/U05aBalloon/instructions/)
-
-1. [Student](/apcsa/301_writing_classes/U05aStudent/instructions/)
-
-1. [Car](/apcsa/301_writing_classes/U05aCar/instructions/)
-
-1. [Random Pitcher](/apcsa/301_writing_classes/U05aRandomPitcher/instructions/)
-
-1. [Adventure Game](/apcsa/301_writing_classes/U05aAdventureGame/instructions)
-
-1. [PracticeFRQStepTracker](/apcsa/301_writing_classes/U05aPracticeFRQStepTracker/instructions)
-
-
-
-
-
-
-
-Additional projects:
-
-1. [Cash Register](/apcsa/301_writing_classes/ch3cashregister/)
-
-1. [Potato Head](/apcsa/301_writing_classes/ch3potatohead/)
-
-1. [Food Review](/apcsa/301_writing_classes/FoodReview/)
-
-1. [Car](/apcsa/301_writing_classes/ch3car/)
-
-
-
-- [https://hacktoberfest.digitalocean.com/](https://hacktoberfest.digitalocean.com/)
-
-- [Explicit parameter in Java](https://www.drjamesfroggatt.com/java/methods-java-android-development/implicit-explicit-parameters/implicit-and-explicit-parameters/)
-
-- [Abstraction illustration](https://bradleycodeu.github.io/gdad/objects/abstraction2.png)
-
-
-Vocab: instance variable, [local variable](https://www.dummies.com/programming/java/local-variables-in-java/), constructor, mutator method, accessor method, [method header](http://www.cs.cornell.edu/courses/cs1130/2012sp/1130selfpaced/module2/module2part1/methodHeaders.html), return type, void, [access specifier](https://www.geeksforgeeks.org/access-specifiers-for-classes-or-interfaces-in-java/), formal parameter, actual parameter, [implicit parameter](https://www.thoughtco.com/implicit-parameter-2034139), explicit parameter, static method, invoke, public interface, overloading, preconditions
-"
-
-
-- title: 307_static_variables
-  heading: "# 307_static_variables"
-  content: "
-
-1. [Robot](/apcsa/307_static_variables/U05bRobot/instructions/)
-
-1. [Geometry](/apcsa/307_static_variables/U05bGeometry/instructions/)
-
-1. Writing Classes Unit Review
-
-1. Unit 5 Writing Classes Test
-
-1. FRQ Test (Classes)
-
-"
-
-
-
-
-
-
-
-
-
-
-
-- title: 3rdquarter
-  heading: "# 3rd Quarter"
-  content: "
-“A class, in Java, is where we teach objects how to behave.”
-
-
-*-Richard E. Pattis*
-
-
-“Should array indices start at 0 or 1? My compromise of 0.5 was rejected without, I thought, proper consideration.”
-
-
-*—Stan Kelly-Bootle*
-
-
--------
-
-
-"
-
-- title: menu3
-  content: "
-[3rd Quarter](#3rd-quarter)
-
-
-
-1. **[Writing Classes](#301_writing_classes)**
-
-1. **[Static Variables](#307_static_variables)**
-
-1. **[Arrays](#401_arrays)**
-
-1. **[For Each Loops](#404_for_each_loops)**
-
-1. **[ArrayLists](#408_arraylists)**
-
-"
-
-
-
-- title: 401_arrays
-  heading: "# 401_arrays"
-  content: "
-
-1. [Array Manipulation](/apcsa/401_arrays/U06aArrayManipulation/instructions/)
-
-1. [Minecraft Rand Names](/apcsa/401_arrays/U06aMinecraftRandNames/instructions/)
-
-
-
-
-Additional:
-
-1. [Ch7 SoloLrn Arrays](/apcsa/401_arrays/Ch7SoloLrnArrays/)
-
-1. [Ch7 CBArray1](/apcsa/401_arrays/CBArray1/)
-
-  1. [Ch7 Poker Dice](/apcsa/401_arrays/ch7pokerdice/)
-
-  1. [Ch7 Seating Arrangements](/apcsa/401_arrays/ch7seatingchart/)
-
-  1. [Ch7 ArrayList Action](/apcsa/401_arrays/ch7arraylistaction/)
-
-  1. [Ch7 Pet Shop Register](/apcsa/401_arrays/ch7petshopregister/)
-
-
-"
-
-- title: 404_for_each_loops
-  heading: "# 404_for_each_loops"
-  content: "
-
-
-1. [Farmers Market](/apcsa/404_for_each_loops/ch7arraymanipulation/)
-
-
-
-
-
-Additional:
-
-1. [Ch7.2 Wordlists](/apcsa/404_for_each_loops/Ch72ArrayListReviewWordlists/)
-
-1. [Ch7.2 ForEach Practice](/apcsa/404_for_each_loops/Ch72ForEachLoopArrayPractice/)
-
-1. [Ch7.2 Hand Tracing Review](/apcsa/404_for_each_loops/Ch72ForLoopHandTracingReview/)
-
-1. [Ch7.2 Loops And Arrays Review](/apcsa/404_for_each_loops/Ch72LoopsAndArraysReview/)
-
-"
-
-
-- title: 408_arraylists
-  heading: "# 408_arraylists"
-  content: "
-  
-1. [Pizza Toppings](/apcsa/408_arraylists/U07aPizzaToppings/)
-
-1. [Ch7 Wordle Game](/apcsa/408_arraylists/U07aWordGame/)
-
-  "
-
-
-
-- title: 411_2d_arrays
-  heading: "# Ch7.62DArrays"
-  content: "
-
-
-  1. [Ch7.6 2D Checkerboard](/apcsa/ch762darrays/Ch76Checkerboard/)
-
-  1. Ch7 Review Quiz Array, ArrayList, For Each Loop
-
-  1. Ch7 Array Loops FRQ
-
-
-  1. Ch7 Test
-
-
-
-
-Additional:
-
-  1. [Ch7.6 Theater Ticket Prices](/apcsa/ch762darrays/Ch76TheaterTicketPrices/)
-
-  1. [Ch7.6 Magic Squares](/apcsa/ch762darrays/Ch76MagicSquares/)
-
-  1. [Ch7.6 Reading External File](/apcsa/ch762darrays/Ch76ReadingExternalFile/)
-
-  1. [Ch7.6 Writing External File](/apcsa/ch762darrays/Ch76WritingExternalFile/)
-
-  1. [Ch7.6 Student Two Dim Array](/apcsa/ch762darrays/Ch76StudentTwoDimArray/)
-
-  1. [Ch7.6 Guess With File Input](/apcsa/ch762darrays/Ch76GuessWithFileInput/)
-
-  1. [Ch7.6 Guess With Web Scraping](/apcsa/ch762darrays/Ch76GuessWithWebScraping/)
-
-
-
-
-
-    - [Reading With Scanner](/apcsa/ch762darrays/Ch76ReadingExternalFile/)
-
-    - [Writing With FileWriter](/apcsa/ch762darrays/writingWithFileWriter/)
-
-
-
-"
-- title: ch8designingclasses
-  heading: "# Ch8DesigningClasses"
-  content: "
-
-
-1. [Ch8 Geometry](/apcsa/ch8designingclasses/Ch8GeometryClass/)
-
-1. [Ch8 Robot](/apcsa/ch8designingclasses/Ch8RobotClass/)
-
-1. Picture Lab activities 1 to 5
-
-1. [Ch8 Coin Flipper](/apcsa/ch8designingclasses/Ch8CoinFlipper/)
-
-1. [Ch8 SoloLrn Classes And Objects](/apcsa/ch8designingclasses/Ch8SoloLrnClassesAndObjects/)
-
-1. Ch8 Practice FRQ StepTracker
-
-1. Ch8 Review Quiz
-
-1. Ch8 Test
-
-
-
-Additional:
-
-
-
-  1. [Ch8 Store Class](/apcsa/ch8designingclasses/Ch8StoreClass/)
-
-
-
-  1. [Ch8 Worksheet](/apcsa/ch8designingclasses/Ch8Worksheet/)
-
-"
-- title: ch9inheritance
-  heading: "# Ch9Inheritance"
-  content: "
-
-
-
-
-1. [Ch9 Dog](/apcsa/ch9inheritance/Ch9DogClass/)
-
-1. [Ch9 Pet Store UML](/apcsa/ch9inheritance/Ch9UMLDiagram/)
-
-1. [Ch9 Virtual Pet UML](/apcsa/ch9inheritance/Ch9VirtualPetUML/)
-
-1. [Ch9 Virtual Pet Game](/apcsa/ch9inheritance/Ch9VirtualPetGame/)
-
-1. Ch9 Review Quiz
-
-1. Ch9 Inheritance Test
-
-
-
-
-Additional:
-
-
-
-  1. [Ch9 Pet Startup Project](/apcsa/ch9inheritance/Ch9PetStartupProject/)
-
-  1. [Ch9 Question Class](/apcsa/ch9inheritance/Ch9QuestionClass/)
-
-  1. [Ch9 Clock Class](/apcsa/ch9inheritance/Ch9ClockClass/)
-
-"
-
-
-- title: 4thquarter
-  heading: "# 4th Quarter"
-  content: "
-“Computer science inverts the normal. In normal science, you're given a world, and your job is to find out the rules. In computer science, you give the computer the rules, and it creates the world.”
-
-
-*-Alan Kay*
-
-
- “Learning is never done without errors and defeat.”
-
-
- *-Vladimir Lenin*
-
-
- -------
-
-
-"
-
-- title: menu4
-  content: "
-[4th Quarter](#4th-quarter)
-
-
-
-1. **[Sorting and Searching](#414_searching_and_sorting)**
-
-1. **[Test Prep and Labs](#aptestprep)**
-
-1. **[End of Year](#end_of_year)**
-
-
-
-
-"
-
-
-
-- title: ch14sortingandsearching
-  heading: "# Ch14SortingAndSearching"
-  content: "
-1. [Ch14 Linear Search](/apcsa/ch14sortingandsearching/Ch14LinearSearch/)
-
-1. [Ch14 Binary Search](/apcsa/ch14sortingandsearching/Ch14BinarySearch/)
-
-1. [Ch14 SelectionSort](/apcsa/ch14sortingandsearching/Ch14SelectionSort/)
-
-1. [Ch14 InsertionSort](/apcsa/ch14sortingandsearching/Ch14InsertionSort/)
-
-1. [Ch14 MergeSort](/apcsa/ch14sortingandsearching/Ch14MergeSort/)
-
-
-
-Additional:
-
-1. [Ch14 Sorting Worksheet](/apcsa/ch14sortingandsearching/Ch14SortingWorksheet/)
-
-1. [Ch14 MergeSort Dogs](/apcsa/ch14sortingandsearching/Ch14MergeSortArrayList/)
-
-
-
-
-- [Big O notation emoji chart](https://docs.google.com/document/d/1zYLDdrIBKAodwEPLlmFzjgHIoUTmJRzcE1uSd4HpFl4/edit?usp=sharing)
-"
-
-- title: ch13recursion
-  heading: "# Ch13Recursion"
-  content: "
-
-1. [Ch13 CodingBat 1 sumDigits And count7](/apcsa/ch13recursion/Ch13CodingBat1/)
-
-1. [Ch13 CodingBat 2 countX And countHi](/apcsa/ch13recursion/Ch13CodingBat2/)
-
-1. [Ch13 Dec To Bin](/apcsa/ch13recursion/Ch13DecToBin/)
-
-"
-
-- title: textprepandlabs
-  heading: "# TestPrepAndLabs"
-  content: "
-
-See Canvas for details
-
-- WordScramble FRQ 2014 Q1
-
-- CombinedTable FRQ 2021 Q2
-
-- ClubMembers FRQ 2021 Q3
-
-- MenuItemTrio FRQ 2014 Q4
-
-- WordMatch FRQ 2021 Q1
-
-- ScoreStats FRQ 2014 Q4
-
-- TwoDArrayResizer FRQ 2021 Q4
-
-- SelfDivisor FRQ 2007 Q1
-
-"
-
-- title: ch10interfaces
-  heading: "# Ch10Interfaces"
-  content: "
-
-1. [Ch10 Flyable](/apcsa/ch10interfaces/Ch10Flyable/)
-
-1. [Ch10 Measurable](/apcsa/ch10interfaces/Ch10Measurable/)
-
-1. [Ch10 Comparable](/apcsa/ch10interfaces/Ch10Comparable/)
-
-"
+  - title: 3rdquarter
+    heading: "# 3rd Quarter"
+    file: _apcsa/units/3rdquarter_apcsa.md
+
+  - title: menu3
+    content: |
+      [3rd Quarter](#3rd-quarter)
+
+      1. **[Primitive Types](#101_primitive_types)**
+      1. **[Modulo Operator](#103_modulo_operator)**
+      1. **[Math Class](#110_math_library)**
+      1. **[Using Objects](#112_using_objects)**
+      1. **[Strings](#115_strings)**
+      1. **[Boolean Expressions](#201_boolean_expressions)**
+      1. **[Short Circuit](#205_short_circuit)**
+      1. **[Iteration](#207_iteration)**
+      1. **[Nested Loops](#211_nested_loops)**
+
+  - title: 101_primitive_types
+    heading: "# 101_primitive_types"
+    file: _apcsa/units/101_primitive_types_unit.md
+
+  - title: 103_modulo_operator
+    heading: "# 103_modulo_operator"
+    file: _apcsa/units/103_modulo_operator_unit.md
+
+  - title: 110_math_library
+    heading: "# 110_math_library"
+    file: _apcsa/units/110_math_library_unit.md
+
+  - title: 112_using_objects
+    heading: "# 112_using_objects"
+    file: _apcsa/units/112_using_objects_unit.md
+
+  - title: 115_strings
+    heading: "# 115_strings"
+    file: _apcsa/units/115_strings_unit.md
+
+  - title: 201_boolean_expressions
+    heading: "# 201_boolean_expressions"
+    file: _apcsa/units/201_boolean_expressions_unit.md
+
+  - title: 205_short_circuit
+    heading: "# 205_short_circuit"
+    file: _apcsa/units/205_short_circuit_unit.md
+
+  - title: 207_iteration
+    heading: "# 207_iteration"
+    file: _apcsa/units/207_iteration_unit.md
+
+  - title: 211_nested_loops
+    heading: "# 211_nested_loops"
+    file: _apcsa/units/211_nested_loops_unit.md
+
+  - title: 4thquarter
+    heading: "# 4th Quarter"
+    file: _apcsa/units/4thquarter_apcsa.md
+
+  - title: menu4
+    content: |
+      [4th Quarter](#4th-quarter)
+
+      1. **[Writing Classes](#301_writing_classes)**
+      1. **[Static Variables](#307_static_variables)**
+      1. **[Arrays](#401_arrays)**
+      1. **[For Each Loops](#404_for_each_loops)**
+      1. **[ArrayLists](#408_arraylists)**
+      1. **[Sorting and Searching](#ch14sortingandsearching)**
+      1. **[Recursion](#ch13recursion)**
+      1. **[Test Prep and Labs](#textprepandlabs)**
+      1. **[Interfaces](#ch10interfaces)**
+
+  - title: 301_writing_classes
+    heading: "# 301_writing_classes"
+    file: _apcsa/units/301_writing_classes_unit.md
+
+  - title: 307_static_variables
+    heading: "# 307_static_variables"
+    file: _apcsa/units/307_static_variables_unit.md
+
+  - title: 401_arrays
+    heading: "# 401_arrays"
+    file: _apcsa/units/401_arrays_unit.md
+
+  - title: 404_for_each_loops
+    heading: "# 404_for_each_loops"
+    file: _apcsa/units/404_for_each_loops_unit.md
+
+  - title: 408_arraylists
+    heading: "# 408_arraylists"
+    file: _apcsa/units/408_arraylists_unit.md
+
+  - title: 411_2d_arrays
+    heading: "# Ch7.62DArrays"
+    file: _apcsa/units/411_2d_arrays_unit.md
+
+  - title: ch8designingclasses
+    heading: "# Ch8DesigningClasses"
+    file: _apcsa/units/ch8designingclasses_unit.md
+
+  - title: ch9inheritance
+    heading: "# Ch9Inheritance"
+    file: _apcsa/units/ch9inheritance_unit.md
+
+  - title: ch14sortingandsearching
+    heading: "# Ch14SortingAndSearching"
+    file: _apcsa/units/ch14sortingandsearching_unit.md
+
+  - title: ch13recursion
+    heading: "# Ch13Recursion"
+    file: _apcsa/units/ch13recursion_unit.md
+
+  - title: textprepandlabs
+    heading: "# TestPrepAndLabs"
+    file: _apcsa/units/textprepandlabs_unit.md
+
+  - title: ch10interfaces
+    heading: "# Ch10Interfaces"
+    file: _apcsa/units/ch10interfaces_unit.md

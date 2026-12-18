@@ -3,7 +3,7 @@ layout: project
 category: p5js
 title: Midterm
 ---
-![Example screenshot](/wd\p5js\midtermscreenshot.PNG)
+![Example screenshot](/wd/p5js/midtermscreenshot.PNG)
 
 Create a web page similar to the example above.
 

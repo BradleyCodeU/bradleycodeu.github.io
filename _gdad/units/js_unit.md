@@ -9,16 +9,15 @@ type: unit
 
 *3 weeks*
 
-1. [SoloLrn JS Overview](/gdad/js/SoloLearnJS1/)
-1. [Change Text](/gdad/js/ChangeTextWithJS/)
-1. [MC JunglePlatformer](/gdad/js/JunglePlatformer/)
-1. [Three Prompts](/gdad/js/JSThreePrompts/)
-1. [Club Page v1](/gdad/js/JSClubPagev1/)
-1. [12 Buttons Game](/gdad/js/12ButtonsGame/)
-1. GitHub12Buttons
-1. [JS Clicker Game](/gdad/js/JSClickerGame/)
-1. [SoloLrn JS Basics](/gdad/js/SoloLearnJS2/)
-1. [MC Tower Defense Game](/gdad/js/TowerDefenseGame/)
+1. [SoloLrn JS Overview](/gdad/js/SoloLrnJS1/instructions/)
+1. [Change Text](/gdad/js/JsChangeText/instructions/)
+1. [MC JunglePlatformer](/gdad/js/JsMkcJunglePlatformer/instructions/)
+1. [Three Prompts](/gdad/js/JsThreePrompts/instructions/)
+1. [Club Page v1](/gdad/js/ClubPagev1/instructions/)
+1. [12 Buttons Game](/gdad/js/JsTwelveButtons/instructions/)
+1. [JS Clicker Game](/gdad/js/JsClickerGame/instructions/)
+1. [SoloLrn JS Basics](/gdad/js/SoloLrnJS2/instructions/)
+1. [MC Tower Defense Game](/gdad/js/TowerDefense/instructions/)
 
 #### Vocab:
 

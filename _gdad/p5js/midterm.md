@@ -5,7 +5,7 @@ title: Midterm
 tags:
   - gdad
 ---
-![Example screenshot](/gdad\p5js\midtermscreenshot.PNG)
+![Example screenshot](/gdad/p5js/midtermscreenshot.PNG)
 
 Create a web page similar to the example above.
 

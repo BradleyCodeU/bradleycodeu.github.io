@@ -24,7 +24,7 @@ type: unit
 - [Buttons & Waves](/gdad/materialize/materialize-buttons-and-waves/)
 - [Text Inputs](/gdad/materialize/materialize-text-inputs/)
 - [Select Dropdown](/gdad/materialize/materialize-select-dropdown/)
-- [Radio Buttons & Checkboxes](/gdad/materialize/materialize-radio-buttons)
+- [Radio Buttons & Checkboxes](/gdad/materialize/materialize-radio-buttons-and-checkboxes)
 - [Collapsibles](/gdad/materialize/materialize-collapsibles/)
 - [Pickers](/gdad/materialize/materialize-pickers/)
 - [Range Sliders](/gdad/materialize/materialize-range-sliders/)

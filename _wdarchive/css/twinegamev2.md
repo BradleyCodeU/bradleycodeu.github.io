@@ -17,8 +17,7 @@ Must have:
 - 2 or more choices in each passage (for example... You hear a loud banging at the front door. [[Run and hide]] or [[See who is there]] )
 - A customized Stylesheet with 10 or more CSS declarations (see the starter CSS code below)
 
-Click the name of your project (in the bottom-left) then Edit Story Stylesheet:
-![Screenshot of Edit Story Stylesheet](/wd\css\editstorystylesheet.jpg)
+Click the name of your project (in the bottom-left) then Edit Story Stylesheet
 
 Starter CSS Code:
 ```
