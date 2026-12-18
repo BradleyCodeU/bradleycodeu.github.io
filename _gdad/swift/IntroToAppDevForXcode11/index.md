@@ -3,6 +3,8 @@ layout: default
 category: swift
 title: Intro to App Dev
 permalink: /IntroToAppDevForXcode11/
+tags:
+  - gdad
 ---
 
   - Chapters1to6 Chapters1To6.playground.zip

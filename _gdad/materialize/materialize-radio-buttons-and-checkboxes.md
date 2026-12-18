@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Radio Buttons and Checkboxes
+tags:
+  - gdad
 ---
 ### Radio Buttons
 

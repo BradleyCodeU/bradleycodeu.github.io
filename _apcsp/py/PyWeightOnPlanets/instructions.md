@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Weight On Planets
+category: py
 ---
 # Weight On Planets
 ---

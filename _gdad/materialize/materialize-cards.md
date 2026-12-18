@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Cards
+tags:
+  - gdad
 ---
 
 <p>Cards are <a href="https://www.w3schools.com/bootstrap4/bootstrap_cards.asp">also in Bootstrap</a>, but we didn't need to use them. They are just a type of page section with a header, body, and footer. Very similar to how a Modal has a header, body, and footer. Materialize calls the card header the "card-title" and calls the card footer the "card-action."</p>

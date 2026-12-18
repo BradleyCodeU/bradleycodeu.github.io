@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Navbar
+tags:
+  - gdad
 ---
 
 <p>Before you begin today's lesson. Look at a few Navbars (navigation bars) at the top of some websites. Go to:</p>

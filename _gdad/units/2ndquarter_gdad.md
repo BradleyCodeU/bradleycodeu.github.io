@@ -4,6 +4,8 @@ slug: 2nd-quarter
 quarter: 2
 order: 0
 type: quarter
+tags:
+  - gdad
 ---
 
 

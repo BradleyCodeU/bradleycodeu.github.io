@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Club Page 2
+tags:
+  - gdad
 ---
 
 Use Bootstrap to create a page for a school club.

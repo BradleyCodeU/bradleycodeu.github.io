@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Pickers
+tags:
+  - gdad
 ---
 <h3 class="header">Date Picker</h3>
 <div class="input-field"><img src="/wdarchive/materialize/images/materializeDatePicker.png" alt="materializeDatePicker.png" width="600" height="410" data-api-endpoint="https://hilliard.instructure.com/api/v1/courses/31582/files/12207582" data-api-returntype="File"></div>

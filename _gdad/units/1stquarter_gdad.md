@@ -4,6 +4,8 @@ slug: 1st-quarter
 quarter: 1
 order: 0
 type: quarter
+tags:
+  - gdad
 ---
 
 *Whenever possible, select 'Sign up with Google' and always use your hilliardschools.org account.* &nbsp; &nbsp; <a href="https://github.com/BradleyCodeU/bradleycodeu.github.io/blob/master/_data/gdad_units.yml">.</a>

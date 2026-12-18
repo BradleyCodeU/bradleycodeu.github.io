@@ -2,6 +2,7 @@
 tags:
   - apcsa
   - 101_primitive_types
+category: 101_primitive_types
 ---
 ## Getting Started
 

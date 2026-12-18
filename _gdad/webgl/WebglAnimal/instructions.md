@@ -2,6 +2,7 @@
 tags:
   - gdad
 title: WebGLAnimal
+category: webgl
 ---
 # WebGLAnimal
 

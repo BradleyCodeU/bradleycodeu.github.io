@@ -1,6 +1,6 @@
 ---
 layout: project
-category: html
+category: css
 title: MC Maze Game
 tags:
   - gdad

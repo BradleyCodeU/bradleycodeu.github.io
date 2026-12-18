@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Club Page
+tags:
+  - gdad
 ---
 
 This project uses the following content:

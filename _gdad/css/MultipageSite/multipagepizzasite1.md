@@ -1,6 +1,6 @@
 ---
 layout: project
-category: html
+category: css
 title: Multi-page Website 1
 tags:
   - gdad

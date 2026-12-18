@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Modal
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://www.w3schools.com/bootstrap4/bootstrap_modal.asp">https://www.w3schools.com/bootstrap4/bootstrap_modal.asp</a></p>
 <hr>

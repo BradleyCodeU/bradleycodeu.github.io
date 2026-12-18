@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: The Wandering Trader Game
+category: end_of_year
 ---
 # The Wandering Trader Game 
 

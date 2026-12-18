@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Fruitful Functions
+category: py
 ---
 [Read this tutorial first](https://bradleycodeu.github.io/apcsp/py/pythonfunctions)
 

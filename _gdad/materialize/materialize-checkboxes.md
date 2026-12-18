@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Checkboxes
+tags:
+  - gdad
 ---
 <p>Sources:</p>
 <ul>

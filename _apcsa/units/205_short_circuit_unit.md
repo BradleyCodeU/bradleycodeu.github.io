@@ -4,6 +4,8 @@ slug: 205_short_circuit
 quarter: 3
 order: 7
 type: unit
+tags:
+  - apcsa
 ---
 
 1. BooleanExpWorksheet

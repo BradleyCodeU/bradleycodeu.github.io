@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Forms and Inputs
+tags:
+  - gdad
 ---
 <p>Forms and inputs are pretty simple. There are only 4 classes.</p>
 <ol>

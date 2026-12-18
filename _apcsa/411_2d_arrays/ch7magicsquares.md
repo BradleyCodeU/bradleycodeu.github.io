@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch762darrays
+category: 411_2d_arrays
 title: Magic Squares
 permalink: /apcsa/ch762darrays/Ch76MagicSquares/
 tags:

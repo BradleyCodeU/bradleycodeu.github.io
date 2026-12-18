@@ -5,6 +5,8 @@ quarter: 2
 order: 4
 duration: 2 wks
 type: unit
+tags:
+  - gdad
 ---
 
 *2 weeks*

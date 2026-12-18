@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Collapsibles
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://materializecss.com/collapsible.html">https://materializecss.com/collapsible.html</a></p>
 <p><span>Collapsibles are accordion elements that expand when clicked on. They allow you to hide content that is not immediately relevant to the user.</span></p>

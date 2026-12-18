@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch57shortcircuitevaluation
+category: 205_short_circuit
 title: De Morgan's Law
 tags:
   - apcsa

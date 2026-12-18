@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch3implementingclasses
+category: 301_writing_classes
 title: Ch3 Shoes
 tags:
   - apcsa

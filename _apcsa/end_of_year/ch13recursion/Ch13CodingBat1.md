@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch13recursion
+category: end_of_year
 title: CodingBat 1 sumDigits and count7
 tags:
   - apcsa

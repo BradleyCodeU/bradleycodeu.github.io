@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch8designingclasses
+category: 301_writing_classes
 title: Coin Flipper
 tags:
   - apcsa

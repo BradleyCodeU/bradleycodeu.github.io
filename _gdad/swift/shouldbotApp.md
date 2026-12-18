@@ -1,6 +1,6 @@
 ---
 layout: project
-category: swift2
+category: swift
 title: ShouldBot App
 tags:
   - gdad

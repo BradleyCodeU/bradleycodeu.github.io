@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Console Tip Calculator
+category: console
 ---
 # Console Tip Calculator
 ---

@@ -4,6 +4,8 @@ slug: 404_for_each_loops
 quarter: 4
 order: 4
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [Farmers Market](/apcsa/404_for_each_loops/ch7arraymanipulation/)

@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Foobar Game
+category: textgames
 ---
 # Foobar Game
 

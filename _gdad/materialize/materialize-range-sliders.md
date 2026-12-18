@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Range Sliders
+tags:
+  - gdad
 ---
 
 <p><span>Add a range slider for values with a wide range. This one is set to be a number between 0 and 100.</span></p>

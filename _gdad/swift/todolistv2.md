@@ -1,6 +1,6 @@
 ---
 layout: project
-category: swift2
+category: swift
 title: Todo List v2
 tags:
   - gdad

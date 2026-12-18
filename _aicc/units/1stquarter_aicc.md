@@ -3,6 +3,8 @@ title: 1st Quarter
 slug: 1stquarter
 quarter: 1
 type: quarter
+tags:
+  - aicc
 ---
 
 *Whenever possible, select 'Sign up with Google' and always use your hilliardschools.org account.* &nbsp; &nbsp; <a href='https://github.com/BradleyCodeU/bradleycodeu.github.io/blob/master/_data/aicc_units.yml'>.</a>

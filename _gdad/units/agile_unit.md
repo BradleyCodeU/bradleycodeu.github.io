@@ -5,6 +5,8 @@ quarter: 4
 order: 10
 duration: 1 wk
 type: unit
+tags:
+  - gdad
 ---
 
 *1 wk*

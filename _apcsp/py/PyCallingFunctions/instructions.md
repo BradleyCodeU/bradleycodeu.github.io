@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Calling Functions
+category: py
 ---
 # Calling Functions
 

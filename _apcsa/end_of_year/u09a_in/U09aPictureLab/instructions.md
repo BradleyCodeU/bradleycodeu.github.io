@@ -1,6 +1,6 @@
 ---
 layout: project
-category: u9a_in
+category: end_of_year
 title: U09a Picture Lab
 tags:
   - apcsa

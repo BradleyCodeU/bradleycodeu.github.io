@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Create Practice 3
+category: practice3
 ---
 # Create Practice 3  
 

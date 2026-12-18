@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Buttons
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://www.w3schools.com/bootstrap4/bootstrap_buttons.asp">https://www.w3schools.com/bootstrap4/bootstrap_buttons.asp</a></p>
 <h2>Button Styles</h2>

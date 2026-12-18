@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch3implementingclasses
+category: 301_writing_classes
 title: Food Review
 tags:
   - apcsa

@@ -4,6 +4,8 @@ slug: 307_static_variables
 quarter: 4
 order: 2
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [Robot](/apcsa/307_static_variables/U05bRobot/instructions/)

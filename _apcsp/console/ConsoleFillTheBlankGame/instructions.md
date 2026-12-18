@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Console Fill in the Blank Quiz Game
+category: console
 ---
 #  Console Fill in the Blank Quiz Game
 ---

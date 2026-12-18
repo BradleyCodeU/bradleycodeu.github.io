@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Google Material Icons
+tags:
+  - gdad
 ---
 
 <p>Source: <a href="https://www.w3schools.com/icons/google_icons_intro.asp">https://www.w3schools.com/icons/google_icons_intro.asp</a></p>

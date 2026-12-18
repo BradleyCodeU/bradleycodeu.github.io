@@ -3,6 +3,8 @@ title: 3rd Quarter
 slug: 3rdquarter
 quarter: 3
 type: quarter
+tags:
+  - apcsa
 ---
 
 *Whenever possible, select 'Sign up with Google' & use your hilliardschools.org account.* &nbsp; &nbsp; <a href='https://github.com/BradleyCodeU/bradleycodeu.github.io/blob/master/_data/apcsa_units.yml'>.</a>

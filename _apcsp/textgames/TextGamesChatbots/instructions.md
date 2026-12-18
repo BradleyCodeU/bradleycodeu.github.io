@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Chatbots
+category: textgames
 ---
 # Chatbots
 

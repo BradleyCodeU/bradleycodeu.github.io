@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: FRQ WordScrambler
+category: end_of_year
 ---
 Notes:
 

@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch13recursion
+category: end_of_year
 title: CodingBat 2 countX and countHi
 tags:
   - apcsa

@@ -3,6 +3,8 @@ title: 4th Quarter
 slug: 4thquarter
 quarter: 4
 type: quarter
+tags:
+  - apcsp
 ---
 
 “Any sufficiently advanced technology is indistinguishable from magic.”

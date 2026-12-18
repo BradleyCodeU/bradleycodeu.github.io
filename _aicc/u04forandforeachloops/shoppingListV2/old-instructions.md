@@ -1,6 +1,6 @@
 ---
 layout: project
-category: u02_classification
+category: u04forandforeachloops
 title: localStorage Shopping List v2
 tags:
   - aicc

@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Console Strings and Screams
+category: console
 ---
 # Console Strings and Screams
 ---

@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch762darrays
+category: 411_2d_arrays
 title: MC Pet Random Names
 permalink: /apcsa/ch762darrays/ch7mcpetrandomnames/
 tags:

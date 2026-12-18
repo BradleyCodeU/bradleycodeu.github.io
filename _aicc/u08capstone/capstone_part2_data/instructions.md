@@ -1,6 +1,6 @@
 ---
 layout: project
-category: u06_capstone
+category: u08_capstone
 title: Capstone Part 2 Data
 tags:
   - aicc

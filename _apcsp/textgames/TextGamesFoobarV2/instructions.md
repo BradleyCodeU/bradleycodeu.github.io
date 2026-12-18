@@ -1,6 +1,6 @@
 ---
 layout: project
-category: digitalinfo
+category: textgames
 title: Text Games Foobar v2
 tags:
   - apcsp

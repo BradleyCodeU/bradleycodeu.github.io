@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Colors
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://www.w3schools.com/bootstrap4/bootstrap_colors.asp">https://www.w3schools.com/bootstrap4/bootstrap_colors.asp</a></p>
 <div id="main" class="w3-col l10 m12">

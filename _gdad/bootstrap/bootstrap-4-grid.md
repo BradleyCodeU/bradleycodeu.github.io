@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Grid
+tags:
+  - gdad
 ---
 <h2>Bootstrap 4 Grid System</h2>
 <p><span >Bootstrap's grid system divides the page into 12 columns.</span></p>

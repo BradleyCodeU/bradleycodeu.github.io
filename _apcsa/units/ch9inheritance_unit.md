@@ -4,6 +4,8 @@ slug: ch9inheritance
 quarter: 4
 order: 8
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [Ch9 Dog](/apcsa/ch9inheritance/Ch9DogClass/)

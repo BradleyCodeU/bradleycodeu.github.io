@@ -2,6 +2,7 @@
 tags:
   - aicc
 title: Baseball Tracker part 2
+category: u06confusionmatrix
 ---
 Baseball Tracker part 2
 

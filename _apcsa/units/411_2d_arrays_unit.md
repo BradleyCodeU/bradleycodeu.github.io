@@ -4,6 +4,8 @@ slug: 411_2d_arrays
 quarter: 4
 order: 6
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [Ch7.6 2D Checkerboard](/apcsa/ch762darrays/Ch76Checkerboard/)

@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch8designingclasses
+category: 301_writing_classes
 title: Geometry Class
 tags:
   - apcsa

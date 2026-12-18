@@ -1,6 +1,6 @@
 ---
 layout: project
-category: html
+category: css
 title: Html Twine Game V1
 tags:
   - gdad

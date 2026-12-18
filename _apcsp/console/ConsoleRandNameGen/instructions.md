@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Random Name Generator
+category: console
 ---
 # Random Name Generator Project Details:
 

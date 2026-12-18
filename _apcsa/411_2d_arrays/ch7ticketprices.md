@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch762darrays
+category: 411_2d_arrays
 title: Ticket Prices
 permalink: /apcsa/ch762darrays/Ch76TheaterTicketPrices/
 tags:

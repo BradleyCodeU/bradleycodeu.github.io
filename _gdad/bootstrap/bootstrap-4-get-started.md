@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Get Started
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://www.w3schools.com/bootstrap4/bootstrap_get_started.asp">https://www.w3schools.com/bootstrap4/bootstrap_get_started.asp</a></p>
 <h2>What is Bootstrap?</h2>

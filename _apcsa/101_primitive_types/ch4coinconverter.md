@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch4fundamentaldatatypes
+category: 101_primitive_types
 title: Ch4 Coin Converter
 tags:
   - apcsa

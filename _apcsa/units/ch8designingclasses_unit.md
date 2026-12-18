@@ -4,6 +4,8 @@ slug: ch8designingclasses
 quarter: 4
 order: 7
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [Ch8 Geometry](/apcsa/ch8designingclasses/Ch8GeometryClass/)

@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: Ch2 Pitchers and Batters
+category: 112_using_objects
 ---
 # Ch2 Pitchers and Batters
 ---

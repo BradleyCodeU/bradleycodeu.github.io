@@ -4,6 +4,8 @@ slug: 211_nested_loops
 quarter: 3
 order: 9
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [2D Squares](/apcsa/211_nested_loops/U04b2DSquares/instructions/)

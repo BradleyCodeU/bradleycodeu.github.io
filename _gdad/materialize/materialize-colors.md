@@ -2,6 +2,8 @@
 layout: project
 category: materialize
 title: Materialize Colors
+tags:
+  - gdad
 ---
 <p>Did you hate Bootstrap's color system? Info? Warning? Danger? I bet most of you didn't like it. Well, the Materialize Colors are MUCH MUCH better.</p>
 <hr>

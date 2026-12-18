@@ -1,6 +1,8 @@
 ---
 tags:
   - apcsa
+title: Bird Game
+category: end_of_year
 ---
 ## Getting Started
 

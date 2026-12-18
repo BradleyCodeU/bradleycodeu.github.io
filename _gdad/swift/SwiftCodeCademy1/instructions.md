@@ -1,6 +1,6 @@
 ---
 layout: project
-category: p5js
+category: swift
 title: Swift CodeCademy 1
 tags:
   - gdad

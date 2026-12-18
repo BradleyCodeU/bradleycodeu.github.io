@@ -2,6 +2,7 @@
 tags:
   - gdad
 title: Array Search
+category: arrays
 ---
 # Array Search
 ---

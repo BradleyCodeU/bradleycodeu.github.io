@@ -1,6 +1,6 @@
 ---
 layout: project
-category: u1a_primitive_types
+category: 101_primitive_types
 title: U01a ASCII Art
 tags:
   - apcsa

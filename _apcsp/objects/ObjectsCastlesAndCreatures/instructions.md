@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Castles And Creatures
+category: objects
 ---
 # Castles and Creatures
 

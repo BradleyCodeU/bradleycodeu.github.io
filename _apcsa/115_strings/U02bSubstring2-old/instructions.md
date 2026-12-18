@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: Ch2 Substring
+category: 115_strings
 ---
 # Ch2 Substring
 

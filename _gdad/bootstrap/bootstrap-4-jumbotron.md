@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Jumbotron
+tags:
+  - gdad
 ---
 <div id="main" class="w3-col l10 m12">
 <div id="main" class="w3-col l10 m12">

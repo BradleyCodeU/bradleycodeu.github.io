@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: Boss Battle
+category: textgames
 ---
 # Boss Battle
 ---

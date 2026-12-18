@@ -4,6 +4,8 @@ slug: 201_boolean_expressions
 quarter: 3
 order: 6
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [Paint Calc 2](/apcsa/201_boolean_expressions/U03aPaintCalc2/instructions/)

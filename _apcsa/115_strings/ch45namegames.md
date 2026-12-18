@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch45strings
+category: 115_strings
 title: Name Games
 tags:
   - apcsa

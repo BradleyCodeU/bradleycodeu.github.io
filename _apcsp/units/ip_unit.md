@@ -5,6 +5,8 @@ quarter: 3
 order: 6
 duration: 1 wk
 type: unit
+tags:
+  - apcsp
 ---
 
 *1 wk*

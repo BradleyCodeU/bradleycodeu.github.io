@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch14sortingandsearching
+category: 414_searching_and_sorting
 title: Pseudocode Sort Search
 tags:
   - apcsa

@@ -1,6 +1,6 @@
 ---
 layout: default
-category: ch57shortcircuitevaluation
+category: 205_short_circuit
 title: And Or Not Examples
 tags:
   - apcsa

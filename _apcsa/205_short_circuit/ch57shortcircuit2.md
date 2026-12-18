@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch57shortcircuitevaluation
+category: 205_short_circuit
 title: Short-Circuit 2
 tags:
   - apcsa

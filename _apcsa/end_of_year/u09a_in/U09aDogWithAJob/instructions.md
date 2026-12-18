@@ -1,6 +1,6 @@
 ---
 layout: project
-category: u09a_in
+category: end_of_year
 title: U09a Dog With A Job
 tags:
   - apcsa

@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: FRQ Arrays and ArrayLists
+category: end_of_year
 ---
 # FRQ Arrays and ArrayLists
 

@@ -5,6 +5,8 @@ quarter: 2
 order: 7
 duration: 2 wks
 type: unit
+tags:
+  - aicc
 ---
 
 *2 weeks*

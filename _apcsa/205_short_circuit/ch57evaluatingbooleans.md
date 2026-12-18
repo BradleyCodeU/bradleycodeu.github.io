@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch57shortcircuitevaluation
+category: 205_short_circuit
 title: Evaluating Boolean Expressions
 tags:
   - apcsa

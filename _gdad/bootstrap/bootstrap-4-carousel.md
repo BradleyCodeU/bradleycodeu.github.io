@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Carousel
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://www.w3schools.com/bootstrap4/bootstrap_carousel.asp">https://www.w3schools.com/bootstrap4/bootstrap_carousel.asp</a></p>
 <hr>

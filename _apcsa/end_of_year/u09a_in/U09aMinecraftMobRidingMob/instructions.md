@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: Mob Riding Mob
+category: end_of_year
 ---
 # Mob Riding Mob
 

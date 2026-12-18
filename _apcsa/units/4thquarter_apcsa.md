@@ -3,6 +3,8 @@ title: 4th Quarter
 slug: 4thquarter
 quarter: 4
 type: quarter
+tags:
+  - apcsa
 ---
 
 “A class, in Java, is where we teach objects how to behave.”

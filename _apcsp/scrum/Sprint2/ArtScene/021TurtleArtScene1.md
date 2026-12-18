@@ -1,6 +1,6 @@
 ---
 layout: project
-category: turtleart
+category: scrum
 title: Turtle Art Scene 1
 tags:
   - apcsp

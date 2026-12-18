@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: 052FinishedCreateTaskQuestions
+category: create
 ---
 [Click Here](https://docs.google.com/document/d/1ps5d83PVhKLCE1BxeESIN8zTd-EsnVla-iUcxsthB2U/copy) to create a copy of the question template
 

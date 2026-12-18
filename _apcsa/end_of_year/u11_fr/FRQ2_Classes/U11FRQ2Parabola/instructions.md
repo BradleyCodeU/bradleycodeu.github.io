@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: FRQ 2 Parabola
+category: end_of_year
 ---
 # FRQ 2 Parabola
 A parabola is a graph defined by the equation 𝑦 = 𝑎𝑥<sup>2</sup> + 𝑏𝑥 + 𝑐, where 𝑎, 𝑏, and 𝑐 are all integers and 𝑎 is non-zero. The 𝑥-value

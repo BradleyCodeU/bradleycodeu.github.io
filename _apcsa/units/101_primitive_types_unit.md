@@ -5,6 +5,8 @@ quarter: 3
 order: 1
 duration: 1 wk
 type: unit
+tags:
+  - apcsa
 ---
 
 *1 wk*

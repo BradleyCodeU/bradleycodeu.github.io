@@ -4,6 +4,8 @@ slug: ch14sortingandsearching
 quarter: 4
 order: 9
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [Ch14 Linear Search](/apcsa/ch14sortingandsearching/Ch14LinearSearch/)

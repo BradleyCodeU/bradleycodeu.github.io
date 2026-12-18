@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Google Fonts
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Web_fonts">https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Web_fonts</a></p>
 <p class="intro"> </p>

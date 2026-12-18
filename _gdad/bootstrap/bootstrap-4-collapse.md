@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Collapse
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://www.w3schools.com/bootstrap4/bootstrap_collapse.asp">https://www.w3schools.com/bootstrap4/bootstrap_collapse.asp</a></p>
 <hr>

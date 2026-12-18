@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch5decisions
+category: 201_boolean_expressions
 title: French Prefixes
 tags:
   - apcsa

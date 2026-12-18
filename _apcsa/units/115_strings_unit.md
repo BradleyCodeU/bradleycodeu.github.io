@@ -4,6 +4,8 @@ slug: 115_strings
 quarter: 3
 order: 5
 type: unit
+tags:
+  - apcsa
 ---
 
 1. [MC Pet Wolf](/apcsa/115_strings/U02bMinecraftPetWolf/instructions/)

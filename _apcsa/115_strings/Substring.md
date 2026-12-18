@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch45usingobjects
+category: 115_strings
 title: Ch2 Substring
 tags:
   - apcsa

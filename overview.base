@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("_aicc")
+    - file.inFolder("_apcsa")
     - file.ext == "md"
 views:
   - type: table
@@ -9,3 +9,10 @@ views:
       - file.name
       - tags
       - title
+      - category
+      - file.path
+    sort:
+      - property: file.path
+        direction: ASC
+    columnSize:
+      note.tags: 126

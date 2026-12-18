@@ -2,6 +2,8 @@
 layout: project
 category: bootstrap
 title: Bootstrap Display and Text Classes
+tags:
+  - gdad
 ---
 <p>Source: <a href="https://www.w3schools.com/bootstrap4/bootstrap_typography.asp">https://www.w3schools.com/bootstrap4/bootstrap_typography.asp</a></p>
 <hr>

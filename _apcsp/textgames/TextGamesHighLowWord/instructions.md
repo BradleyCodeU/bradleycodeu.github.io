@@ -2,6 +2,7 @@
 tags:
   - apcsp
 title: High Low Word Game
+category: textgames
 ---
 # High Low Word Game
 

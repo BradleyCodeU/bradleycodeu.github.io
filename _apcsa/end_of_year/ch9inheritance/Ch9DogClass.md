@@ -1,6 +1,6 @@
 ---
 layout: project
-category: ch9inheritance
+category: end_of_year
 title: Dog Class
 tags:
   - apcsa

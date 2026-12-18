@@ -2,6 +2,7 @@
 tags:
   - apcsa
 title: Checkerboard
+category: 411_2d_arrays
 ---
 # Checkerboard
 
