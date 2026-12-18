@@ -31,4 +31,4 @@ Using binary, create a bitmap that is 4x4 or larger. Must use two or more colors
 
 ![Pixel J](https://bradleycodeu.github.io\apcsp\digitalinfo\RgbPixels\pixelJ.png)
 
-![Pixel R](https://bradleycodeu.github.io\apcsp\digitalinfo\RgbPixels\pixelR.PNG)
+![Pixel R](https://bradleycodeu.github.io\apcsp\digitalinfo\RgbPixels\pixelR.png)

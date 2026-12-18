@@ -1,6 +1,3 @@
-
-
-
 ---
 layout: project
 category: digitalinfo
@@ -12,7 +9,7 @@ In this version we are adding NPCs (non-player characters) that you can talk to 
 
 - Add MORE rooms (group of 3 = 27 total rooms, group of 4 = 36 total rooms). Each of these rooms must have a unique description. NOT just "you're in a room".
 
-[Download or copy/paste](/apcsp\digitalinfo\npc.py) this code into a new file, npc.py
+[Download or copy/paste](https://bradleycodeu.github.io/apcsp/digitalinfo/Foobar3/npc.py) this code into a new file, npc.py
 
 This file must be in the same location (same folder) as your project. Add `from npc import *` at the top of your game
 

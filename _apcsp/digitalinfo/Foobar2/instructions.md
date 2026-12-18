@@ -1,6 +1,3 @@
-
-
-
 ---
 layout: project
 category: digitalinfo
