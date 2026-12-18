@@ -15,7 +15,7 @@
   "ignoreFileTypes": true,
   "ignoreDirectories": true,
   "unresolvedLinksIgnoreDirectories": true,
-  "unresolvedLinksOutputFileName": "broken links output",
+  "unresolvedLinksOutputFileName": "broken_links_output",
   "unresolvedLinksDirectoriesToIgnore": [
     "_wdarchive/",
     "_gdarchive/",
@@ -25,7 +25,7 @@
     "_studyGuides/"
   ],
   "unresolvedLinksFilesToIgnore": [
-    ""
+    "broken_links_output"
   ],
   "unresolvedLinksFileTypesToIgnore": [],
   "unresolvedLinksLinksToIgnore": [],

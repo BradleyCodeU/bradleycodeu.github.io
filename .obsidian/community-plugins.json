@@ -1,4 +1,5 @@
 [
   "quick-tagger",
-  "find-unlinked-files"
+  "find-unlinked-files",
+  "create-folder-at-note-location"
 ]

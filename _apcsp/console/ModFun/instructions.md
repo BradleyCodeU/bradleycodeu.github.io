@@ -22,7 +22,7 @@ Return a string...
   return str(acres) + " acres and " + str(remainder) + " sq ft"
 ```
 
-##### Input &rarr; Output
+##### Input -> Output
 
 <table>
 <tr>

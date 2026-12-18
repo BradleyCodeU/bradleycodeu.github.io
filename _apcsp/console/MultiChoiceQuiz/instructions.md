@@ -58,3 +58,5 @@ Correct!
 -------
 
 GOLD MEDAL CHALLENGE: Your entire project uses less than 12 lines of code.
+
+![Your entire project uses less than 12 lines of code](https://bradleycodeu.github.io/apcsp/console/MultiChoiceQuiz/threeQuestions.jpg)

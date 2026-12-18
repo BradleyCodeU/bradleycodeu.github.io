@@ -1,0 +1,10 @@
+{
+	"id": "create-folder-at-note-location",
+	"name": "Create Folder at Note Location",
+	"version": "1.4.3",
+	"minAppVersion": "1.13.0",
+	"description": "Creates a folder at the location of the current note.",
+	"author": "Justin Ennis",
+	"authorUrl": "https://github.com/Josteniok",
+	"isDesktopOnly": false
+}

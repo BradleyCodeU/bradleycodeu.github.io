@@ -1,0 +1,11 @@
+{
+  "create-folder-at-note-location:add-folder-where-open-note-is": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "N"
+    }
+  ]
+}
