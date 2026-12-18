@@ -9,10 +9,10 @@ tags:
 
 Download and fill in the following practice worksheet
 
-[PDF format (Notability recommended)](./ArithmeticAndCasting.pdf)
+[PDF format (Notability recommended)](../ArithmeticAndCasting.pdf)
 
 or
 
-[DOCX format](./ArithmeticAndCasting.pdf)
+[DOCX format](../ArithmeticAndCasting.pdf)
 
 Upload completed worksheet to Canvas
