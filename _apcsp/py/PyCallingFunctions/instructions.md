@@ -6,7 +6,7 @@ category: py
 ---
 # Calling Functions
 
-[Read this tutorial first](/apcsp\py\pythonfunctions)
+[Read this tutorial about Python functions](https://bradleycodeu.github.io/apcsp/py/pythonfunctions/)
 
 In this project you are given 3 completed function definitions:
   1.  findFirstVowel

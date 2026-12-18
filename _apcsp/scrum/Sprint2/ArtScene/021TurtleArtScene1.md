@@ -19,14 +19,14 @@ You will write code to draw several things in your scene:
 
 Here are some suggested "things" for your scene:
 
-If underwater scene... | If country scene... | If city scene...
----------------------- | ------------------- | ----------------
-Waves | Sun or Moon (random location) | Cars (random locations)
-Bubbles (random locations / sizes) | Ground with hills | Sun or Moon (random location)
-Seaweed (random locations / sizes) | Clouds (random locations / sizes) | Clouds (random locations / sizes)
-Fish (random locations / sizes) | Trees (random locations / sizes) | Ground with river or ocean waves
-Starfish | 	Birds like this [example](/apcsp/turtleart/ArtScene/birdAndBalloons.png) (random locations) | Skyscrapers (random locations / sizes)
-Crab or similar (random location) | Barn or similar (random location) | Bridge or similar (random location)
+| If underwater scene...             | If country scene...               | If city scene...                       |
+| ---------------------------------- | --------------------------------- | -------------------------------------- |
+| Waves                              | Sun or Moon (random location)     | Cars (random locations)                |
+| Bubbles (random locations / sizes) | Ground with hills                 | Sun or Moon (random location)          |
+| Seaweed (random locations / sizes) | Clouds (random locations / sizes) | Clouds (random locations / sizes)      |
+| Fish (random locations / sizes)    | Trees (random locations / sizes)  | Ground with river or ocean waves       |
+| Starfish                           | Birds (random locations)          | Skyscrapers (random locations / sizes) |
+| Crab or similar (random location)  | Barn or similar (random location) | Bridge or similar (random location)    |
 
 Additional Requirements:
 - Create a function called writeNames. Programmers' names MUST be displayed on the scene (like an artist's signature at the bottom of a painting). 
@@ -34,5 +34,4 @@ Additional Requirements:
 - Each function MUST have comments to explain your steps (before a loop you might comment ```# draw fish tail```)
 
 
-![underwater scene](/apcsp/turtleart/underwaterScene.png)
-![farmScene](/apcsp/turtleart/ArtScene/ArtScene.PNG)
+

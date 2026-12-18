@@ -27,8 +27,8 @@ Requirements:
 
 - Functions must be used properly and named with logical names (randomBlue, drawSky, randomFish, etc)
 
-- Use comments to explain your steps (before a loop you might comment #draw fish's tail)
+- Use comments to explain your steps (before a loop you might comment `#draw fish's tail` )
 
 
 
-![Scenes](/apcsp/scrum/Sprint2/ArtScene.PNG)
+![Scenes](https://bradleycodeu.github.io/apcsp/scrum/sprint2/ArtScene.png)

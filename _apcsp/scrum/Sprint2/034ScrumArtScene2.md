@@ -28,4 +28,4 @@ Functions MUST be used properly and named with logical names (drawWater, makeSky
 Use comments to explain your steps (before a loop you might comment #draw fish's tail)
 
 
-![Scenes](/apcsp/turtleart/ArtScene/ArtScene.PNG)
+![Scenes](https://bradleycodeu.github.io/apcsp/scrum/Sprint2/ArtScene.png)

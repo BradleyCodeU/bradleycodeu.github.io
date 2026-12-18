@@ -22,7 +22,8 @@
     "_apcsa/",
     "_gdad/",
     "_aicc/",
-    "_studyGuides/"
+    "_studyGuides/",
+    "_apcsp/scratch/"
   ],
   "unresolvedLinksFilesToIgnore": [
     "broken_links_output"

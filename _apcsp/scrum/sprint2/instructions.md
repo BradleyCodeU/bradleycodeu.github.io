@@ -10,7 +10,7 @@ This project is to be completed with your assigned group of 3 or more. Your team
 Do NOT delete the old tasks from the Done section of your Scrum Board.
 
 
-![Scenes](/apcsp/scrum/ArtScene/ArtScene.PNG)
+![Scenes](https://bradleycodeu.github.io/apcsp/scrum/sprint2/ArtScene.png)
 
 TLDR: There are 5 new tasks that your group must add to your "To Do" list. Your team will focus on ONE of the scenes during this sprint... either cityScene, countryScene, or underwaterScene. Only that ONE scene needs to look nice and organized. Details for these tasks are in the directions.
 
