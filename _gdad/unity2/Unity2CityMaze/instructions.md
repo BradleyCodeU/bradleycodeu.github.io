@@ -10,4 +10,6 @@ Using the assets from previous assignments (PlayerControl and PacmanHorror), re-
 
 ![A map with walls, buildings, crates, ramps, and more](https://bradleycodeu.github.io/gdad/unity2/Unity2CityMaze/citymaze.jpg)
 
+![Another map with walls, buildings, crates, ramps, and more](https://bradleycodeu.github.io/gdad/unity2/Unity2CityMaze/cityMaze2.png)
+
 Upload the video to Canvas
