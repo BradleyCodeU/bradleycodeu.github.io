@@ -1,7 +1,7 @@
 ---
 layout: project
 category: tk
-title: Empty A Tk Text Entry Box
+title: Empty Your Tk Text Entry Box
 tags:
   - apcsp
 ---

@@ -1,10 +1,21 @@
+
+
+
 ---
+layout: project
+category: textgames
+title: High Low Word
 tags:
   - apcsp
-title: High Low Word Game
-category: textgames
 ---
-# High Low Word Game
+Read this article about the [random choice method](https://www.w3schools.com/python/ref_random_choice.asp){:target="_blank"}
+
+Read this article about the [Python string lower method](https://www.w3schools.com/python/ref_string_lower.asp){:target="_blank"}
+
+High Low (aka Hi-Lo Guessing Game) is a computer game in which the computer randomly selects an integer from 1-100. You keep guessing numbers until you find the computer's number, and the computer tells you each time if your guess was too high or too low.
+
+You will NOT be creating the High Low game with numbers, but with words. The computer randomly selects one of 30 possible words. You keep guessing words (for example, "mom") and the computer tells you either "The secret word is before mom" or "The secret word is after mom"
+
 
 Define a function named randomSecret that requires 3 arguments (list1, list2, list3) and returns 1 string. Concatenate the arrays just like you would concatenate strings: combinedList = list1 + list2 + list3. If the length of the combined list is 0, then always return the word "oops". Otherwise, use the random choice function to randomly select one word from the combined list. Convert the word to lowercase. Return the word.
 ```
@@ -25,7 +36,7 @@ checkGuess("cat","cat") -> "You got it!"
 Here is the pseudocode for the main function. NOTICE that the number of hashtags show you how far each line should be indented.
 ```
 def main():
-  # create 3 arrays with 10 words in each array. Make each array your 10 favorite whatever. You might create an array of 10 favorite foods, another array of 10 favorite animals, and an array of 10 movies. 
+  # create 3 arrays with 10 words in each array. You might create an array of 10 fruits, another array of 10 colors, and an array of 10 cities. 
   # call randomSecret function with 3 arrays as arguments then save what it returns in a variable
   # output "I am thinking of a secret word. Take a guess and I'll tell you if the secret word is before your word or after your word."
   # start a forever loop
@@ -40,4 +51,3 @@ def main():
   # # # otherwise
   # # # # break out the forever loop
 ```
-  
