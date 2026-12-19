@@ -7,7 +7,6 @@ apcsp:
     content: |
       [3rd Quarter](#3rd-quarter)
 
-      1. [Scratch](#scratch) - *2 wks*
       1. [Py](#py) - *3 wks*
       1. [Practice1](#practice1) - *1 wk*
       1. [Binary](#binary) - *2 wks*
@@ -15,10 +14,6 @@ apcsp:
       1. [IP](#ip) - *2 wks*
       1. [Scrum](#scrum) - *2 wk*
       1. [Practice 2](#practice2) - *2 wk*
-
-  - title: scratch
-    heading: "# Scratch"
-    file: _apcsp/units/scratch_unit.md
 
   - title: py
     heading: "# Py"
@@ -69,6 +64,7 @@ apcsp:
       1. [Greenfoot](#greenfoot) - *2 wks*
       1. [Java](#java) - *2 wks*
       1. [Turtle Games](#turtlegames) - *2 wks*
+      1. [Scratch](#scratch) - *2 wks*
 
   - title: console
     heading: "# Console"
@@ -117,3 +113,7 @@ apcsp:
   - title: turtlegames
     heading: "# TurtleGames"
     file: _apcsp/units/turtlegames_unit.md
+
+  - title: scratch
+    heading: "# Scratch"
+    file: _apcsp/units/scratch_unit.md
