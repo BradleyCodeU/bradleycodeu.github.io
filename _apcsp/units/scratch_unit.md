@@ -2,7 +2,7 @@
 title: Scratch
 slug: scratch
 quarter: 3
-order: 1
+order: 13
 duration: 2 wks
 type: unit
 tags:
